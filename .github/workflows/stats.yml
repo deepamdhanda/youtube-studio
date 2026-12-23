@@ -1,0 +1,17 @@
+name: Numbers
+on: { workflow_dispatch: }
+permissions: { contents: write }
+concurrency: { group: stats, cancel-in-progress: true }
+jobs:
+  stats:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - env: { STUDIO_KEYS: "${{ secrets.STUDIO_KEYS }}", ACCOUNTS_KEY: "${{ secrets.ACCOUNTS_KEY }}", GH_TOKEN: "${{ github.token }}" }
+        run: node hub/stats.mjs; node hub/limits.mjs
+      - if: always()
+        run: bash hub/save.sh "Numbers" db channels

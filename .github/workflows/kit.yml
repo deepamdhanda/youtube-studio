@@ -1,0 +1,22 @@
+name: Channel kit
+run-name: "Kit · ${{ inputs.id }}"
+on:
+  workflow_dispatch:
+    inputs:
+      id: { type: string, required: true }
+      mode: { description: "write, or art to draw the pictures again", type: string, default: write }
+permissions: { contents: write }
+concurrency: { group: "kit-${{ inputs.id }}", cancel-in-progress: false }
+jobs:
+  kit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: ./.github/actions/setup
+        with: { studio: "true", claude: "${{ inputs.mode != 'art' }}" }
+      - env: { CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}", STUDIO_KEYS: "${{ secrets.STUDIO_KEYS }}", ACCOUNTS_KEY: "${{ secrets.ACCOUNTS_KEY }}", MODE: "${{ inputs.mode }}", ID: "${{ inputs.id }}" }
+        run: node hub/kit.mjs "$([ "$MODE" = art ] && echo art || echo write)" "$ID"
+      - if: always()
+        run: bash hub/save.sh "Channel kit" db/kits db/claude.json

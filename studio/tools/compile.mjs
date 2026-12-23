@@ -14,7 +14,7 @@ export const compile = (v, voice, channel) => {
     const sc = voice.scenes[i], say = (s.say || "").trim(), y = structuredClone(s.visual), end = y.type === "end", dur = say ? LEAD + sc.seconds + Math.min(2, s.pause ?? 0.35) : y.type === "chapter" ? 2.2 : 3, frames = Math.max(12, Math.round(Math.max(dur, end ? 18 : 0) * FPS)), at = f / FPS;
     (function walk(o) { if (!o || typeof o !== "object") return; for (const k of Object.keys(o)) { if (TO[k] && (typeof o[k] === "string" || typeof o[k] === "number")) { let t = null; if (typeof o[k] === "number") t = o[k] * (frames / FPS); else { const j = say.toLowerCase().indexOf(o[k].toLowerCase()); if (j >= 0) t = LEAD + timeOf(say, sc, j) - 0.12; else miss.push(`${s.id}: "${o[k]}"`); } if (t != null) o[TO[k]] = +Math.max(0, t).toFixed(2); delete o[k]; } else walk(o[k]); } })(y);
     if (y.type === "chapter") y.n ??= ++chapterN;
-    if (s.chapter) chapters.push({ at: +at.toFixed(2), title: s.chapter });
+    if (s.chapter && (!chapters.length || at - chapters.at(-1).at >= 10.5)) chapters.push({ at: +at.toFixed(2), title: s.chapter });
     scenes.push({ id: s.id, from: f, frames, visual: y });
     if (sc.file) sound.push({ id: s.id, file: sc.file, at: +(at + LEAD).toFixed(3), seconds: sc.seconds });
     if (say) { const w = [...say.matchAll(/\S+/g)], lines = []; let a = 0; while (a < w.length) { let b = a; while (b + 1 < w.length && w[b + 1].index + w[b + 1][0].length - w[a].index <= 76 && !/[।.!?]$/.test(w[b][0])) b++; if (w.length - b - 1 === 1 && !/[।.!?]$/.test(w[b][0])) b++; lines.push([w[a].index, w[b].index + w[b][0].length]); a = b + 1; }
@@ -23,6 +23,7 @@ export const compile = (v, voice, channel) => {
   });
   for (let i = 0; i + 1 < subs.length; i++) if (subs[i].to > subs[i + 1].from) subs[i].to = subs[i + 1].from - 0.01;
   if (chapters[0]) chapters[0].at = 0;
+  if (chapters.length > 1 && f / FPS - chapters.at(-1).at < 10.5) chapters.pop();
   const two = (t) => { if (t.length <= 42) return t; const m = t.length / 2; let best = -1; for (let i = 0; i < t.length; i++) if (t[i] === " " && (best < 0 || Math.abs(i - m) < Math.abs(best - m))) best = i; return best < 0 ? t : `${t.slice(0, best)}\n${t.slice(best + 1)}`; };
   return { timeline: { fps: FPS, frames: f, brand: brandOf(channel), scenes }, sound, chapters, subs, miss, srt: subs.map((x, i) => `${i + 1}\n${stamp(x.from)} --> ${stamp(x.to)}\n${two(x.text)}\n`).join("\n") };
 };

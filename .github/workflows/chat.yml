@@ -1,0 +1,27 @@
+name: Chat
+run-name: "Chat · ${{ inputs.scope }}"
+on:
+  workflow_dispatch:
+    inputs:
+      scope: { type: string, required: true }
+      turn: { type: string, required: true }
+      message: { type: string, required: true }
+permissions: { contents: write }
+concurrency: { group: "chat-${{ inputs.scope }}", cancel-in-progress: false }
+jobs:
+  chat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: ./.github/actions/setup
+        with: { claude: "true" }
+      - env: { CLAUDE_CODE_OAUTH_TOKEN: "${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}", SCOPE: "${{ inputs.scope }}", TURN: "${{ inputs.turn }}", CHAT_MESSAGE: "${{ inputs.message }}" }
+        run: node hub/chat.mjs "$SCOPE" "$TURN"
+      - if: always()
+        env: { SCOPE: "${{ inputs.scope }}" }
+        run: |
+          # Workflow files can't be changed from here, and logins and the lock never are.
+          git checkout -q -- .github db/accounts.enc docs/lock.json 2>/dev/null || true
+          if [ "$SCOPE" = __project ]; then bash hub/save.sh "Chat" channels hub studio docs templates db/chat db/claude.json; else bash hub/save.sh "Chat · $SCOPE" "channels/$SCOPE" db/chat db/claude.json; fi

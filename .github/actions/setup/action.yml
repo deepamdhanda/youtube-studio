@@ -1,0 +1,46 @@
+name: Set up
+description: Node, and only the tools a job asks for
+inputs:
+  studio: { description: "the video engine", default: "false" }
+  claude: { description: "Claude Code", default: "false" }
+  voice: { description: "the free voice", default: "false" }
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with: { node-version: 20 }
+    - if: inputs.studio == 'true'
+      uses: actions/cache@v4
+      with:
+        path: |
+          studio/node_modules
+          ~/.remotion
+        key: studio-${{ runner.os }}-${{ hashFiles('studio/package-lock.json') }}
+    - if: inputs.studio == 'true'
+      shell: bash
+      run: |
+        [ -d studio/node_modules/remotion ] || (cd studio && npm ci --no-audit --no-fund --loglevel=error)
+        for i in 1 2 3; do sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-noto-color-emoji fonts-noto-core libnss3 libatk-bridge2.0-0 libgbm1 libasound2t64 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libcups2 libpango-1.0-0 >/dev/null && break; sleep $((i * 10)); done
+        ffmpeg -version | head -1
+    - if: inputs.claude == 'true'
+      shell: bash
+      run: npm install -g @anthropic-ai/claude-code --no-audit --no-fund --loglevel=error && claude --version
+    - if: inputs.voice == 'true'
+      uses: actions/setup-python@v5
+      with: { python-version: "3.12" }
+    - if: inputs.voice == 'true'
+      uses: actions/cache@v4
+      with:
+        path: |
+          ~/kokoro-env
+          ~/.cache/huggingface
+        key: kokoro-1-${{ runner.os }}
+    - if: inputs.voice == 'true'
+      shell: bash
+      run: |
+        if [ ! -x ~/kokoro-env/bin/python ]; then
+          python -m venv ~/kokoro-env
+          ~/kokoro-env/bin/pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          ~/kokoro-env/bin/pip install -q "kokoro>=0.9.4" soundfile
+        fi
+        echo "KOKORO_PYTHON=$HOME/kokoro-env/bin/python" >> "$GITHUB_ENV"

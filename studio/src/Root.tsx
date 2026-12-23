@@ -1,7 +1,7 @@
 import React from "react";
 import { Composition, Still } from "remotion";
 import "./fonts";
-import { Banner, Profile, Thumb } from "./Art";
+import { Banner, ClipCard, Profile, Thumb } from "./Art";
 import { EMPTY, VideoComp } from "./Video";
 const art = { data: { text: "*Kaise* bana?", name: "Channel", tagline: "Tagline", scene: { place: "field", things: [{ kind: "ship" }] } } };
 export const Root: React.FC = () => <>
@@ -9,4 +9,5 @@ export const Root: React.FC = () => <>
   <Still id="Thumb" component={Thumb} width={1280} height={720} defaultProps={art} />
   <Still id="Profile" component={Profile} width={800} height={800} defaultProps={art} />
   <Still id="Banner" component={Banner} width={2560} height={1440} defaultProps={art} />
+  <Still id="ClipCard" component={ClipCard} width={1080} height={1920} defaultProps={art} />
 </>;

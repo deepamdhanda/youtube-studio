@@ -1,0 +1,25 @@
+name: Post
+run-name: "Post${{ inputs.channel && format(' · {0}', inputs.channel) || '' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      channel: { description: "Folder to post now (empty: whatever is due)", type: string, default: "" }
+      video: { description: "Which video (empty: next)", type: string, default: "" }
+      private: { description: "true: upload as Private", type: string, default: "" }
+permissions: { contents: write }
+concurrency: { group: post, cancel-in-progress: false }
+jobs:
+  post:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - env: { STUDIO_KEYS: "${{ secrets.STUDIO_KEYS }}", ACCOUNTS_KEY: "${{ secrets.ACCOUNTS_KEY }}", CH: "${{ inputs.channel }}", VID: "${{ inputs.video }}", PRIV: "${{ inputs.private }}" }
+        run: |
+          a=(); [ -n "$CH" ] && a+=(--now "$CH"); [ -n "$VID" ] && a+=(--video "$VID"); [ "$PRIV" = true ] && a+=(--private)
+          node hub/post.mjs "${a[@]}"
+      - if: always()
+        run: bash hub/save.sh "Posting" db

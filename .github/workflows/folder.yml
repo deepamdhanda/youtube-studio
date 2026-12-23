@@ -1,0 +1,19 @@
+name: Create folder
+run-name: "Create folder · ${{ inputs.id }}"
+on:
+  workflow_dispatch:
+    inputs:
+      id: { description: "Channel kit", type: string, required: true }
+permissions: { contents: write }
+concurrency: { group: folder, cancel-in-progress: false }
+jobs:
+  folder:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - env: { ID: "${{ inputs.id }}" }
+        run: node hub/create-folder.mjs "$ID" && bash hub/save.sh "New folder" channels db docs/art

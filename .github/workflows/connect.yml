@@ -1,0 +1,26 @@
+name: Connect account
+on:
+  workflow_dispatch:
+    inputs:
+      platform: { type: string, default: youtube }
+      code: { type: string, default: "" }
+      state: { type: string, required: true }
+      redirect: { type: string, default: "" }
+      channel: { description: "Folder that will post there", type: string, default: "" }
+      remove: { type: string, default: "" }
+permissions: { contents: write }
+concurrency: { group: connect, cancel-in-progress: false }
+jobs:
+  connect:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - run: echo "::add-mask::$CODE"
+        env: { CODE: "${{ inputs.code }}" }
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - env: { STUDIO_KEYS: "${{ secrets.STUDIO_KEYS }}", ACCOUNTS_KEY: "${{ secrets.ACCOUNTS_KEY }}", PLATFORM: "${{ inputs.platform }}", CODE: "${{ inputs.code }}", STATE: "${{ inputs.state }}", REDIRECT: "${{ inputs.redirect }}", CHANNEL: "${{ inputs.channel }}", REMOVE: "${{ inputs.remove }}" }
+        run: node hub/connect.mjs
+      - run: bash hub/save.sh "Accounts" db channels

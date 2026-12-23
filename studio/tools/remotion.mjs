@@ -23,7 +23,7 @@ export const withBrowser = async (serve, fn, { onLog } = {}) => {
   try {
     return await fn({
       still: async (id, props, output, frame = 0, o = {}) => { mkdirSync(join(output, ".."), { recursive: true }); await renderStill({ ...base, composition: await comp(id, props), inputProps: props, output, frame, imageFormat: output.endsWith(".png") ? "png" : "jpeg", ...(output.endsWith(".png") ? {} : { jpegQuality: 92 }), overwrite: true, ...o }); return output; },
-      part: async (props, from, to, outputLocation, onProgress) => { await renderMedia({ ...base, composition: await comp("Video", props), inputProps: props, codec: "h264", crf: 19, pixelFormat: "yuv420p", x264Preset: "veryfast", imageFormat: "jpeg", jpegQuality: 90, muted: true, frameRange: [from, to - 1], outputLocation, concurrency: +process.env.CONCURRENCY || Math.max(2, Math.min(4, cpus().length)), overwrite: true, onProgress }); return outputLocation; },
+      part: async (props, from, to, outputLocation, onProgress) => { await renderMedia({ ...base, composition: await comp("Video", props), inputProps: props, codec: "h264", crf: 19, pixelFormat: "yuv420p", colorSpace: "bt709", x264Preset: "veryfast", imageFormat: "jpeg", jpegQuality: 90, muted: true, frameRange: [from, to - 1], outputLocation, concurrency: +process.env.CONCURRENCY || Math.max(2, Math.min(4, cpus().length)), overwrite: true, onProgress }); return outputLocation; },
     });
   } finally { await browser.close({ silent: true }).catch(() => {}); }
 };

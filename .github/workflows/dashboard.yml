@@ -1,0 +1,18 @@
+name: Dashboard
+# Gathers everything the app shows into db/state.json after each run, and after a setting is changed in the app.
+on:
+  workflow_dispatch:
+  push: { branches: [main], paths: ["channels/**", "db/ideas/**", "db/kits/**", "hub/config.json", "!db/state.json"] }
+  workflow_run: { workflows: ["Make video", "Post", "Connect account", "Numbers", "Channel ideas", "Channel kit", "Create folder", "Clean up"], types: [completed] }
+permissions: { contents: write }
+concurrency: { group: dashboard, cancel-in-progress: true }
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 20 }
+      - run: node hub/snapshot.mjs && bash hub/save.sh "Dashboard" db/state.json
