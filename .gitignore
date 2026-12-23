@@ -13,6 +13,7 @@ __pycache__/
 *.zip
 *.pem
 accounts.json
+!db/accounts.json
 credentials.json
 studio/public/v/
 studio/src/generated/

@@ -13,5 +13,8 @@ for (const f of files) {
   let t; try { t = git("show", `:${f}`); } catch { continue; }
   if ([...values].some((v) => t.includes(v)) || SHAPES.some((r) => r.test(t))) bad.add(f);
 }
+// db/accounts.json is the public list of connected accounts. It may hold these fields and nothing else, so a login token can never slip in.
+const PUBLIC = new Set(["key", "platform", "handle", "name", "missing", "longUploads", "at", "expired", "error", "analyticsError"]);
+if (files.includes("db/accounts.json")) try { const l = JSON.parse(git("show", ":db/accounts.json")); if (Array.isArray(l) && l.every((a) => a && Object.keys(a).every((k) => PUBLIC.has(k)))) { const t = JSON.stringify(l); if (![...values].some((v) => t.includes(v)) && !SHAPES.some((r) => r.test(t))) bad.delete("db/accounts.json"); } } catch {}
 if (bad.size) { console.error(`::error::Commit blocked: a secret was found in ${[...bad].join(", ")}`); process.exit(1); }
 console.log(`Secret check passed (${files.length} files).`);

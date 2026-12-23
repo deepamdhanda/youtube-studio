@@ -17,13 +17,12 @@ export const findPhoto = async (q, used = new Set()) => {
   throw busy;
 };
 export const fetchMedia = async (v, dir, vid) => {
-  fs.mkdirSync(dir, { recursive: true }); const used = new Set(), credits = [], bad = [];
+  fs.mkdirSync(dir, { recursive: true }); const used = new Set(), credits = [], bad = [], cards = [];
   for (const s of v.scenes) { const y = s.visual; if (y?.type !== "photo") continue;
     let x = null, busy = ""; for (const q of [].concat(y.search)) { x = await findPhoto(q, used).catch((e) => { busy = e.message; return null; }); if (x) break; } 
-    if (!x && busy) { const text = y.caption || [].concat(y.search)[0]; console.log(`scene ${s.id}: ${busy} A text card is used instead.`); s.visual = { type: "headline", text, ...(y.cue ? { cue: y.cue } : {}) }; continue; }
-    if (!x) { bad.push(`scene ${s.id}: no free photo found for "${[].concat(y.search).join('", "')}". Try simpler English words, or use another scene type.`); continue; }
+    if (!x) { const text = y.caption || [].concat(y.search)[0]; console.log(`::warning::scene ${s.id}: ${busy || "no free photo fits"}. A text card is used instead.`); cards.push(`${s.id}: no free photo for "${[].concat(y.search).join('", "')}"`); s.visual = { type: "headline", text, ...(y.cue ? { cue: y.cue } : {}) }; continue; }
     used.add(x.title); const f = `${dir}/${s.id}.jpg`; const r = await fetch(x.url, { headers: UA, signal: AbortSignal.timeout(60000) }); if (!r.ok) { bad.push(`scene ${s.id}: the photo couldn't be downloaded.`); continue; } fs.writeFileSync(`${f}.src`, Buffer.from(await r.arrayBuffer())); must("ffmpeg", ["-y", "-loglevel", "error", "-i", `${f}.src`, "-vf", "scale='min(1920,iw)':-2", "-q:v", "3", "-f", "image2", f]); fs.rmSync(`${f}.src`);
     y.src = `v/${vid}/${s.id}.jpg`; y.credit = `Photo: ${x.author} · ${x.licence} · Wikimedia Commons`; credits.push({ scene: s.id, title: x.title.replace(/^File:/, ""), author: x.author, licence: x.licence, page: x.page }); }
-  return { credits, bad };
+  return { credits, bad, cards };
 };
 if (import.meta.url === pathToFileURL(process.argv[1] || "").href) { const P = args(), v = readJson(P.video), r = await fetchMedia(v, P.media, P.vid); writeJson(P.video, { ...v, credits: r.credits }); console.log(`${r.credits.length} photos.`); if (r.bad.length) { console.log(`FIX THESE:\n- ${r.bad.join("\n- ")}`); process.exit(1); } }
