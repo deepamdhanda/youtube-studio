@@ -1,7 +1,7 @@
 // Finishes a login started in the app. CODE, STATE, REDIRECT, PLATFORM, CHANNEL come in as env. Tokens are stored encrypted.
 import { publish } from "./accounts.mjs";
-import { channelIds, channel, keys, loadAccounts, mergeAccounts, needKey, saveAccounts, saveChannel, str, writeJson } from "./lib.mjs";
-const { CODE, REDIRECT, CHANNEL } = process.env, state = String(process.env.STATE || "").replace(/[^a-z0-9]/gi, "").slice(0, 40) || "unknown", yt = process.env.PLATFORM !== "meta";
+import { channelIds, channel, keys, loadAccounts, mergeAccounts, needKey, readJson, saveAccounts, saveChannel, str, writeJson } from "./lib.mjs";
+const { REDIRECT, CHANNEL } = process.env, CODE = process.env.CODE || readJson(process.env.GITHUB_EVENT_PATH || "none", {}).inputs?.code, state = String(process.env.STATE || "").replace(/[^a-z0-9]/gi, "").slice(0, 40) || "unknown", yt = process.env.PLATFORM !== "meta";
 const result = (o) => writeJson(`db/connect/${state}.json`, { at: new Date().toISOString(), ...o });
 try {
   if (process.env.REMOVE) { const l = loadAccounts().filter((a) => a.key !== process.env.REMOVE); saveAccounts(l); publish(l); for (const id of channelIds()) { const c = channel(id); if (c.postsTo.includes(process.env.REMOVE)) saveChannel(id, { postsTo: c.postsTo.filter((k) => k !== process.env.REMOVE) }); } result({ ok: true, removed: process.env.REMOVE }); process.exit(0); }

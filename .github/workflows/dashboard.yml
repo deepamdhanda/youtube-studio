@@ -2,7 +2,7 @@ name: Dashboard
 # Gathers everything the app shows into db/state.json after each run, and after a setting is changed in the app.
 on:
   workflow_dispatch:
-  push: { branches: [main], paths: ["channels/**", "db/ideas/**", "db/kits/**", "hub/config.json", "!db/state.json"] }
+  push: { branches: [main], paths: ["channels/**", "db/ideas/**", "db/kits/**", "db/*/queue/**", "hub/config.json", "!db/state.json"] }
   workflow_run: { workflows: ["Make video", "Post", "Connect account", "Numbers", "Channel ideas", "Channel kit", "Create folder", "Clean up"], types: [completed] }
 permissions: { contents: write }
 concurrency: { group: dashboard, cancel-in-progress: true }

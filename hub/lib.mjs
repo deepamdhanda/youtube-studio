@@ -73,7 +73,8 @@ export const slotsFor = (db, date, posting) => {
 };
 
 // ---------- database ----------
-export const queueOf = (id) => { const dir = p("db", id, "queue"); try { return fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => readJson(path.join(dir, f))).filter(Boolean).sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || String(a.madeAt).localeCompare(String(b.madeAt))); } catch { return []; } };
+/** Finished videos waiting to be posted. Turned-down ones are kept (nothing unposted is ever deleted) but only listed with all = true. */
+export const queueOf = (id, all = false) => { const dir = p("db", id, "queue"); try { return fs.readdirSync(dir).filter((f) => f.endsWith(".json")).map((f) => readJson(path.join(dir, f))).filter((q) => q && (all || !q.rejected)).sort((a, b) => (a.order ?? 0) - (b.order ?? 0) || String(a.madeAt).localeCompare(String(b.madeAt))); } catch { return []; } };
 export const putQueue = (id, item) => writeJson(`db/${id}/queue/${item.id}.json`, item);
 export const dropQueue = (id, vid) => fs.rmSync(p("db", id, "queue", `${vid}.json`), { force: true });
 export const loadPosts = (id) => ({ posts: [], runs: [], plan: {}, ...readJson(`db/${id}/posts.json`, {}) });

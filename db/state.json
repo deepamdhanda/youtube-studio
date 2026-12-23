@@ -1,0 +1,37 @@
+{
+ "at": "2026-12-23T23:12:14.041Z",
+ "config": {
+  "timezone": "Asia/Kolkata",
+  "voice": {
+   "model": "eleven_flash_v2_5",
+   "creditsPerCharacter": 0.5,
+   "monthlyCredits": 100000,
+   "reelsUse": 60000
+  },
+  "keepPostedDays": 21,
+  "posting": {
+   "days": [
+    "sat"
+   ],
+   "times": [
+    "12:00",
+    "18:00",
+    "20:30"
+   ],
+   "mode": "test",
+   "samples": 2,
+   "auto": true,
+   "keepReady": 1
+  }
+ },
+ "accounts": [],
+ "limits": null,
+ "clock": null,
+ "reach": {},
+ "history": {},
+ "channels": [],
+ "ideas": {
+  "ideas": []
+ },
+ "kits": []
+}
