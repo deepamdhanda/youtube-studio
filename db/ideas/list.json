@@ -1,0 +1,364 @@
+{
+ "at": "2026-12-23T23:18:12.239Z",
+ "error": null,
+ "ideas": [
+  {
+   "id": "kaise-bana",
+   "name": "Kaise Bana?",
+   "topic": "Hindi 3D stories of how one big or everyday thing was designed, built and made to work",
+   "score": 80,
+   "scoreWhy": "Up: your best reel is this type, Hindi demand is proven, 3D by code fits well. Down: Hindi pay per view is low and one giant channel leads.",
+   "whyNow": "YouTube says it reached 120 million+ adults on TV screens in India by May 2026, up from 75 million+ in April 2025. TV suits longer videos. One big Hindi engineering channel looks quiet now. New channels need 8,000 watch hours from 1 Feb 2027.",
+   "facts": [
+    {
+     "text": "Professor Of How (India, 3D explainers) has 16.4 million subscribers and gained about 200,000 in 28 days. Its biggest hits are Shorts.",
+     "source": "https://vidiq.com/youtube-stats/channel/@professorofhow/"
+    },
+    {
+     "text": "JAES Company Hindi has 1.38 million subscribers from 143 videos. Its electric train video has 20.9 million views. It now gets only about 2,593 views a day.",
+     "source": "https://vidiq.com/youtube-stats/channel/@sabincivilhindi/"
+    },
+    {
+     "text": "YouTube reached 120 million+ adults on connected TVs in India by May 2026, up from 75 million+ in April 2025 (YouTube's own figure).",
+     "source": "https://www.markhub24.com/post/youtube-reaches-120-million-ctv-viewers-in-india"
+    }
+   ],
+   "guesses": [
+    "The quiet Hindi engineering channel leaves room for a new one.",
+    "Everyday objects may pull more first clicks than giant projects.",
+    "People who liked an 18-second reel may also watch 10 minutes."
+   ],
+   "ownData": "Best sign you have: 'Dhakkan gol kyun hota hai' got 13,440 views and Panama Canal 1,107. The page median is 181. But that is two reels, one may be luck, and there are no long videos yet. Not proof.",
+   "audience": "Hindi-speaking students, young workers and curious families in India, on phones and TVs",
+   "language": "hi",
+   "country": "IN",
+   "competition": "medium",
+   "competitionWhy": "Professor Of How is huge, but its top hits are Shorts. We found few active Hindi channels making long building stories.",
+   "channels": [
+    {
+     "name": "Professor Of How",
+     "url": "https://www.youtube.com/@professorofhow",
+     "note": "16.4M subscribers. Clear 3D views of how things work inside."
+    },
+    {
+     "name": "JAES Company Hindi",
+     "url": "https://www.youtube.com/@sabincivilhindi",
+     "note": "1.38M subscribers. Simple Hindi engineering with 3D models. Quiet now."
+    },
+    {
+     "name": "Jared Owen",
+     "url": "https://www.youtube.com/@jaredowen",
+     "note": "4.46M subscribers, only 122 videos. Slow, careful 3D tours (English)."
+    }
+   ],
+   "earnings": {
+    "low": 40,
+    "high": 55,
+    "currency": "USD",
+    "basis": "Monthly, at 100,000 views and $0.40-0.55 per 1,000 (RevenueLab, South Asia). Only after passing YouTube's earning rules. Most new channels earn nothing in the first months."
+   },
+   "automation": "medium",
+   "automationWhy": "Code can draw simple 3D parts and cutaways. Each video still needs a new model and a check that the engineering is right.",
+   "risks": [
+    "A wrong mechanism in 3D will be noticed fast and hurts trust.",
+    "Same layout every week can look like a template to YouTube.",
+    "Low Hindi pay means you need many views."
+   ],
+   "videos": [
+    "Manhole ka dhakkan gol kyun hota hai? Poori kahani",
+    "Panama Canal: jahaaz 26 metre upar kaise chadhta hai",
+    "Chenab Bridge: nadi se 359 metre upar pul kaise bana"
+   ],
+   "at": "2026-12-23T23:18:06.699Z"
+  },
+  {
+   "id": "the-cargo-map",
+   "name": "The Cargo Map",
+   "topic": "English stories of how ships, ports and trade routes move the things we use, told with maps and 3D",
+   "score": 74,
+   "scoreWhy": "Up: English can pay more, maps and ships are easy to draw by code, plenty of real stories. Down: strong rivals and no English results of your own.",
+   "whyNow": "Shipping is in the news. In August 2026 a company paid a record $5.3 million for priority passage through the Panama Canal. Each event like this is a fresh, true story. Your canal reel was also your page's fourth best.",
+   "facts": [
+    {
+     "text": "Casual Navigation has 634,000 subscribers. Its video on why ships are painted red below the waterline has 12.3 million views.",
+     "source": "https://vidiq.com/youtube-stats/channel/@casualnavigation/"
+    },
+    {
+     "text": "Wendover Productions has 4.92 million subscribers and averages about 136,532 views a day.",
+     "source": "https://vidiq.com/youtube-stats/channel/@wendoverproductions/"
+    },
+    {
+     "text": "In August 2026 SK Gas paid a record $5.3 million for priority passage of one gas tanker through the Panama Canal.",
+     "source": "https://en.wikipedia.org/wiki/Panama_Canal"
+    },
+    {
+     "text": "About 80% of international trade goes by sea, according to UNCTAD in 2020.",
+     "source": "https://en.wikipedia.org/wiki/Maritime_transport"
+    }
+   ],
+   "guesses": [
+    "A good English AI voice will be accepted if the research is strong.",
+    "Many viewers would come from the US, UK and Europe, where ads pay more.",
+    "Following one object, like a banana, may beat general trade topics."
+   ],
+   "ownData": "Weak support. Your Panama Canal reel got 1,107 views against a page median of 181. But it is one short Hindi reel. You have no English or long video numbers, so this is not proven.",
+   "audience": "English-speaking adults worldwide who like maps, ships, travel and how the world works",
+   "language": "en",
+   "country": "US",
+   "competition": "high",
+   "competitionWhy": "Wendover and Half as Interesting are large and polished. Ships and ports alone is a smaller corner with room for new angles.",
+   "channels": [
+    {
+     "name": "Wendover Productions",
+     "url": "https://www.youtube.com/@wendoverproductions",
+     "note": "4.92M subscribers. Turns transport and trade into clear stories."
+    },
+    {
+     "name": "Half as Interesting",
+     "url": "https://www.youtube.com/@halfasinteresting",
+     "note": "2.95M subscribers. Short, funny videos on one odd question."
+    },
+    {
+     "name": "Casual Navigation",
+     "url": "https://www.youtube.com/@casualnavigation",
+     "note": "634K subscribers. Simple ship animations. One question per video."
+    }
+   ],
+   "earnings": {
+    "low": 200,
+    "high": 600,
+    "currency": "USD",
+    "basis": "Monthly, 100,000 views at $2-6 per 1,000. $6 is RevenueLab's US education rate; $2 is our cautious guess. Needs YouTube approval. Most new channels earn nothing in the first months."
+   },
+   "automation": "easy",
+   "automationWhy": "Maps, routes, charts and low-poly ships are natural for code. One ship and port kit can be reused with new stories.",
+   "risks": [
+    "Viewers will compare you with very polished channels.",
+    "Trade stories can slide into politics. Stay on ships, routes and costs.",
+    "Trade numbers go out of date. Show the year on screen."
+   ],
+   "videos": [
+    "Why One Ship Paid $5.3 Million to Skip the Queue",
+    "The Journey of a Banana Before It Reaches Your Shop",
+    "Why Ships Are Painted Red Below the Water"
+   ],
+   "at": "2026-12-23T23:18:06.708Z"
+  },
+  {
+   "id": "rann-neeti",
+   "name": "Rann Neeti",
+   "topic": "Hindi stories of old battles and forts, showing the plan and the turning point on moving maps",
+   "score": 71,
+   "scoreWhy": "Up: your Mahabharat war reels beat your page's usual views, and maps suit code. Down: very low Hindi pay, and history can upset people.",
+   "whyNow": "Indian history sells. The film Chhaava made about Rs 797 crore worldwide in 2025. The Hindi history channel we checked gets modest daily views today. Clear map-based battle stories in Hindi look less common than in English.",
+   "facts": [
+    {
+     "text": "Historic Hindi has 3.01 million subscribers. Its Battle of Saragarhi video has 8.8 million views. It now averages about 12,113 views a day.",
+     "source": "https://vidiq.com/youtube-stats/channel/@historichindi/"
+    },
+    {
+     "text": "Kings and Generals (English) has 4.23 million subscribers and averages about 401,562 views a day.",
+     "source": "https://vidiq.com/youtube-stats/channel/@kingsandgenerals/"
+    },
+    {
+     "text": "The history film Chhaava earned Rs 797.34 crore worldwide by 20 April 2025.",
+     "source": "https://en.wikipedia.org/wiki/Chhaava"
+    }
+   ],
+   "guesses": [
+    "Hindi viewers want the battle plan on a map, not only praise of heroes.",
+    "Film fans may search for the real history behind the film.",
+    "Forts and clever escapes may work better than plain battle lists."
+   ],
+   "ownData": "Good early sign: Akshauhini got 6,471 views and Chakravyuh 2,820. The page median is 88. But both are epic stories, not history, and were posted when other reels also did well. Not enough to prove it.",
+   "audience": "Hindi-speaking men and women, about 18 to 45, who like kings, forts, strategy and history films",
+   "language": "hi",
+   "country": "IN",
+   "competition": "medium",
+   "competitionWhy": "Many Hindi history channels exist. We found few that explain battles step by step with moving maps.",
+   "channels": [
+    {
+     "name": "Historic Hindi",
+     "url": "https://www.youtube.com/@historichindi",
+     "note": "3.01M subscribers. Strong Hindi titles on known history topics."
+    },
+    {
+     "name": "Kings and Generals",
+     "url": "https://www.youtube.com/@kingsandgenerals",
+     "note": "4.23M subscribers. Moving battle maps with clear stories (English)."
+    },
+    {
+     "name": "HistoryMarche",
+     "url": "https://www.youtube.com/@historymarche",
+     "note": "1.34M subscribers. One battle at a time, move by move (English)."
+    }
+   ],
+   "earnings": {
+    "low": 13,
+    "high": 27,
+    "currency": "USD",
+    "basis": "Monthly, 100,000 views at Rs 12-25 per 1,000 (FluxNote, Indian history; no method given). Needs YouTube approval. Most new channels earn nothing in the first months."
+   },
+   "automation": "easy",
+   "automationWhy": "Moving maps, army blocks, forts and timelines are simple to draw by code. Checking facts takes the most care.",
+   "risks": [
+    "Religion, caste or region pride can cause angry comments and reports.",
+    "Old sources disagree on army sizes. Say so in the video.",
+    "Do not use real suffering for shock. Keep it on planning."
+   ],
+   "videos": [
+    "Panipat 1761: khaane ki kami ne jung kaise badal di",
+    "Saragarhi: 21 sipahi aur ek chhoti chowki ka plan",
+    "Pratapgad: Shivaji ne jagah pehle kyun chuni"
+   ],
+   "at": "2026-12-23T23:18:06.711Z"
+  },
+  {
+   "id": "where-words-travel",
+   "name": "Where Words Travel",
+   "topic": "English stories of where words, names and alphabets came from, shown on maps and timelines",
+   "score": 66,
+   "scoreWhy": "Up: endless real stories, low picture needs, worldwide audience. Down: top channels lean on a likeable host, and you have no test of this topic.",
+   "whyNow": "English has about 1.49 billion speakers, and most learned it as a second language. An India angle is fresh: many English words came from Indian languages. New channels need 8,000 watch hours from 1 Feb 2027, so topics that stay useful help.",
+   "facts": [
+    {
+     "text": "RobWords has 1.03 million subscribers from only 119 videos. Its video on the NATO phonetic alphabet has 6.3 million views.",
+     "source": "https://vidiq.com/youtube-stats/channel/@robwords/"
+    },
+    {
+     "text": "Words Unravelled has 165,000 subscribers, gained about 1,000 in 28 days and averages about 26,472 views a day.",
+     "source": "https://vidiq.com/youtube-stats/channel/@wordsunravelled/"
+    },
+    {
+     "text": "English has about 1,493 million speakers. About 1,121 million of them use it as a second language (Ethnologue 2026).",
+     "source": "https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers"
+    },
+    {
+     "text": "Hobson-Jobson, an 1886 dictionary of Anglo-Indian words, holds over 2,000 entries. That is a deep well of stories.",
+     "source": "https://en.wikipedia.org/wiki/Hobson-Jobson"
+    }
+   ],
+   "guesses": [
+    "Maps of a word's journey can replace a friendly face on screen.",
+    "The India-to-English angle is less covered than Latin and Greek.",
+    "Viewers will accept an AI voice if it says old words correctly."
+   ],
+   "ownData": "No proof here. None of your pages has tested words or language. Your quiz reels show some people like small facts, but most quizzes stayed under 1,500 views. Treat this as a fresh test.",
+   "audience": "English speakers and learners worldwide who enjoy history, travel and surprising facts",
+   "language": "en",
+   "country": "US",
+   "competition": "medium",
+   "competitionWhy": "Several channels have over 1 million subscribers, but we found fewer telling one word's journey on a map.",
+   "channels": [
+    {
+     "name": "RobWords",
+     "url": "https://www.youtube.com/@robwords",
+     "note": "1.03M subscribers, 119 videos. Simple questions, warm telling."
+    },
+    {
+     "name": "NativLang",
+     "url": "https://www.youtube.com/@nativlang",
+     "note": "1.07M subscribers. What old languages sounded like. Top video: 17.9M views."
+    },
+    {
+     "name": "Words Unravelled",
+     "url": "https://www.youtube.com/@wordsunravelled",
+     "note": "165K subscribers. Friendly talks on where words come from."
+    }
+   ],
+   "earnings": {
+    "low": 200,
+    "high": 600,
+    "currency": "USD",
+    "basis": "Monthly, 100,000 views at $2-6 per 1,000. $6 is RevenueLab's US education rate; $2 is our cautious guess. Needs YouTube approval. Most new channels earn nothing in the first months."
+   },
+   "automation": "easy",
+   "automationWhy": "Needs maps, moving letters, timelines and free old pictures. The hard part is making the voice say old words correctly.",
+   "risks": [
+    "AI voice may say foreign or old words wrong. Check each one.",
+    "Many popular word stories are myths. Use good dictionaries.",
+    "Too much moving text can look like a slideshow."
+   ],
+   "videos": [
+    "How Shampoo Travelled from India to Your Bathroom",
+    "Why Is It Called a Jungle? One Word, Two Worlds",
+    "The Secret Journey of the Number Zero's Name"
+   ],
+   "at": "2026-12-23T23:18:06.714Z"
+  },
+  {
+   "id": "brand-ki-kahani",
+   "name": "Brand Ki Kahani",
+   "topic": "Hindi stories of how Indian brands began, nearly failed and grew, with timelines and simple charts",
+   "score": 60,
+   "scoreWhy": "Up: famous names, clear stories, charts suit code. Down: crowded topic, brand picture limits, and your own business reels are weak.",
+   "whyNow": "Big home brands are still growing. Amul's 2025 revenue was about Rs 90,000 crore. Haldiram's made Rs 12,800 crore in FY24. People know these names but may not know the full story. Many videos exist, so better research must be your edge.",
+   "facts": [
+    {
+     "text": "Backstage with Millionaires has 1.08 million subscribers. Its video asking why Boat is failing has over 1 million views.",
+     "source": "https://vidiq.com/youtube-stats/channel/@backstagewithmillionaires/"
+    },
+    {
+     "text": "StartupGyaan has 495,000 subscribers. Its Indigo Airlines story has 633,864 views, but the channel now averages only about 7,216 views a day.",
+     "source": "https://vidiq.com/youtube-stats/channel/@startupgyaan/"
+    },
+    {
+     "text": "Haldiram's began in 1937 as a sweets and namkeen shop in Bikaner. FY24 revenue was Rs 12,800 crore.",
+     "source": "https://en.wikipedia.org/wiki/Haldiram%27s"
+    },
+    {
+     "text": "Amul's group had revenue of Rs 90,000 crore in 2025 and is controlled by 3.6 million milk producers.",
+     "source": "https://en.wikipedia.org/wiki/Amul"
+    }
+   ],
+   "guesses": [
+    "Old home brands may work better than new startups.",
+    "The moment a brand almost failed may hold viewers longest.",
+    "Business viewers in India may bring better ads than history viewers."
+   ],
+   "ownData": "Your numbers warn against this. Scale with Deep has 5 reels with a median of 59 views and a best of 175. Those are seller tips, not brand stories, and 5 reels is tiny. It proves nothing either way.",
+   "audience": "Hindi-speaking students, shop owners and young workers in India who like business stories",
+   "language": "hi",
+   "country": "IN",
+   "competition": "high",
+   "competitionWhy": "Big channels already cover Indian companies, and we found many Hindi videos on Haldiram's alone.",
+   "channels": [
+    {
+     "name": "Think School",
+     "url": "https://www.youtube.com/@thinkschool",
+     "note": "6.66M subscribers. Strong case studies with one clear lesson."
+    },
+    {
+     "name": "Backstage with Millionaires",
+     "url": "https://www.youtube.com/@backstagewithmillionaires",
+     "note": "1.08M subscribers. Good 'why is it failing' stories on Indian brands."
+    },
+    {
+     "name": "StartupGyaan",
+     "url": "https://www.youtube.com/@startupgyaan",
+     "note": "495K subscribers. Simple Hindi company stories. Views are slow now."
+    }
+   ],
+   "earnings": {
+    "low": 21,
+    "high": 43,
+    "currency": "USD",
+    "basis": "Monthly, 100,000 views at Rs 20-40 per 1,000 (FluxNote, Indian business stories; no method given). Needs YouTube approval. Most new channels earn nothing in the first months."
+   },
+   "automation": "medium",
+   "automationWhy": "Charts, shops and timelines are easy by code. Free brand photos are few, and every money figure needs a source.",
+   "risks": [
+    "A wrong claim about a company can bring a legal complaint.",
+    "Logos and old ads may be protected. Draw your own pictures.",
+    "Never tell viewers to buy shares. Tell the story only."
+   ],
+   "videos": [
+    "Haldiram's: Bikaner ki chhoti dukaan se Rs 12,800 crore tak",
+    "Amul: 36 lakh doodh waalon ne brand kaise banaya",
+    "Parle-G itna sasta kaise raha?"
+   ],
+   "at": "2026-12-23T23:18:06.718Z"
+  }
+ ],
+ "past": []
+}

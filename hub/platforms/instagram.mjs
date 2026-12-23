@@ -5,8 +5,8 @@ import fs from "node:fs";
 import { trackedBody, wait } from "../progress.mjs";
 
 const VERSION = process.env.INSTAGRAM_API_VERSION || "v27.0";
-const GRAPH = `https://graph.facebook.com/${VERSION}`;
-const UPLOAD = `https://rupload.facebook.com/ig-api-upload/${VERSION}`;
+const GRAPH = process.env.META_GRAPH || `https://graph.facebook.com/${VERSION}`;
+const UPLOAD = process.env.META_UPLOAD || `https://rupload.facebook.com/ig-api-upload/${VERSION}`;
 const METRICS = ["views", "reach", "likes", "comments", "shares", "saved", "total_interactions", "ig_reels_avg_watch_time"];
 
 const SCOPES = ["instagram_basic", "instagram_content_publish", "pages_show_list", "pages_read_engagement", "instagram_manage_insights", "business_management"];

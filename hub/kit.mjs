@@ -25,3 +25,4 @@ if (process.argv[1]?.endsWith("kit.mjs")) try {
     const k = { at: new Date().toISOString(), idea: id, pick: 0, ...j, names: await names(j.names), titles: j.titles.slice(0, 20), keywords: (j.keywords || []).slice(0, 25), categoryName: CATEGORIES[j.categoryId] || "Education" }; const first = k.names.findIndex((n) => n.handleState === "free"); k.pick = Math.max(0, first); writeJson(file, k); await art(k).then(() => writeJson(file, { ...k, artAt: new Date().toISOString() })).catch((e) => writeJson(file, { ...k, error: `The pictures couldn't be drawn: ${str(e.message, 200)}` })); console.log(`Kit ready: ${k.names[k.pick].name}`);
   }
 } catch (e) { if (e.usage) logClaude("kit", e.usage, e.message); if (okId(id)) writeJson(file, { ...readJson(file, {}), at: new Date().toISOString(), error: str(e.message, 300), ...(readJson(file)?.names ? {} : { state: "failed" }) }); fail(e); }
+process.exit(0);

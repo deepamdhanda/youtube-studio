@@ -25,4 +25,5 @@ if (import.meta.url === pathToFileURL(process.argv[1] || "").href) {
       for (let i = 1; ; i++) { const t = Date.now(); try { let last = 0; await withBrowser(P.bundle, (r) => r.part(tl, x.from, x.to, partFile(P, n), ({ progress }) => { if (progress - last > 0.2) { last = progress; console.log(`part ${n}: ${Math.round(progress * 100)} %`); } })); if (!good(P, x)) throw new Error("the part came out incomplete"); const s = (Date.now() - t) / 1000; console.log(`part ${n}: ${x.to - x.from} frames in ${Math.round(s)} s (${(s / (x.to - x.from)).toFixed(2)} s a frame)`); break; } catch (e) { console.error(`part ${n}, try ${i}: ${e.message}`); fs.rmSync(partFile(P, n), { force: true }); if (i === 3) throw e; } }
     }
   }
+  process.exit(process.exitCode ?? 0); // a leftover browser handle must not keep the machine waiting
 }

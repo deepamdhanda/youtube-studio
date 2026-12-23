@@ -23,7 +23,7 @@ export const trackedBody = (data, onProgress, gate) => {
 
 /** Waits ms, checking the gate every second: a pause stretches the wait, a cancel ends it at once. */
 export const wait = async (ms, gate) => {
-  const end = Date.now() + ms;
+  const end = Date.now() + (process.env.FAST_RETRY ? 10 : ms);
   while (Date.now() < end) {
     await new Promise((r) => setTimeout(r, Math.min(1000, end - Date.now())));
     if (gate) await gate();

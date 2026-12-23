@@ -7,8 +7,8 @@ import { trackedBody, wait } from "../progress.mjs";
 import { handleCallback as metaCallback } from "./instagram.mjs";
 
 const VERSION = process.env.INSTAGRAM_API_VERSION || "v27.0";
-const GRAPH = `https://graph.facebook.com/${VERSION}`;
-const UPLOAD = `https://rupload.facebook.com/video-upload/${VERSION}`;
+const GRAPH = process.env.META_GRAPH || `https://graph.facebook.com/${VERSION}`;
+const UPLOAD = process.env.META_UPLOAD || `https://rupload.facebook.com/video-upload/${VERSION}`;
 const SCOPES = ["pages_show_list", "pages_read_engagement", "pages_manage_posts", "business_management"];
 
 export const platform = {

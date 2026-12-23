@@ -18,3 +18,4 @@ await withBrowser(b, async (r) => { for (let i = 0; i < S.length; i++) await r.s
 console.log(`${S.length} scenes in ${Math.round((Date.now() - t) / 1000)} s`); console.log(bad.map((x) => `${x.id}: ${x.bad.join("; ")}`).join("\n") || "no layout problems");
 writeFileSync(`${out}/list.txt`, S.map((x, i) => `${i} ${x.type}`).join("\n"));
 for (let k = 0; k < S.length; k += 15) execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-start_number", String(k), "-i", `${out}/%02d.jpg`, "-frames:v", "1", "-vf", "scale=512:-1,tile=3x5:padding=6", `${out}/sheet${k / 15}.jpg`]);
+process.exit(0);

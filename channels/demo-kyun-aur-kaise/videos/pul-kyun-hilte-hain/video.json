@@ -1,0 +1,8855 @@
+{
+ "lang": "hi",
+ "minutes": 9,
+ "mood": "curious",
+ "topic": "Pul hilte kyun hain, aur kaun sa hilna khatarnak hai",
+ "idea": "",
+ "titles": [
+  "पुल हिलते क्यों हैं? जो नहीं हिलता, वो टूट जाता है",
+  "64 km/h की हवा ने इतना बड़ा पुल कैसे तोड़ दिया?",
+  "फ़्लाईओवर हिलता है तो डरें या नहीं? 5 पुलों का सच"
+ ],
+ "bestTitle": 1,
+ "titleWhy": "A small number against a huge result, and the answer is only in the video.",
+ "description": "सिर्फ़ 64 km/h की हवा, और चार महीने पुराना पुल टूटकर पानी में। जबकि जापान का एक पुल 286 km/h की हवा के लिए बना है, और वह भी हिलता है।\n\nइस वीडियो में पाँच असली पुलों से समझिए कि पुल को हिलना क्यों चाहिए, फ़्लाईओवर पर टक टक की आवाज़ क्यों आती है, सैनिक पुल पर क़दम क्यों नहीं मिलाते, लंदन का नया पुल खुलते ही क्यों बंद हुआ, और टकोमा पुल को असल में किसने तोड़ा।\n\nआपके शहर का कौन सा पुल सबसे ज़्यादा हिलता है? कमेंट में बताइए।",
+ "tags": [
+  "pul kyun hilte hain",
+  "tacoma narrows bridge hindi",
+  "bridge engineering hindi",
+  "expansion joint",
+  "pamban bridge",
+  "millennium bridge london",
+  "akashi kaikyo bridge",
+  "howrah bridge",
+  "resonance in hindi",
+  "flutter",
+  "civil engineering hindi",
+  "science in hindi",
+  "flyover kyun hilta hai"
+ ],
+ "thumbs": [
+  {
+   "text": "सिर्फ़ *64 km/h*?",
+   "tag": "1940",
+   "layout": "left",
+   "color": "#ffc93c",
+   "scene": {
+    "place": "sea",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -7.093333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       7.068997487803816,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -6.08,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       19.984698577944087,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -5.066666666666666,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       29.444863728670914,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -4.053333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       33.81374444252129,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -3.04,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       32.335921554035224,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -2.0266666666666664,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       25.26692406623141,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -1.0133333333333328,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       13.829045864577202,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       4.1637991171010006e-15,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       1.0133333333333336,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       -13.829045864577195,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       2.0266666666666673,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       -25.266924066231397,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       3.039999999999999,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       -32.33592155403522,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       4.053333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       -33.81374444252129,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       5.066666666666666,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       -29.444863728670914,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       6.08,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       -19.984698577944094,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       7.093333333333332,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "rot": [
+       -7.068997487803836,
+       0,
+       0
+      ]
+     }
+    ],
+    "camera": {
+     "yaw": 40,
+     "pitch": 10,
+     "zoom": 1.35
+    }
+   }
+  },
+  {
+   "text": "हिलना *ज़रूरी* है?",
+   "layout": "right",
+   "color": "#4cc9f0",
+   "scene": {
+    "place": "city",
+    "time": "sunset",
+    "things": [
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       18,
+       0.8,
+       6
+      ],
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "color": "#4cc9f0",
+      "rot": [
+       0,
+       0,
+       -8
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.6,
+       3.4
+      ],
+      "at": [
+       -7,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.6,
+       3.4
+      ],
+      "at": [
+       7,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "truck",
+      "at": [
+       0,
+       4.6,
+       0
+      ],
+      "ry": 90,
+      "color": "#ef476f"
+     }
+    ],
+    "camera": {
+     "yaw": 24,
+     "pitch": 12,
+     "zoom": 1.1
+    }
+   }
+  },
+  {
+   "text": "*पुल* टूटा क्यों?",
+   "tag": "सच",
+   "layout": "top",
+   "color": "#ef476f",
+   "scene": {
+    "place": "sea",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.8,
+       4
+      ],
+      "at": [
+       -6,
+       4,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       -14
+      ],
+      "color": "#ef476f"
+     },
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.8,
+       4
+      ],
+      "at": [
+       6,
+       4,
+       0
+      ],
+      "rot": [
+       0,
+       0,
+       14
+      ],
+      "color": "#ef476f"
+     },
+     {
+      "kind": "car",
+      "at": [
+       -5,
+       5,
+       0
+      ],
+      "ry": 90,
+      "color": "#ffd166"
+     }
+    ],
+    "camera": {
+     "yaw": 14,
+     "pitch": 12,
+     "zoom": 1
+    }
+   }
+  }
+ ],
+ "bestThumb": 0,
+ "sources": [
+  {
+   "id": "tacoma",
+   "title": "Tacoma Narrows Bridge (1940), Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+  },
+  {
+   "id": "aps",
+   "title": "November 7, 1940: Collapse of the Tacoma Narrows Bridge, American Physical Society",
+   "url": "https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge"
+  },
+  {
+   "id": "akashi",
+   "title": "Akashi Kaikyo Bridge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+  },
+  {
+   "id": "heat",
+   "title": "Thermal expansion, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Thermal_expansion"
+  },
+  {
+   "id": "joint",
+   "title": "Expansion joint, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Expansion_joint"
+  },
+  {
+   "id": "bearing",
+   "title": "Bridge bearing, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bridge_bearing"
+  },
+  {
+   "id": "brough",
+   "title": "Broughton Suspension Bridge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Broughton_Suspension_Bridge"
+  },
+  {
+   "id": "res",
+   "title": "Mechanical resonance, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mechanical_resonance"
+  },
+  {
+   "id": "london",
+   "title": "Millennium Bridge, London, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Millennium_Bridge,_London"
+  },
+  {
+   "id": "pib",
+   "title": "New Pamban Bridge, Press Information Bureau, Government of India",
+   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895"
+  },
+  {
+   "id": "pamban",
+   "title": "New Pamban Bridge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/New_Pamban_Bridge"
+  },
+  {
+   "id": "howrah",
+   "title": "Howrah Bridge, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Howrah_Bridge"
+  },
+  {
+   "id": "sealink",
+   "title": "Bandra–Worli Sea Link, Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bandra%E2%80%93Worli_Sea_Link"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Opened 1 July 1940, fell 7 November",
+   "source": "tacoma",
+   "find": "It opened to traffic on July 1, 1940, and dramatically collapsed into Puget Sound on November 7 of the same year"
+  },
+  {
+   "text": "Wind of 64 km/h",
+   "source": "tacoma",
+   "find": "collapsed in 40-mile-per-hour (64 km/h) winds"
+  },
+  {
+   "text": "Twisting that grew",
+   "source": "tacoma",
+   "find": "oscillated in an alternating twisting motion that gradually increased in amplitude until the deck tore apart"
+  },
+  {
+   "text": "Tubby, three legs",
+   "source": "tacoma",
+   "find": "dog Tubby, with only three legs"
+  },
+  {
+   "text": "New bridge 1950",
+   "source": "tacoma",
+   "find": "in 1950, a new Tacoma Narrows Bridge opened in the same location"
+  },
+  {
+   "text": "Resonance is called an error",
+   "source": "aps",
+   "find": "one of the captions erroneously mentioned"
+  },
+  {
+   "text": "286 km/h design",
+   "source": "akashi",
+   "find": "withstand winds of 286 kilometres per hour"
+  },
+  {
+   "text": "Up to 2 m a day",
+   "source": "akashi",
+   "find": "the bridge can expand because of heat by up to 2 m"
+  },
+  {
+   "text": "Quake: span 1 m longer",
+   "source": "akashi",
+   "find": "the central span had to be increased by 1 m"
+  },
+  {
+   "text": "190 derailments",
+   "source": "heat",
+   "find": "190 train derailments during 1998–2002 in the US alone"
+  },
+  {
+   "text": "Bridges need joints",
+   "source": "heat",
+   "find": "Large structures such as railways and bridges need expansion joints"
+  },
+  {
+   "text": "Joints allow movement",
+   "source": "joint",
+   "find": "Bridge expansion joints are designed to allow for continuous traffic between structures while accommodating movement"
+  },
+  {
+   "text": "Rubber bearings",
+   "source": "bearing",
+   "find": "A common form of modern bridge bearing is the elastomeric bridge bearing"
+  },
+  {
+   "text": "74 soldiers",
+   "source": "brough",
+   "find": "a detachment of 74 men returned to barracks"
+  },
+  {
+   "text": "Stepped in time",
+   "source": "brough",
+   "find": "humour it by the manner in which they stepped"
+  },
+  {
+   "text": "About 40 fell",
+   "source": "brough",
+   "find": "throwing about forty of the soldiers into the water or against the chains"
+  },
+  {
+   "text": "Break step order",
+   "source": "brough",
+   "find": "troops should \"break step\" when crossing a bridge"
+  },
+  {
+   "text": "Albert Bridge sign",
+   "source": "res",
+   "find": "This sign on the Albert Bridge, London warns soldiers to break step"
+  },
+  {
+   "text": "90,000 people, 2,000 at once",
+   "source": "london",
+   "find": "crossed by 90,000 people, with up to 2,000 on the bridge at a time"
+  },
+  {
+   "text": "70 mm",
+   "source": "london",
+   "find": "the maximum sway was around 70 millimetres"
+  },
+  {
+   "text": "37 dampers",
+   "source": "london",
+   "find": "retrofitting 37 viscous fluid dampers"
+  },
+  {
+   "text": "52 tuned mass dampers",
+   "source": "london",
+   "find": "52 tuned mass dampers add inertia"
+  },
+  {
+   "text": "£5 million",
+   "source": "london",
+   "find": "The work took from May 2001 to January 2002 and cost £5 million"
+  },
+  {
+   "text": "700 staff test",
+   "source": "london",
+   "find": "tests were conducted by 700 staff"
+  },
+  {
+   "text": "72.5 m span, 17 m up",
+   "source": "pib",
+   "find": "The 72.5-meter navigational span can be lifted up to 17 meters"
+  },
+  {
+   "text": "2.07 km, first in India",
+   "source": "pib",
+   "find": "2.07-kilometre-long"
+  },
+  {
+   "text": "Old bridge 1914",
+   "source": "pamban",
+   "find": "opened in February 1914"
+  },
+  {
+   "text": "Closed 2022, corrosion",
+   "source": "pamban",
+   "find": "weakened significantly due to corrosion"
+  },
+  {
+   "text": "100,000 vehicles",
+   "source": "howrah",
+   "find": "daily traffic of approximately 100,000 vehicles"
+  },
+  {
+   "text": "No nuts and bolts",
+   "source": "howrah",
+   "find": "The bridge does not have nuts and bolts"
+  },
+  {
+   "text": "Seismic arresters, 7.0",
+   "source": "sealink",
+   "find": "withstand earthquakes measuring up to 7.0 on the Richter scale"
+  }
+ ],
+ "clips": [
+  {
+   "from": "flyover",
+   "to": "scale",
+   "title": "फ़्लाईओवर हिलता क्यों है?",
+   "caption": "Agli baar flyover kaanpe to yaad rakhna."
+  },
+  {
+   "from": "broughton",
+   "to": "swing",
+   "title": "74 सैनिकों ने पुल तोड़ दिया",
+   "caption": "Kadam milana mehnga pad gaya."
+  },
+  {
+   "from": "crowd",
+   "to": "boat",
+   "title": "90,000 लोग, और पुल डगमगा गया",
+   "caption": "London ka Wobbly Bridge."
+  }
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "say": "सात नवंबर, उन्नीस सौ चालीस। अमेरिका का एक बड़ा पुल कपड़े की तरह मरोड़ खा रहा है।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -7.093333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 5.405703961261745,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -6.08,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 15.282416559604298,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -5.066666666666666,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 22.516660498395403,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -4.053333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 25.85756927957511,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -3.04,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 24.727469423673995,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -2.0266666666666664,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 19.32176546241225,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -1.0133333333333328,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 10.5751527199708,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 3.184081677783118e-15,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       1.0133333333333336,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -10.575152719970795,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       2.0266666666666673,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -19.32176546241225,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       3.039999999999999,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -24.72746942367399,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       4.053333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -25.85756927957511,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       5.066666666666666,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -22.516660498395403,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       6.08,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -15.282416559604307,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       7.093333333333332,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -5.405703961261756,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "अमेरिका"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -11,
+       5,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.5,
+       4.2
+      ],
+      "at": [
+       11,
+       5,
+       0
+      ],
+      "color": "#8d99ae"
+     }
+    ],
+    "camera": [
+     {
+      "move": "push",
+      "yaw": 24,
+      "pitch": 9,
+      "zoom": 1.25
+     }
+    ],
+    "headline": "7 November *1940*"
+   },
+   "chapter": "शुरुआत"
+  },
+  {
+   "id": "four-months",
+   "say": "यह पुल बूढ़ा नहीं था। इसे खुले हुए सिर्फ़ चार महीने हुए थे।",
+   "visual": {
+    "type": "timeline",
+    "title": "Tacoma Narrows, America",
+    "items": [
+     {
+      "when": "1 July 1940",
+      "text": "Pul khula",
+      "cue": "खुले"
+     },
+     {
+      "when": "7 November 1940",
+      "text": "Pul gira",
+      "cue": "चार महीने"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wind-speed",
+   "say": "और हवा की रफ़्तार? क़रीब चौंसठ किलोमीटर प्रति घंटा। हाईवे पर कार इससे तेज़ चलती है।",
+   "visual": {
+    "type": "number",
+    "value": 64,
+    "suffix": " km/h",
+    "label": "Hawa ki raftaar",
+    "over": "Bas itni"
+   }
+  },
+  {
+   "id": "fall",
+   "say": "कुछ ही देर में पुल का बीच का हिस्सा टूटकर सीधे पानी में जा गिरा।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       7,
+       0.6,
+       4
+      ],
+      "at": [
+       -9.5,
+       5,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "box",
+      "size": [
+       7,
+       0.6,
+       4
+      ],
+      "at": [
+       9.5,
+       5,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "id": "mid",
+      "kind": "box",
+      "size": [
+       11,
+       0.6,
+       4
+      ],
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "to": [
+        0,
+        -1.2,
+        0
+       ],
+       "cue": "टूटकर"
+      }
+     }
+    ],
+    "camera": {
+     "move": "pull",
+     "yaw": -22,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "akashi-hook",
+   "say": "अब जापान चलिए। यहाँ एक पुल दो सौ छियासी किलोमीटर प्रति घंटे की हवा झेलने के लिए बना है।",
+   "visual": {
+    "type": "compare",
+    "title": "Dono pul hilte hain",
+    "left": {
+     "title": "Tacoma",
+     "points": [
+      "64 km/h hawa",
+      "Toot gaya"
+     ]
+    },
+    "right": {
+     "title": "Akashi Kaikyo",
+     "points": [
+      "286 km/h tak ka design",
+      "Aaj bhi khada hai"
+     ],
+     "cue": "दो सौ छियासी"
+    }
+   }
+  },
+  {
+   "id": "paradox",
+   "say": "मज़ेदार बात यह है कि हिलता वह भी है। तो एक हिलकर बच गया, और दूसरा हिलकर टूट गया। क्यों?",
+   "visual": {
+    "type": "headline",
+    "text": "Dono *hilte* hain.\nToota sirf ek.",
+    "sub": "Kyun?"
+   }
+  },
+  {
+   "id": "promise",
+   "say": "आज पाँच पुलों से यह राज़ खोलेंगे। और आख़िर में पता चलेगा कि कौन सा हिलना सच में ख़तरनाक है।",
+   "visual": {
+    "type": "flow",
+    "title": "Aaj ka safar",
+    "nodes": [
+     {
+      "icon": "🚚",
+      "text": "Wazan"
+     },
+     {
+      "icon": "☀️",
+      "text": "Garmi"
+     },
+     {
+      "icon": "🥾",
+      "text": "Kadam"
+     },
+     {
+      "icon": "💨",
+      "text": "Hawa"
+     },
+     {
+      "icon": "🚢",
+      "text": "Jahaaz"
+     }
+    ]
+   }
+  },
+  {
+   "id": "flyover",
+   "say": "पहले अपने शहर का फ़्लाईओवर। ट्रैफ़िक में रुके हैं, और बगल से एक भारी ट्रक निकलता है।",
+   "visual": {
+    "type": "3d",
+    "place": "city",
+    "time": "day",
+    "things": [
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       30,
+       0.6,
+       7
+      ],
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.7,
+       3.4
+      ],
+      "at": [
+       -11,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.7,
+       3.4
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.7,
+       3.4
+      ],
+      "at": [
+       11,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "car",
+      "at": [
+       -3,
+       4.3,
+       1.6
+      ],
+      "ry": 90,
+      "color": "#4cc9f0"
+     },
+     {
+      "id": "tr",
+      "kind": "truck",
+      "at": [
+       -12,
+       4.3,
+       -1.6
+      ],
+      "ry": 90,
+      "color": "#ef476f",
+      "move": {
+       "to": [
+        12,
+        4.3,
+        -1.6
+       ],
+       "cue": "ट्रक"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 18,
+     "pitch": 16
+    }
+   },
+   "chapter": "पुल झुकता क्यों है"
+  },
+  {
+   "id": "feel",
+   "say": "अचानक पूरी सड़क हल्की सी काँपती है। दिल भी काँप जाता है, है ना?",
+   "visual": {
+    "type": "chat",
+    "title": "Flyover par",
+    "messages": [
+     {
+      "from": "you",
+      "text": "Yeh sadak hil rahi hai kya?!",
+      "cue": "सड़क"
+     },
+     {
+      "from": "me",
+      "text": "Haan. Aur hilni hi chahiye.",
+      "cue": "दिल"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bend",
+   "say": "असल में हर पुल वज़न पड़ने पर थोड़ा नीचे झुकता है, और वज़न हटते ही वापस सीधा हो जाता है।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       -6.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -6.5,
+        2.876839076286361,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       -5.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -5.5,
+        2.6366930318493162,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       -4.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -4.5,
+        2.4147647158331296,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       -3.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -3.5,
+        2.2221825406947975,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       -2.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -2.5,
+        2.0686033808488875,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       -1.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -1.5,
+        1.9617283366607956,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       -0.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -0.5,
+        1.906916569117433,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       0.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        0.5,
+        1.906916569117433,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       1.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        1.5,
+        1.9617283366607954,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       2.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        2.5,
+        2.068603380848887,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       3.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        3.5,
+        2.2221825406947975,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       4.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        4.5,
+        2.4147647158331296,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       5.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        5.5,
+        2.6366930318493162,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.04,
+       0.4,
+       3
+      ],
+      "at": [
+       6.5,
+       3,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        6.5,
+        2.876839076286361,
+        0
+       ],
+       "cue": "झुकता"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3,
+       3.4
+      ],
+      "at": [
+       -6.6,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3,
+       3.4
+      ],
+      "at": [
+       6.6,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "id": "w",
+      "kind": "box",
+      "size": [
+       2.4,
+       2.4,
+       2.4
+      ],
+      "at": [
+       0,
+       9,
+       0
+      ],
+      "color": "#ffc93c",
+      "label": "Wazan",
+      "move": {
+       "to": [
+        0,
+        2.35,
+        0
+       ],
+       "cue": "वज़न",
+       "cue2": "झुकता"
+      }
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 14,
+     "pitch": 8
+    },
+    "headline": "Jhuko, phir *seedhe*"
+   }
+  },
+  {
+   "id": "scale",
+   "say": "जैसे प्लास्टिक की स्केल। बीच में दबाओ तो मुड़ती है, छोड़ो तो सीधी।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       -4.125,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        -4.125,
+        1.7694738077799483,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       -3.375,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        -3.375,
+        1.51731656763491,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       -2.625,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        -2.625,
+        1.2912385709912793,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       -1.875,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        -1.875,
+        1.1066466597087647,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       -1.125,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        -1.125,
+        0.9761204674887132,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       -0.375,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        -0.375,
+        0.9085551386261895,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       0.375,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        0.375,
+        0.9085551386261894,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       1.125,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        1.125,
+        0.9761204674887132,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       1.875,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        1.875,
+        1.1066466597087647,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       2.625,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        2.625,
+        1.291238570991279,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       3.375,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        3.375,
+        1.51731656763491,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.79,
+       0.16,
+       1.4
+      ],
+      "at": [
+       4.125,
+       1.9,
+       0
+      ],
+      "color": "#ffd166",
+      "move": {
+       "to": [
+        4.125,
+        1.7694738077799483,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "मुड़ती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.8,
+       1.9,
+       1.6
+      ],
+      "at": [
+       -4.4,
+       0,
+       0
+      ],
+      "color": "#6c757d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.8,
+       1.9,
+       1.6
+      ],
+      "at": [
+       4.4,
+       0,
+       0
+      ],
+      "color": "#6c757d"
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       0,
+       4.8,
+       0
+      ],
+      "dir": "down",
+      "color": "#ef476f",
+      "cue": "दबाओ",
+      "move": {
+       "to": [
+        0,
+        3.8,
+        0
+       ],
+       "cue": "दबाओ"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": -20,
+     "pitch": 12
+    }
+   }
+  },
+  {
+   "id": "chalk",
+   "say": "अब चॉक को मोड़कर देखिए। चॉक ज़रा भी नहीं मुड़ती। सीधे दो टुकड़े।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "beam",
+      "from": [
+       -4,
+       2,
+       0
+      ],
+      "to": [
+       0,
+       2,
+       0
+      ],
+      "width": 0.42,
+      "color": "#f8f9fa",
+      "move": {
+       "to": [
+        -0.8,
+        -0.7,
+        0
+       ],
+       "turn": 12,
+       "axis": "z",
+       "cue": "दो टुकड़े"
+      }
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       2,
+       0
+      ],
+      "to": [
+       4,
+       2,
+       0
+      ],
+      "width": 0.42,
+      "color": "#f8f9fa",
+      "move": {
+       "to": [
+        0.8,
+        -0.7,
+        0
+       ],
+       "turn": -12,
+       "axis": "z",
+       "cue": "दो टुकड़े"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 10,
+     "pitch": 10
+    },
+    "caption": "Chalk: sakht, par naazuk"
+   }
+  },
+  {
+   "id": "rule-one",
+   "say": "तो पहला सबक़ यह है। जो चीज़ थोड़ा झुक सकती है, वह चेतावनी देती है। जो झुक नहीं सकती, वह अचानक टूटती है।",
+   "visual": {
+    "type": "compare",
+    "title": "Kaun surakshit?",
+    "left": {
+     "title": "Lacheela",
+     "points": [
+      "Jhukta hai",
+      "Wapas aata hai"
+     ],
+     "cue": "झुक सकती"
+    },
+    "right": {
+     "title": "Bilkul sakht",
+     "points": [
+      "Hilta nahi",
+      "Achanak toot'ta hai"
+     ],
+     "cue": "झुक नहीं"
+    },
+    "verdict": "Thoda hilna *achha* hai",
+    "cue": "अचानक"
+   }
+  },
+  {
+   "id": "tree",
+   "say": "आँधी में भी यही होता है। हरा पेड़ झूमकर बच जाता है, और सूखी टहनी चटक जाती है।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "palm",
+      "at": [
+       -3,
+       0,
+       0
+      ],
+      "s": 1.3,
+      "move": {
+       "rock": 14,
+       "axis": "z",
+       "speed": 3,
+       "cue": "हरा"
+      }
+     },
+     {
+      "id": "dry",
+      "kind": "cylinder",
+      "size": [
+       0.14,
+       4,
+       0.22
+      ],
+      "at": [
+       3,
+       0,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "turn": -84,
+       "axis": "z",
+       "to": [
+        4.6,
+        0.3,
+        0
+       ],
+       "cue": "चटक"
+      }
+     },
+     {
+      "kind": "rock",
+      "at": [
+       1.2,
+       0,
+       1.5
+      ]
+     }
+    ],
+    "camera": {
+     "move": "pan",
+     "yaw": 12,
+     "pitch": 10
+    }
+   }
+  },
+  {
+   "id": "howrah",
+   "say": "कोलकाता का हावड़ा ब्रिज देखिए। इस पर रोज़ क़रीब एक लाख गाड़ियाँ गुज़रती हैं।",
+   "visual": {
+    "type": "photo",
+    "search": [
+     "Howrah Bridge",
+     "Howrah Bridge Kolkata"
+    ],
+    "caption": "Howrah Bridge, Kolkata"
+   }
+  },
+  {
+   "id": "rivets",
+   "say": "और पूरा ढाँचा नट और बोल्ट से नहीं, रिवेट से जुड़ा है। यानी लोहे की गरम कीलों से।",
+   "visual": {
+    "type": "3d",
+    "place": "factory",
+    "time": "day",
+    "things": [
+     {
+      "kind": "plate",
+      "size": [
+       7,
+       0.35,
+       4
+      ],
+      "at": [
+       0,
+       1.2,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "plate",
+      "size": [
+       7,
+       0.35,
+       4
+      ],
+      "at": [
+       1.5,
+       1.6,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "cylinder",
+      "size": [
+       0.28,
+       1.2,
+       0.28
+      ],
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#ff7b00",
+      "count": 6,
+      "layout": {
+       "type": "grid",
+       "cols": 3,
+       "gap": 1.6
+      },
+      "move": {
+       "to": [
+        0,
+        1.7,
+        0
+       ],
+       "cue": "रिवेट"
+      }
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 30,
+     "pitch": 28
+    },
+    "headline": "Nut-bolt *nahi*, rivet"
+   }
+  },
+  {
+   "id": "howrah-q",
+   "say": "सोचिए, इतना लोहा, इतना वज़न। और ऊपर से कोलकाता की गर्मी। गर्मी लोहे के साथ क्या करती है?",
+   "visual": {
+    "type": "question",
+    "text": "Garmi mein loha…",
+    "options": [
+     "Chhota hota hai",
+     "Lamba hota hai",
+     "Waisa hi rehta hai"
+    ],
+    "answer": 1,
+    "cue": "क्या करती"
+   },
+   "pause": 0.6
+  },
+  {
+   "id": "heat",
+   "say": "गर्मी में लोहा फैलता है। बहुत थोड़ा। लेकिन पुल बहुत लंबा होता है, और थोड़ा थोड़ा मिलकर बहुत हो जाता है।",
+   "visual": {
+    "type": "3d",
+    "place": "desert",
+    "time": "day",
+    "things": [
+     {
+      "kind": "sun",
+      "at": [
+       0,
+       8,
+       -8
+      ],
+      "s": 1.4,
+      "frame": false
+     },
+     {
+      "id": "rod",
+      "kind": "box",
+      "size": [
+       10,
+       0.7,
+       1.6
+      ],
+      "at": [
+       0,
+       1.6,
+       0
+      ],
+      "color": "#ff7b00"
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       5.4,
+       1.9,
+       0
+      ],
+      "dir": "right",
+      "color": "#ffc93c",
+      "cue": "फैलता",
+      "move": {
+       "to": [
+        7,
+        1.9,
+        0
+       ],
+       "cue": "फैलता"
+      }
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       -5.4,
+       1.9,
+       0
+      ],
+      "dir": "left",
+      "color": "#ffc93c",
+      "cue": "फैलता",
+      "move": {
+       "to": [
+        -7,
+        1.9,
+        0
+       ],
+       "cue": "फैलता"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 0,
+     "pitch": 10
+    }
+   },
+   "chapter": "धूप में लंबा होता पुल"
+  },
+  {
+   "id": "calc",
+   "say": "हिसाब लगाते हैं। एक किलोमीटर लोहा, और तीस डिग्री का फ़र्क़। लंबाई बढ़ेगी क़रीब छत्तीस सेंटीमीटर।",
+   "visual": {
+    "type": "equation",
+    "title": "Hisaab",
+    "parts": [
+     {
+      "value": "1000 m",
+      "label": "loha",
+      "cue": "एक किलोमीटर"
+     },
+     {
+      "op": "×",
+      "value": "30°C",
+      "label": "farq",
+      "cue": "तीस डिग्री"
+     },
+     {
+      "op": "×",
+      "value": "0.000012",
+      "label": "har degree par"
+     }
+    ],
+    "result": "36 cm",
+    "cue": "छत्तीस"
+   }
+  },
+  {
+   "id": "foot",
+   "say": "छत्तीस सेंटीमीटर। यानी एक फ़ुट से भी ज़्यादा। अब यह एक फ़ुट जाएगा कहाँ?",
+   "visual": {
+    "type": "number",
+    "value": 36,
+    "suffix": " cm",
+    "label": "Har kilometre par, 30°C farq mein",
+    "worked": true
+   }
+  },
+  {
+   "id": "no-gap",
+   "say": "अगर जगह नहीं छोड़ी, तो लोहा ख़ुद जगह बनाएगा। सड़क ऊपर उठ जाएगी, या खंभे धकेले जाएँगे।",
+   "visual": {
+    "type": "3d",
+    "place": "desert",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.5,
+       4
+      ],
+      "at": [
+       -4.05,
+       2.5,
+       0
+      ],
+      "color": "#6c757d",
+      "move": {
+       "turn": 13,
+       "axis": "z",
+       "to": [
+        -3.95,
+        3.4,
+        0
+       ],
+       "cue": "ऊपर उठ"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.5,
+       4
+      ],
+      "at": [
+       4.05,
+       2.5,
+       0
+      ],
+      "color": "#6c757d",
+      "move": {
+       "turn": -13,
+       "axis": "z",
+       "to": [
+        3.95,
+        3.4,
+        0
+       ],
+       "cue": "ऊपर उठ"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.4,
+       3.4
+      ],
+      "at": [
+       -7.6,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.4,
+       3.4
+      ],
+      "at": [
+       7.6,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "sun",
+      "at": [
+       0,
+       9,
+       -9
+      ],
+      "frame": false
+     }
+    ],
+    "camera": {
+     "move": "pull",
+     "yaw": 16,
+     "pitch": 10
+    },
+    "headline": "Jagah nahi? *Gadbad*"
+   }
+  },
+  {
+   "id": "rail",
+   "say": "रेल की पटरी में यह सच में होता है। ज़्यादा गर्मी में पटरी साँप की तरह मुड़ सकती है।",
+   "visual": {
+    "type": "3d",
+    "place": "desert",
+    "time": "day",
+    "things": [
+     {
+      "kind": "sun",
+      "at": [
+       5,
+       8,
+       -9
+      ],
+      "s": 1.4,
+      "frame": false
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       -7.466666666666667,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        -7.466666666666667,
+        0.1,
+        0.03694557221215178
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       -6.4,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        -6.4,
+        0.1,
+        0.30878057440227824
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       -5.333333333333334,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        -5.333333333333334,
+        0.1,
+        0.7361215932167725
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       -4.266666666666667,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        -4.266666666666667,
+        0.1,
+        1.1312905661043873
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       -3.2,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        -3.2,
+        0.1,
+        1.308015503299483
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       -2.1333333333333337,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        -2.1333333333333337,
+        0.1,
+        1.154124185465311
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       -1.0666666666666664,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        -1.0666666666666664,
+        0.1,
+        0.6763424016436973
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       0,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        0,
+        0.1,
+        2.0818995585505003e-16
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       1.0666666666666664,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        1.0666666666666664,
+        0.1,
+        -0.676342401643697
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       2.133333333333333,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        2.133333333333333,
+        0.1,
+        -1.1541241854653106
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       3.1999999999999993,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        3.1999999999999993,
+        0.1,
+        -1.3080155032994827
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       4.2666666666666675,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        4.2666666666666675,
+        0.1,
+        -1.1312905661043868
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       5.333333333333334,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        5.333333333333334,
+        0.1,
+        -0.7361215932167727
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       6.4,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        6.4,
+        0.1,
+        -0.3087805744022786
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.55,
+       0.18,
+       3.4
+      ],
+      "at": [
+       7.466666666666667,
+       0.1,
+       0
+      ],
+      "color": "#7f5539",
+      "move": {
+       "to": [
+        7.466666666666667,
+        0.1,
+        -0.036945572212151986
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -7.333333333333333,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -7.333333333333333,
+        0.3,
+        -0.9425694704668549
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -6,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -6,
+        0.3,
+        -0.5399833148757326
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -4.666666666666666,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -4.666666666666666,
+        0.3,
+        -0.00036874324212354814
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -3.333333333333333,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -3.333333333333333,
+        0.3,
+        0.3027448172920064
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -2,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -2,
+        0.3,
+        0.11057852014492009
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -0.666666666666667,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -0.666666666666667,
+        0.3,
+        -0.5637718191026295
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       0.6666666666666661,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        0.6666666666666661,
+        0.3,
+        -1.4362281808973694
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       2,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        2,
+        0.3,
+        -2.11057852014492
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       3.333333333333334,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        3.333333333333334,
+        0.3,
+        -2.302744817292006
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       4.666666666666666,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        4.666666666666666,
+        0.3,
+        -1.9996312567578767
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       6,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        6,
+        0.3,
+        -1.4600166851242677
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       7.333333333333334,
+       0.3,
+       -1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        7.333333333333334,
+        0.3,
+        -1.057430529533145
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -7.333333333333333,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -7.333333333333333,
+        0.3,
+        1.0574305295331452
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -6,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -6,
+        0.3,
+        1.4600166851242675
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -4.666666666666666,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -4.666666666666666,
+        0.3,
+        1.9996312567578765
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -3.333333333333333,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -3.333333333333333,
+        0.3,
+        2.302744817292006
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -2,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -2,
+        0.3,
+        2.1105785201449203
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       -0.666666666666667,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        -0.666666666666667,
+        0.3,
+        1.4362281808973705
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       0.6666666666666661,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        0.6666666666666661,
+        0.3,
+        0.5637718191026305
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       2,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        2,
+        0.3,
+        -0.11057852014491987
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       3.333333333333334,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        3.333333333333334,
+        0.3,
+        -0.3027448172920064
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       4.666666666666666,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        4.666666666666666,
+        0.3,
+        0.0003687432421232151
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       6,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        6,
+        0.3,
+        0.5399833148757323
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.3733333333333333,
+       0.28,
+       0.16
+      ],
+      "at": [
+       7.333333333333334,
+       0.3,
+       1
+      ],
+      "color": "#ced4da",
+      "move": {
+       "to": [
+        7.333333333333334,
+        0.3,
+        0.9425694704668549
+       ],
+       "cue": "ज़्यादा गर्मी"
+      }
+     }
+    ],
+    "camera": {
+     "move": "crane",
+     "yaw": 26,
+     "pitch": 26
+    },
+    "headline": "Garmi se *mudi* patri"
+   }
+  },
+  {
+   "id": "derail",
+   "say": "अकेले अमेरिका में, उन्नीस सौ अट्ठानवे से दो हज़ार दो के बीच, इस वजह से एक सौ नब्बे बार ट्रेन पटरी से उतरी।",
+   "visual": {
+    "type": "number",
+    "value": 190,
+    "label": "baar train patri se utri",
+    "over": "USA, 1998 se 2002"
+   }
+  },
+  {
+   "id": "tak",
+   "say": "अब याद कीजिए। फ़्लाईओवर पर गाड़ी में टक टक की आवाज़ आती है। वह सड़क की ख़राबी नहीं है।",
+   "visual": {
+    "type": "myth",
+    "mythLabel": "Log sochte hain",
+    "factLabel": "Asal mein",
+    "myth": "Tak-tak matlab kharab sadak",
+    "fact": "Tak-tak matlab pul ko failne ki jagah",
+    "cue": "सड़क की ख़राबी"
+   }
+  },
+  {
+   "id": "joint",
+   "say": "वह एक जोड़ है, जिसे जानबूझकर खुला छोड़ा जाता है। इसका नाम है एक्सपैंशन जॉइंट।",
+   "visual": {
+    "type": "3d",
+    "place": "city",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.6,
+       6
+      ],
+      "at": [
+       -4.5,
+       3,
+       0
+      ],
+      "color": "#495057"
+     },
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.6,
+       6
+      ],
+      "at": [
+       4.5,
+       3,
+       0
+      ],
+      "color": "#495057"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.24,
+       0.7,
+       6
+      ],
+      "at": [
+       -0.4,
+       3,
+       0
+      ],
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.24,
+       0.7,
+       6
+      ],
+      "at": [
+       0.4,
+       3,
+       0
+      ],
+      "color": "#ffc93c"
+     },
+     {
+      "id": "c",
+      "kind": "car",
+      "at": [
+       -7,
+       3.3,
+       1
+      ],
+      "ry": 90,
+      "color": "#ef476f",
+      "move": {
+       "to": [
+        7,
+        3.3,
+        1
+       ],
+       "cue": "जानबूझकर"
+      }
+     }
+    ],
+    "camera": [
+     {
+      "move": "push",
+      "yaw": 22,
+      "pitch": 24
+     }
+    ],
+    "headline": "Expansion *joint*"
+   }
+  },
+  {
+   "id": "joint-work",
+   "say": "दिन में पुल फैलता है, तो दरार छोटी हो जाती है। रात में ठंडा होकर सिकुड़ता है, तो फिर खुल जाती है।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.8,
+       4
+      ],
+      "at": [
+       -3.9,
+       2,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -3.15,
+        2,
+        0
+       ],
+       "cue": "फैलता",
+       "cue2": "छोटी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.8,
+       4
+      ],
+      "at": [
+       3.9,
+       2,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        3.15,
+        2,
+        0
+       ],
+       "cue": "फैलता",
+       "cue2": "छोटी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       1.5,
+       3.4
+      ],
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       1.5,
+       3.4
+      ],
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 8,
+     "pitch": 20
+    },
+    "caption": "Din mein band, raat mein khula"
+   }
+  },
+  {
+   "id": "bearing",
+   "say": "और नीचे, सड़क और खंभे के बीच, अक्सर रबर की मोटी गद्दी होती है। पुल उस पर आराम से सरकता है।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       3,
+       4,
+       3
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       2.2,
+       0.7,
+       2.2
+      ],
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "color": "#e63946"
+     },
+     {
+      "kind": "box",
+      "size": [
+       12,
+       0.9,
+       4
+      ],
+      "at": [
+       0,
+       4.7,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "sway": 0.7,
+       "swayAxis": "x",
+       "speed": 2.4,
+       "cue": "आराम"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 26,
+     "pitch": 4
+    },
+    "headline": "*Rubber* ki gaddi"
+   }
+  },
+  {
+   "id": "akashi",
+   "say": "अब जापान वाला पुल। नाम है आकाशी काइक्यो। गर्मी से यह एक ही दिन में दो मीटर तक फैल सकता है।",
+   "visual": {
+    "type": "photo",
+    "search": [
+     "Akashi Kaikyo Bridge",
+     "Akashi Bridge Kobe"
+    ],
+    "caption": "Akashi Kaikyo Bridge, Japan"
+   }
+  },
+  {
+   "id": "two-metre",
+   "say": "दो मीटर। एक लंबे आदमी से भी ज़्यादा। सुबह कुछ और लंबाई, दोपहर में कुछ और।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "person",
+      "at": [
+       -2,
+       0,
+       0
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "bar",
+      "value": 2,
+      "at": [
+       1.6,
+       0,
+       0
+      ],
+      "color": "#ffc93c",
+      "label": "2 metre",
+      "labelCue": "दो मीटर"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": -14,
+     "pitch": 8
+    },
+    "headline": "Ek din mein *2 metre*"
+   }
+  },
+  {
+   "id": "quake",
+   "say": "और एक क़िस्सा सुनिए। यह पुल बन ही रहा था कि कोबे में भूकंप आया, और दोनों मीनारें एक दूसरे से दूर खिसक गईं।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "night",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.4,
+       13,
+       3
+      ],
+      "at": [
+       -6,
+       0,
+       0
+      ],
+      "color": "#e9ecef",
+      "move": {
+       "to": [
+        -7.6,
+        0,
+        0
+       ],
+       "cue": "दूर खिसक"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.4,
+       13,
+       3
+      ],
+      "at": [
+       6,
+       0,
+       0
+      ],
+      "color": "#e9ecef",
+      "move": {
+       "to": [
+        7.6,
+        0,
+        0
+       ],
+       "cue": "दूर खिसक"
+      }
+     },
+     {
+      "kind": "ship",
+      "at": [
+       0,
+       0,
+       7
+      ],
+      "ry": 90
+     }
+    ],
+    "camera": {
+     "move": "crane",
+     "yaw": 12,
+     "pitch": 10
+    }
+   }
+  },
+  {
+   "id": "one-metre",
+   "say": "नतीजा? बीच के हिस्से का डिज़ाइन एक मीटर लंबा करना पड़ा। ज़मीन ने नक़्शा बदल दिया।",
+   "visual": {
+    "type": "number",
+    "value": 1,
+    "prefix": "+",
+    "suffix": " metre",
+    "label": "Bhookamp ke baad naya design",
+    "over": "1995"
+   }
+  },
+  {
+   "id": "bridge-to-steps",
+   "say": "तो वज़न और गर्मी, दोनों से पुल हिलता है, और इंजीनियर यह पहले से जानते हैं। असली गड़बड़ तब होती है जब हिलने में ताल आ जाए।",
+   "visual": {
+    "type": "steps",
+    "title": "Ab tak",
+    "items": [
+     {
+      "text": "Wazan se jhukna: theek",
+      "icon": "✅",
+      "cue": "वज़न"
+     },
+     {
+      "text": "Garmi se failna: theek",
+      "icon": "✅",
+      "cue": "गर्मी"
+     },
+     {
+      "text": "Taal mein hilna: khatra",
+      "icon": "⚠️",
+      "cue": "ताल"
+     }
+    ]
+   }
+  },
+  {
+   "id": "broughton",
+   "say": "अठारह सौ इकतीस, इंग्लैंड। चौहत्तर सैनिक एक झूलते पुल से लौट रहे हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "sunset",
+    "things": [
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       22,
+       0.4,
+       3.4
+      ],
+      "at": [
+       0,
+       3.2,
+       0
+      ],
+      "color": "#9c6644"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       8,
+       0.5
+      ],
+      "at": [
+       -9,
+       0,
+       -2.3
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       8,
+       0.5
+      ],
+      "at": [
+       -9,
+       0,
+       2.3
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -9,
+       7,
+       0
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       8,
+       0.5
+      ],
+      "at": [
+       9,
+       0,
+       -2.3
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       8,
+       0.5
+      ],
+      "at": [
+       9,
+       0,
+       2.3
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       9,
+       7,
+       0
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "soldier",
+      "at": [
+       -7,
+       3.4,
+       0
+      ],
+      "ry": 90,
+      "count": 20,
+      "layout": {
+       "type": "grid",
+       "cols": 10,
+       "gap": 1
+      },
+      "walk": true,
+      "move": {
+       "to": [
+        1,
+        3.4,
+        0
+       ],
+       "cue": "सैनिक"
+      }
+     }
+    ],
+    "camera": {
+     "move": "pan",
+     "yaw": 16,
+     "pitch": 12
+    },
+    "headline": "Broughton, *1831*"
+   },
+   "chapter": "जब सैनिकों के क़दम मिले"
+  },
+  {
+   "id": "whistle",
+   "say": "पुल उनके क़दमों के साथ हिलने लगा। उन्हें मज़ा आया। किसी ने सीटी बजाई, और सब ताल मिलाकर चलने लगे।",
+   "visual": {
+    "type": "quote",
+    "text": "humour it by the manner in which they stepped",
+    "who": "1831 ki report",
+    "where": "Broughton Suspension Bridge"
+   }
+  },
+  {
+   "id": "collapse31",
+   "say": "हर क़दम के साथ झटका बढ़ता गया। फिर एक कोना टूटा, और क़रीब चालीस सैनिक गिर पड़े।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "storm",
+    "things": [
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       22,
+       0.4,
+       3.4
+      ],
+      "at": [
+       0,
+       3.2,
+       0
+      ],
+      "color": "#9c6644",
+      "move": {
+       "turn": -14,
+       "axis": "z",
+       "to": [
+        0,
+        2,
+        0
+       ],
+       "cue": "कोना टूटा"
+      }
+     },
+     {
+      "kind": "soldier",
+      "at": [
+       5,
+       3.4,
+       0
+      ],
+      "ry": 90,
+      "count": 8,
+      "layout": {
+       "type": "grid",
+       "cols": 4,
+       "gap": 1.1
+      },
+      "move": {
+       "to": [
+        9,
+        0.2,
+        0
+       ],
+       "cue": "गिर पड़े"
+      }
+     },
+     {
+      "kind": "water",
+      "size": [
+       60,
+       18
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": -18,
+     "pitch": 10
+    }
+   }
+  },
+  {
+   "id": "swing",
+   "say": "ऐसा क्यों हुआ? झूला याद कीजिए। हर बार सही वक़्त पर हल्का धक्का दो, तो झूला ऊँचा होता जाता है।",
+   "visual": {
+    "type": "3d",
+    "place": "village",
+    "time": "day",
+    "things": [
+     {
+      "kind": "cylinder",
+      "size": [
+       0.15,
+       6,
+       0.15
+      ],
+      "at": [
+       -2.4,
+       0,
+       0
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "cylinder",
+      "size": [
+       0.15,
+       6,
+       0.15
+      ],
+      "at": [
+       2.4,
+       0,
+       0
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "box",
+      "size": [
+       5.2,
+       0.25,
+       0.25
+      ],
+      "at": [
+       0,
+       6,
+       0
+      ],
+      "color": "#7f5539"
+     },
+     {
+      "kind": "group",
+      "at": [
+       0,
+       6.1,
+       0
+      ],
+      "move": {
+       "rock": 38,
+       "axis": "x",
+       "speed": 2.3,
+       "cue": "सही वक़्त"
+      },
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -0.8,
+         0,
+         0
+        ],
+        "to": [
+         -0.8,
+         -4.6,
+         0
+        ],
+        "width": 0.05,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         0.8,
+         0,
+         0
+        ],
+        "to": [
+         0.8,
+         -4.6,
+         0
+        ],
+        "width": 0.05,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "box",
+        "size": [
+         2,
+         0.14,
+         0.7
+        ],
+        "at": [
+         0,
+         -4.7,
+         0
+        ],
+        "color": "#ffc93c"
+       },
+       {
+        "kind": "person",
+        "at": [
+         0,
+         -4.56,
+         0
+        ],
+        "color": "#ef476f"
+       }
+      ]
+     },
+     {
+      "kind": "person",
+      "at": [
+       0,
+       0,
+       -4.2
+      ],
+      "color": "#4cc9f0"
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 58,
+     "pitch": 8
+    }
+   }
+  },
+  {
+   "id": "resonance",
+   "say": "ज़ोर बड़ा नहीं चाहिए। सही ताल चाहिए। विज्ञान में इसे रेज़ोनेंस कहते हैं।",
+   "visual": {
+    "type": "line",
+    "title": "Sahi taal par chhote dhakke",
+    "unit": "",
+    "points": [
+     {
+      "x": "1",
+      "y": 1
+     },
+     {
+      "x": "2",
+      "y": 2
+     },
+     {
+      "x": "3",
+      "y": 4
+     },
+     {
+      "x": "4",
+      "y": 7
+     },
+     {
+      "x": "5",
+      "y": 12
+     },
+     {
+      "x": "6",
+      "y": 19
+     }
+    ]
+   }
+  },
+  {
+   "id": "order",
+   "say": "इसके बाद ब्रिटिश सेना ने आदेश दिया। पुल पर क़दम मिलाकर मत चलो। ताल तोड़ दो।",
+   "visual": {
+    "type": "headline",
+    "text": "Pul par *kadam mat milao*",
+    "sub": "British Army ka order"
+   }
+  },
+  {
+   "id": "albert",
+   "say": "लंदन के अल्बर्ट ब्रिज पर यह चेतावनी आज भी लिखी है।",
+   "visual": {
+    "type": "photo",
+    "search": [
+     "Albert Bridge London notice troops break step",
+     "Albert Bridge London sign break step"
+    ],
+    "caption": "Albert Bridge, London",
+    "fit": "contain"
+   }
+  },
+  {
+   "id": "solved",
+   "say": "सबको लगा कि बात ख़त्म। सैनिक ताल तोड़ेंगे, पुल बचेगा। लेकिन क़रीब एक सौ सत्तर साल बाद, लंदन में, आम लोगों ने पुल को हिला दिया।",
+   "visual": {
+    "type": "timeline",
+    "title": "Wahi galti?",
+    "items": [
+     {
+      "when": "1831",
+      "text": "Sainik, Broughton",
+      "cue": "सैनिक"
+     },
+     {
+      "when": "2000",
+      "text": "Aam log, London",
+      "cue": "आम लोगों"
+     }
+    ]
+   }
+  },
+  {
+   "id": "london",
+   "say": "साल दो हज़ार। टेम्स नदी पर एक चमकता नया पुल खुला। नाम, मिलेनियम ब्रिज।",
+   "visual": {
+    "type": "photo",
+    "search": [
+     "Millennium Bridge London",
+     "Millennium Bridge"
+    ],
+    "caption": "Millennium Bridge, London"
+   },
+   "chapter": "लंदन का डगमगाता पुल"
+  },
+  {
+   "id": "crowd",
+   "say": "पहले ही दिन नब्बे हज़ार लोग आ गए। एक वक़्त पर पुल पर दो हज़ार लोग थे।",
+   "visual": {
+    "type": "3d",
+    "place": "city",
+    "time": "day",
+    "things": [
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       26,
+       0.35,
+       5
+      ],
+      "at": [
+       0,
+       3,
+       0
+      ],
+      "color": "#dee2e6"
+     },
+     {
+      "kind": "person",
+      "at": [
+       -1,
+       3.2,
+       0
+      ],
+      "ry": 90,
+      "count": 60,
+      "layout": {
+       "type": "grid",
+       "cols": 20,
+       "gap": 1.15
+      },
+      "over": 2.5,
+      "walk": true
+     },
+     {
+      "kind": "water",
+      "size": [
+       70,
+       14
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.8,
+       3.4
+      ],
+      "at": [
+       -8,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.8,
+       3.4
+      ],
+      "at": [
+       8,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     }
+    ],
+    "camera": {
+     "move": "crane",
+     "yaw": 20,
+     "pitch": 22
+    },
+    "headline": "*90,000* log, pehla din"
+   }
+  },
+  {
+   "id": "sideways",
+   "say": "और पुल हिलने लगा। ऊपर नीचे नहीं, दाएँ बाएँ। क़रीब सत्तर मिलीमीटर तक।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "day",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -11.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 0.15682742452729698,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -9.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 0.46445548360713973,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -8.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 0.7542347789215963,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -6.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.015029254661833,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -5.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.236816725380379,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -3.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.411074022957368,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -2.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.5311045371715344,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       -0.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.592295562675515,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       0.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.592295562675515,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       2.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.5311045371715344,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       3.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.4110740229573682,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       5.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.2368167253803795,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       6.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 1.015029254661833,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       8.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 0.7542347789215966,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       9.75,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 0.46445548360713984,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.54,
+       0.35,
+       3.4
+      ],
+      "at": [
+       11.25,
+       3,
+       0
+      ],
+      "color": "#dee2e6",
+      "move": {
+       "sway": 0.15682742452729734,
+       "speed": 3.2,
+       "cue": "हिलने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.8,
+       3.4
+      ],
+      "at": [
+       -8,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.8,
+       3.4
+      ],
+      "at": [
+       8,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       -4,
+       3.6,
+       2.4
+      ],
+      "dir": "out",
+      "color": "#ef476f",
+      "cue": "दाएँ"
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       4,
+       3.6,
+       -2.4
+      ],
+      "dir": "in",
+      "color": "#ef476f",
+      "cue": "बाएँ"
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 6,
+     "pitch": 46
+    },
+    "caption": "70 mm tak, side mein"
+   }
+  },
+  {
+   "id": "nobody",
+   "say": "अजीब बात यह थी कि कोई क़दम मिलाकर नहीं चल रहा था। ये सैनिक नहीं, घूमने आए लोग थे।",
+   "visual": {
+    "type": "question",
+    "text": "To taal aayi kahan se?",
+    "options": [
+     "Hawa se",
+     "Nadi se",
+     "Logon ke apne paon se"
+    ],
+    "answer": 2,
+    "cue": "घूमने"
+   },
+   "pause": 0.5
+  },
+  {
+   "id": "boat",
+   "say": "जवाब हमारे शरीर में है। हिलती ज़मीन पर हम ख़ुद को सँभालते हैं। जैसे नाव में पैर चौड़े करके चलते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "sunset",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "group",
+      "at": [
+       0,
+       0.4,
+       0
+      ],
+      "bob": 0.4,
+      "parts": [
+       {
+        "kind": "box",
+        "size": [
+         8,
+         0.8,
+         3
+        ],
+        "at": [
+         0,
+         0,
+         0
+        ],
+        "color": "#9c6644"
+       },
+       {
+        "kind": "person",
+        "at": [
+         -1.5,
+         0.8,
+         0
+        ],
+        "color": "#ef476f"
+       },
+       {
+        "kind": "person",
+        "at": [
+         1.5,
+         0.8,
+         0
+        ],
+        "color": "#4cc9f0",
+        "woman": true
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 30,
+     "pitch": 10
+    }
+   }
+  },
+  {
+   "id": "loop",
+   "say": "पुल ज़रा सा हिला। लोगों ने सँभलने के लिए उसी ताल में पैर रखे। पुल और हिला। लोग और मिल गए।",
+   "visual": {
+    "type": "flow",
+    "title": "Chakkar",
+    "nodes": [
+     {
+      "icon": "🌉",
+      "text": "Pul hila",
+      "cue": "ज़रा सा"
+     },
+     {
+      "icon": "👣",
+      "text": "Log sambhle",
+      "cue": "सँभलने"
+     },
+     {
+      "icon": "🔁",
+      "text": "Taal mili",
+      "cue": "उसी ताल"
+     },
+     {
+      "icon": "📈",
+      "text": "Pul aur hila",
+      "cue": "और हिला"
+     }
+    ]
+   }
+  },
+  {
+   "id": "wobbly",
+   "say": "लोगों ने इसका नाम ही रख दिया, वॉबली ब्रिज। यानी डगमग पुल। और इसे क़रीब दो साल बंद रखना पड़ा।",
+   "visual": {
+    "type": "headline",
+    "text": "The *Wobbly* Bridge",
+    "sub": "Khulte hi band, lagbhag 2 saal"
+   }
+  },
+  {
+   "id": "fix-q",
+   "say": "अब सोचिए, आप इंजीनियर हैं। लोगों से यह तो नहीं कह सकते कि पैर बदलकर चलो। तो क्या करेंगे?",
+   "visual": {
+    "type": "icons",
+    "title": "Aap kya karte?",
+    "items": [
+     {
+      "icon": "🧱",
+      "text": "Aur bhaari karo"
+     },
+     {
+      "icon": "🚫",
+      "text": "Log kam karo"
+     },
+     {
+      "icon": "🛞",
+      "text": "Jhatka sokho"
+     }
+    ]
+   }
+  },
+  {
+   "id": "damper",
+   "say": "जवाब गाड़ी में छिपा है। शॉक एब्ज़ॉर्बर। एक पिस्टन गाढ़े तेल को धकेलता है, और हिलने की ताक़त उसी में ख़त्म हो जाती है।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "cylinder",
+      "size": [
+       1.3,
+       4,
+       1.3
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "group",
+      "at": [
+       0,
+       3.4,
+       0
+      ],
+      "move": {
+       "to": [
+        0,
+        1.6,
+        0
+       ],
+       "cue": "पिस्टन",
+       "cue2": "धकेलता"
+      },
+      "parts": [
+       {
+        "kind": "cylinder",
+        "size": [
+         0.45,
+         4,
+         0.45
+        ],
+        "color": "#e9ecef"
+       },
+       {
+        "kind": "box",
+        "size": [
+         3.4,
+         0.5,
+         3.4
+        ],
+        "at": [
+         0,
+         4,
+         0
+        ],
+        "color": "#ffc93c"
+       }
+      ]
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 24,
+     "pitch": 10
+    },
+    "headline": "Jhatka *sokhne* wali machine"
+   }
+  },
+  {
+   "id": "count37",
+   "say": "लंदन में ऐसे सैंतीस डैम्पर लगाए गए। साथ में बावन भारी वज़न, जो पुल के उलट हिलकर उसे शांत करते हैं।",
+   "visual": {
+    "type": "bars",
+    "title": "Pul mein kya lagaya",
+    "unit": "",
+    "items": [
+     {
+      "label": "Damper",
+      "value": 37,
+      "cue": "सैंतीस"
+     },
+     {
+      "label": "Tuned wazan",
+      "value": 52,
+      "hi": true,
+      "cue": "बावन"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cost",
+   "say": "ख़र्च आया पचास लाख पाउंड। फिर सात सौ कर्मचारियों को पुल पर चलाकर जाँच हुई।",
+   "visual": {
+    "type": "3d",
+    "place": "city",
+    "time": "day",
+    "things": [
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       26,
+       0.35,
+       5
+      ],
+      "at": [
+       0,
+       3,
+       0
+      ],
+      "color": "#dee2e6"
+     },
+     {
+      "kind": "worker",
+      "at": [
+       -6,
+       3.2,
+       0
+      ],
+      "ry": 90,
+      "count": 36,
+      "layout": {
+       "type": "grid",
+       "cols": 12,
+       "gap": 1.2
+      },
+      "move": {
+       "to": [
+        4,
+        3.2,
+        0
+       ],
+       "cue": "चलाकर"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.8,
+       3.4
+      ],
+      "at": [
+       -8,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       2.8,
+       3.4
+      ],
+      "at": [
+       8,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     }
+    ],
+    "camera": {
+     "move": "pan",
+     "yaw": -24,
+     "pitch": 18
+    },
+    "headline": "*700* log, ek test"
+   }
+  },
+  {
+   "id": "reopened",
+   "say": "दो हज़ार दो में पुल फिर खुला। और अब जो सवाल बचा है, वह सबसे डरावना है। टकोमा को किसने तोड़ा?",
+   "visual": {
+    "type": "headline",
+    "text": "Tacoma ko\n*kisne* toda?",
+    "sub": "Wahan na sainik the, na bheed"
+   }
+  },
+  {
+   "id": "gertie",
+   "say": "टकोमा का पुल पहले दिन से लहराता था। लोगों ने उसे प्यार से गैलपिंग गर्टी कहा, यानी दौड़ती हुई गर्टी।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "sunset",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -13.3,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -11.9,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -10.5,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -9.1,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -7.7,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -6.3,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -4.9,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -3.5,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -2.0999999999999996,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -0.6999999999999993,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       0.6999999999999993,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       2.1000000000000014,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       3.5,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       4.899999999999999,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       6.300000000000001,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       7.699999999999999,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       9.100000000000001,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       10.5,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       11.899999999999999,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.44,
+       0.5,
+       4.2
+      ],
+      "at": [
+       13.3,
+       5,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "bob": 0.55
+      }
+     },
+     {
+      "kind": "car",
+      "at": [
+       -4,
+       5.3,
+       0
+      ],
+      "ry": 90,
+      "color": "#ef476f",
+      "bob": 0.5
+     },
+     {
+      "kind": "car",
+      "at": [
+       4,
+       5.3,
+       0
+      ],
+      "ry": 90,
+      "color": "#ffd166",
+      "bob": 0.5
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 20,
+     "pitch": 12
+    }
+   },
+   "chapter": "टकोमा को किसने तोड़ा"
+  },
+  {
+   "id": "solid",
+   "say": "एक बड़ी वजह उसकी बनावट थी। दोनों तरफ़ लोहे की ठोस दीवार जैसी पट्टी, जिसके आर पार हवा नहीं जा सकती थी।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.4,
+       5
+      ],
+      "at": [
+       0,
+       2.6,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       2,
+       0.25
+      ],
+      "at": [
+       0,
+       1.8,
+       2.6
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       2,
+       0.25
+      ],
+      "at": [
+       0,
+       1.8,
+       -2.6
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       -3,
+       2.8,
+       10
+      ],
+      "dir": "in",
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -3,
+        2.8,
+        5.6
+       ],
+       "cue": "हवा"
+      }
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       3,
+       2.8,
+       10
+      ],
+      "dir": "in",
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        3,
+        2.8,
+        5.6
+       ],
+       "cue": "हवा"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 32,
+     "pitch": 22
+    },
+    "headline": "*Thos* patti, hawa band"
+   }
+  },
+  {
+   "id": "truss",
+   "say": "अगर वहाँ जाली होती, तो हवा आर पार निकल जाती। ठोस पट्टी से टकराकर हवा ऊपर और नीचे भँवर बनाती है।",
+   "visual": {
+    "type": "compare",
+    "title": "Hawa ke liye",
+    "left": {
+     "title": "Jaali",
+     "points": [
+      "Hawa aar-paar",
+      "Kam dhakka"
+     ],
+     "cue": "जाली"
+    },
+    "right": {
+     "title": "Thos patti",
+     "points": [
+      "Hawa takrati hai",
+      "Bhanwar bante hain"
+     ],
+     "cue": "टकराकर"
+    }
+   }
+  },
+  {
+   "id": "twist",
+   "say": "उस सुबह पुल ने एक नई हरकत की। वह लहराने के बजाय मरोड़ खाने लगा। कभी एक किनारा ऊपर, कभी दूसरा।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -7.093333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 6.653174106168301,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -6.08,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 18.809128073359137,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -5.066666666666666,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 27.712812921102035,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -4.053333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 31.82470065178475,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -3.04,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 30.433808521444917,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -2.0266666666666664,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 23.780634415276616,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -1.0133333333333328,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 13.015572578425601,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": 3.91886975727153e-15,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       1.0133333333333336,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -13.015572578425594,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       2.0266666666666673,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -23.78063441527662,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       3.039999999999999,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -30.433808521444913,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       4.053333333333333,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -31.82470065178475,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       5.066666666666666,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -27.712812921102035,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       6.08,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -18.809128073359147,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.0533333333333332,
+       0.5,
+       4.2
+      ],
+      "at": [
+       7.093333333333332,
+       5,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "rock": -6.653174106168316,
+       "axis": "x",
+       "speed": 2.6,
+       "cue": "नई हरकत"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.5,
+       4.2
+      ],
+      "at": [
+       -11,
+       5,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.5,
+       4.2
+      ],
+      "at": [
+       11,
+       5,
+       0
+      ],
+      "color": "#8d99ae"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 52,
+     "pitch": 12,
+     "zoom": 1.15
+    }
+   }
+  },
+  {
+   "id": "flutter",
+   "say": "पुल मुड़ा, तो हवा ने उसे और मोड़ा। और मुड़ा, तो हवा को और पकड़ मिली। यानी पुल का अपना हिलना ही उसे हवा से ताक़त दिला रहा था।",
+   "visual": {
+    "type": "flow",
+    "title": "Flutter",
+    "nodes": [
+     {
+      "icon": "🌉",
+      "text": "Pul muda",
+      "cue": "पुल मुड़ा"
+     },
+     {
+      "icon": "💨",
+      "text": "Hawa ne aur moda",
+      "cue": "और मोड़ा"
+     },
+     {
+      "icon": "✊",
+      "text": "Aur pakad",
+      "cue": "पकड़"
+     },
+     {
+      "icon": "💥",
+      "text": "Aur zyada mod",
+      "cue": "ताक़त"
+     }
+    ]
+   }
+  },
+  {
+   "id": "paper",
+   "say": "घर पर देखना हो तो काग़ज़ की पट्टी के ऊपर फूँक मारिए। हवा सीधी जा रही है, फिर भी काग़ज़ फड़फड़ाता है।",
+   "visual": {
+    "type": "3d",
+    "place": "room",
+    "time": "day",
+    "things": [
+     {
+      "kind": "person",
+      "at": [
+       -3,
+       0,
+       0
+      ],
+      "ry": 90,
+      "color": "#ef476f",
+      "s": 1.6
+     },
+     {
+      "kind": "plate",
+      "size": [
+       3.2,
+       0.06,
+       1.2
+      ],
+      "at": [
+       2.4,
+       2.4,
+       0
+      ],
+      "color": "#f8f9fa",
+      "move": {
+       "rock": 12,
+       "axis": "z",
+       "speed": 9,
+       "cue": "फूँक"
+      }
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       -2.2,
+       2.75,
+       0
+      ],
+      "dir": "right",
+      "color": "#4cc9f0",
+      "cue": "फूँक"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 10,
+     "pitch": 8
+    },
+    "caption": "Isi ko flutter kehte hain"
+   }
+  },
+  {
+   "id": "not-res",
+   "say": "बहुत सी किताबों में लिखा है कि टकोमा रेज़ोनेंस से टूटा, सैनिकों वाले पुल की तरह। भौतिकी के जानकार इसे ग़लत बताते हैं।",
+   "visual": {
+    "type": "myth",
+    "mythLabel": "Kitaabon mein",
+    "factLabel": "Jaankaar",
+    "myth": "Tacoma resonance se toota",
+    "fact": "Aeroelastic flutter se toota",
+    "cue": "ग़लत"
+   }
+  },
+  {
+   "id": "diff",
+   "say": "फ़र्क़ समझिए। रेज़ोनेंस में बाहर से ताल मिलाकर धक्का चाहिए। फ़्लटर में हवा सीधी चलती है, ताल पुल ख़ुद बनाता है।",
+   "visual": {
+    "type": "table",
+    "title": "Farq",
+    "columns": [
+     "",
+     "Resonance",
+     "Flutter"
+    ],
+    "rows": [
+     [
+      "Dhakka",
+      "Taal mein",
+      "Seedhi hawa"
+     ],
+     [
+      "Taal kaun banata hai",
+      "Bahar wala",
+      "Pul khud"
+     ],
+     [
+      "Misaal",
+      "Sainik, 1831",
+      "Tacoma, 1940"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "dog",
+   "say": "उस दिन पुल पर एक कार फँसी थी, और उसमें एक तीन टाँगों वाला कुत्ता था। टबी। लोगों ने उसे बचाने की कोशिश की, पर पहुँच नहीं पाए।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       26,
+       0.6,
+       4
+      ],
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "color": "#8d99ae",
+      "move": {
+       "rock": 12,
+       "axis": "x"
+      }
+     },
+     {
+      "kind": "car",
+      "at": [
+       0,
+       4.5,
+       0
+      ],
+      "ry": 80,
+      "color": "#e9ecef"
+     },
+     {
+      "kind": "person",
+      "at": [
+       9,
+       4.3,
+       0
+      ],
+      "ry": -90,
+      "color": "#4cc9f0",
+      "walk": true,
+      "move": {
+       "to": [
+        5,
+        4.3,
+        0
+       ],
+       "cue": "बचाने",
+       "cue2": "पहुँच"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": -16,
+     "pitch": 16
+    }
+   },
+   "pause": 0.5
+  },
+  {
+   "id": "only-death",
+   "say": "इस हादसे में किसी इंसान की जान नहीं गई। सिर्फ़ टबी नहीं बच सका।",
+   "visual": {
+    "type": "headline",
+    "text": "Insaan sab *bache*.",
+    "sub": "Sirf Tubby nahi"
+   },
+   "pause": 0.5
+  },
+  {
+   "id": "lesson",
+   "say": "पर इस एक पुल ने पूरी दुनिया के पुल बदल दिए। दस साल बाद उसी जगह नया पुल खुला।",
+   "visual": {
+    "type": "timeline",
+    "title": "Wahi jagah",
+    "items": [
+     {
+      "when": "1940",
+      "text": "Purana pul gira",
+      "cue": "एक पुल"
+     },
+     {
+      "when": "1950",
+      "text": "Naya pul khula",
+      "cue": "नया पुल"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tunnel",
+   "say": "अब बड़े पुल का छोटा मॉडल पहले हवा की सुरंग में रखा जाता है। तेज़ पंखे चलाकर देखते हैं कि वह फड़फड़ाता है या नहीं।",
+   "visual": {
+    "type": "3d",
+    "place": "factory",
+    "time": "day",
+    "things": [
+     {
+      "kind": "ring",
+      "size": [
+       3,
+       0.35
+      ],
+      "at": [
+       -7,
+       3.4,
+       0
+      ],
+      "rot": [
+       0,
+       90,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "group",
+      "at": [
+       -7,
+       3.4,
+       0
+      ],
+      "move": {
+       "spin": 1.5,
+       "axis": "x"
+      },
+      "parts": [
+       {
+        "kind": "box",
+        "size": [
+         0.3,
+         5,
+         0.7
+        ],
+        "at": [
+         0,
+         -2.5,
+         0
+        ],
+        "color": "#4cc9f0"
+       },
+       {
+        "kind": "box",
+        "size": [
+         0.3,
+         0.7,
+         5
+        ],
+        "at": [
+         0,
+         -0.35,
+         0
+        ],
+        "color": "#4cc9f0"
+       }
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.6,
+       0.2,
+       7
+      ],
+      "at": [
+       3,
+       3,
+       0
+      ],
+      "color": "#ffc93c",
+      "label": "Model",
+      "bob": 0.15
+     },
+     {
+      "kind": "arrow",
+      "at": [
+       -5.6,
+       3.4,
+       0
+      ],
+      "dir": "right",
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        -1.6,
+        3.4,
+        0
+       ],
+       "cue": "पंखे"
+      }
+     },
+     {
+      "kind": "worker",
+      "at": [
+       5.5,
+       0,
+       4
+      ],
+      "ry": 200
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 26,
+     "pitch": 12
+    },
+    "headline": "Wind *tunnel*"
+   }
+  },
+  {
+   "id": "pamban",
+   "say": "अब अपने देश चलते हैं। रामेश्वरम। यहाँ समुद्र पर एक पुल है जिसका काम ही हिलना है।",
+   "visual": {
+    "type": "photo",
+    "search": [
+     "Pamban Bridge",
+     "New Pamban Bridge Rameswaram"
+    ],
+    "caption": "Pamban, Tamil Nadu"
+   },
+   "chapter": "वह पुल जो जानबूझकर हिलता है"
+  },
+  {
+   "id": "old-pamban",
+   "say": "पुराना पामबन पुल उन्नीस सौ चौदह में खुला था। समुद्र के नमक से उसका लोहा गलता गया, और दो हज़ार बाईस में उस पर ट्रेनें बंद हो गईं।",
+   "visual": {
+    "type": "timeline",
+    "title": "Pamban",
+    "items": [
+     {
+      "when": "1914",
+      "text": "Purana pul khula",
+      "cue": "चौदह"
+     },
+     {
+      "when": "2022",
+      "text": "Zang ki wajah se trainein band",
+      "cue": "बाईस"
+     },
+     {
+      "when": "2025",
+      "text": "Naya pul"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lift",
+   "say": "नए पुल का बीच का हिस्सा साढ़े बहत्तर मीटर लंबा है। जहाज़ आए, तो यह पूरा टुकड़ा सत्रह मीटर तक ऊपर उठ जाता है।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "day",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       -5.9,
+       0,
+       -2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       -5.9,
+       0,
+       2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -5.9,
+       14,
+       0
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       5.9,
+       0,
+       -2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       5.9,
+       0,
+       2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       5.9,
+       14,
+       0
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       9,
+       0.6,
+       3.6
+      ],
+      "at": [
+       -11,
+       2.6,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "box",
+      "size": [
+       9,
+       0.6,
+       3.6
+      ],
+      "at": [
+       11,
+       2.6,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "id": "span",
+      "kind": "box",
+      "size": [
+       10,
+       0.7,
+       3.6
+      ],
+      "at": [
+       0,
+       2.6,
+       0
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "to": [
+        0,
+        10,
+        0
+       ],
+       "cue": "ऊपर उठ"
+      }
+     },
+     {
+      "kind": "ship",
+      "at": [
+       0,
+       0,
+       -12
+      ],
+      "move": {
+       "to": [
+        0,
+        0,
+        -5
+       ],
+       "cue": "जहाज़"
+      }
+     }
+    ],
+    "camera": {
+     "move": "crane",
+     "yaw": 18,
+     "pitch": 12
+    },
+    "headline": "*17 metre* upar"
+   }
+  },
+  {
+   "id": "train",
+   "say": "जहाज़ निकला, पुल नीचे आया, और फिर ट्रेन। एक ही जगह, दो रास्ते।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "sunset",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       30,
+       0.6,
+       3.6
+      ],
+      "at": [
+       0,
+       2.6,
+       0
+      ],
+      "color": "#8d99ae"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       -5.9,
+       0,
+       -2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       -5.9,
+       0,
+       2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -5.9,
+       14,
+       0
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       5.9,
+       0,
+       -2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       15,
+       0.5
+      ],
+      "at": [
+       5.9,
+       0,
+       2.3
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       5.9,
+       14,
+       0
+      ],
+      "color": "#4cc9f0"
+     },
+     {
+      "kind": "engine",
+      "at": [
+       -10,
+       2.9,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        4,
+        2.9,
+        0
+       ],
+       "cue": "ट्रेन"
+      }
+     },
+     {
+      "kind": "coach",
+      "at": [
+       -17,
+       2.9,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        -3,
+        2.9,
+        0
+       ],
+       "cue": "ट्रेन"
+      }
+     }
+    ],
+    "camera": {
+     "move": "pan",
+     "yaw": -14,
+     "pitch": 10
+    }
+   }
+  },
+  {
+   "id": "length",
+   "say": "पूरा पुल दो किलोमीटर से थोड़ा ज़्यादा लंबा है। और भारत में समुद्र पर ऐसा पुल पहली बार बना है।",
+   "visual": {
+    "type": "number",
+    "value": 2.07,
+    "suffix": " km",
+    "label": "India ka pehla vertical lift sea bridge"
+   }
+  },
+  {
+   "id": "sealink",
+   "say": "मुंबई का बांद्रा वर्ली सी लिंक भी हिलने की तैयारी के साथ बना है। इसमें भूकंप के झटके रोकने वाले यंत्र लगे हैं।",
+   "visual": {
+    "type": "photo",
+    "search": [
+     "Bandra Worli Sea Link",
+     "Bandra-Worli Sea Link Mumbai"
+    ],
+    "caption": "Bandra Worli Sea Link, Mumbai"
+   }
+  },
+  {
+   "id": "seven",
+   "say": "दावा है कि ये इसे सात तीव्रता तक का भूकंप झेलने में मदद करेंगे।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "night",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       1,
+       14,
+       1.6
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#e9ecef"
+     },
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       24,
+       0.5,
+       4
+      ],
+      "at": [
+       0,
+       3.5,
+       0
+      ],
+      "color": "#8d99ae",
+      "bob": 0.25
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       13.4,
+       0
+      ],
+      "to": [
+       -11,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       12.15,
+       0
+      ],
+      "to": [
+       -8.5,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       10.9,
+       0
+      ],
+      "to": [
+       -6,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       9.65,
+       0
+      ],
+      "to": [
+       -3.5,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       9.65,
+       0
+      ],
+      "to": [
+       3.5,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       10.9,
+       0
+      ],
+      "to": [
+       6,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       12.15,
+       0
+      ],
+      "to": [
+       8.5,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       13.4,
+       0
+      ],
+      "to": [
+       11,
+       4,
+       0
+      ],
+      "width": 0.07,
+      "color": "#ffc93c"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 22,
+     "pitch": 8
+    },
+    "headline": "Magnitude *7* tak"
+   }
+  },
+  {
+   "id": "five",
+   "say": "तो पाँच पुल, पाँच सबक़। वज़न से झुकना ठीक है। गर्मी से फैलना ठीक है। जगह दे दो, बस।",
+   "visual": {
+    "type": "icons",
+    "title": "Theek hai",
+    "items": [
+     {
+      "icon": "🚚",
+      "text": "Jhukna",
+      "cue": "झुकना"
+     },
+     {
+      "icon": "☀️",
+      "text": "Failna",
+      "cue": "फैलना"
+     },
+     {
+      "icon": "↔️",
+      "text": "Jagah do",
+      "cue": "जगह"
+     }
+    ]
+   },
+   "chapter": "कब डरना चाहिए"
+  },
+  {
+   "id": "danger",
+   "say": "ख़तरा तब है जब हिलना बढ़ता ही जाए। हर झटका पिछले से बड़ा। चाहे ताल क़दमों की हो, या हवा की।",
+   "visual": {
+    "type": "line",
+    "title": "Khatre ki nishani: badhta hua hilna",
+    "unit": "",
+    "points": [
+     {
+      "x": "0",
+      "y": 1
+     },
+     {
+      "x": "1",
+      "y": 1.6
+     },
+     {
+      "x": "2",
+      "y": 2.6
+     },
+     {
+      "x": "3",
+      "y": 4.4
+     },
+     {
+      "x": "4",
+      "y": 8
+     },
+     {
+      "x": "5",
+      "y": 15
+     }
+    ]
+   }
+  },
+  {
+   "id": "akashi-ans",
+   "say": "अब पहला सवाल। जापान वाला पुल क्यों नहीं टूटा? क्योंकि उसे अकड़कर खड़े रहने के लिए नहीं, क़ाबू में हिलने के लिए बनाया गया है।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "sunset",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       70,
+       40
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ]
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       -8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       -8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       -2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       11,
+       0.5
+      ],
+      "at": [
+       8,
+       0,
+       2.3
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.5,
+       4.6
+      ],
+      "at": [
+       8,
+       10,
+       0
+      ],
+      "color": "#c8553d"
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         -2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         -2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         -2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         -2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "kind": "group",
+      "parts": [
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         2,
+         6.3,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         2,
+         6.3,
+         2.3
+        ],
+        "to": [
+         5,
+         7.875,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         5,
+         7.875,
+         2.3
+        ],
+        "to": [
+         8,
+         10.8,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         -8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         -15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       },
+       {
+        "kind": "beam",
+        "from": [
+         8,
+         10.8,
+         2.3
+        ],
+        "to": [
+         15,
+         5.6,
+         2.3
+        ],
+        "width": 0.1,
+        "color": "#f1f3f5"
+       }
+      ]
+     },
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       30,
+       0.6,
+       4
+      ],
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#4cc9f0",
+      "bob": 0.2
+     },
+     {
+      "kind": "ship",
+      "at": [
+       2,
+       0,
+       8
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        -6,
+        0,
+        8
+       ]
+      }
+     }
+    ],
+    "camera": {
+     "move": "pull",
+     "yaw": 18,
+     "pitch": 10
+    },
+    "headline": "*Qaabu* mein hilna"
+   }
+  },
+  {
+   "id": "practical",
+   "say": "तो अगली बार फ़्लाईओवर हल्का सा काँपे, तो घबराइए मत। वह अपना काम कर रहा है।",
+   "visual": {
+    "type": "3d",
+    "place": "city",
+    "time": "sunset",
+    "things": [
+     {
+      "id": "deck",
+      "kind": "box",
+      "size": [
+       30,
+       0.6,
+       7
+      ],
+      "at": [
+       0,
+       4,
+       0
+      ],
+      "color": "#8d99ae",
+      "bob": 0.08
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.7,
+       3.4
+      ],
+      "at": [
+       -11,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.7,
+       3.4
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1.2,
+       3.7,
+       3.4
+      ],
+      "at": [
+       11,
+       0,
+       0
+      ],
+      "color": "#adb5bd"
+     },
+     {
+      "kind": "bus",
+      "at": [
+       -10,
+       4.3,
+       -1.6
+      ],
+      "ry": 90,
+      "color": "#ffc93c",
+      "move": {
+       "to": [
+        9,
+        4.3,
+        -1.6
+       ]
+      }
+     },
+     {
+      "kind": "auto",
+      "at": [
+       4,
+       4.3,
+       1.8
+      ],
+      "ry": 90
+     }
+    ],
+    "camera": {
+     "move": "pan",
+     "yaw": -20,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "report",
+   "say": "हाँ, अगर बड़ी दरार दिखे, सड़क धँसी हो, या लोहे की छड़ बाहर निकली हो, तो वह हिलना नहीं, ख़राबी है। उसकी शिकायत ज़रूर कीजिए।",
+   "visual": {
+    "type": "steps",
+    "title": "Shikayat karein agar",
+    "items": [
+     {
+      "text": "Badi daraar",
+      "icon": "⚠️",
+      "cue": "बड़ी दरार"
+     },
+     {
+      "text": "Dhansi hui sadak",
+      "icon": "⚠️",
+      "cue": "धँसी"
+     },
+     {
+      "text": "Bahar nikla sariya",
+      "icon": "⚠️",
+      "cue": "छड़"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moral",
+   "say": "एक बात याद रखिए। मज़बूत वह नहीं जो कभी न हिले। मज़बूत वह है जो हिलकर वापस अपनी जगह आ जाए।",
+   "visual": {
+    "type": "headline",
+    "text": "Mazboot = hilkar\n*wapas* aana"
+   },
+   "pause": 0.5
+  },
+  {
+   "id": "next",
+   "say": "लेकिन एक सवाल रह गया। ये पुल जिन खंभों पर खड़े हैं, वे गहरे पानी के अंदर बनते कैसे हैं? वहाँ सीमेंट सूखता कैसे है? अगली वीडियो में यही खोलेंगे।",
+   "visual": {
+    "type": "end",
+    "text": "Paani ke andar\n*khamba* kaise banta hai?",
+    "next": "Agla video"
+   }
+  }
+ ]
+}

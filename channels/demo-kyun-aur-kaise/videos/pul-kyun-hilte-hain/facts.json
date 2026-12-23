@@ -1,0 +1,195 @@
+{
+ "at": "2026-12-23T23:17:30.617Z",
+ "found": 31,
+ "unchecked": 0,
+ "wrong": 0,
+ "claims": [
+  {
+   "text": "Opened 1 July 1940, fell 7 November",
+   "source": "tacoma",
+   "find": "It opened to traffic on July 1, 1940, and dramatically collapsed into Puget Sound on November 7 of the same year",
+   "state": "found"
+  },
+  {
+   "text": "Wind of 64 km/h",
+   "source": "tacoma",
+   "find": "collapsed in 40-mile-per-hour (64 km/h) winds",
+   "state": "found"
+  },
+  {
+   "text": "Twisting that grew",
+   "source": "tacoma",
+   "find": "oscillated in an alternating twisting motion that gradually increased in amplitude until the deck tore apart",
+   "state": "found"
+  },
+  {
+   "text": "Tubby, three legs",
+   "source": "tacoma",
+   "find": "dog Tubby, with only three legs",
+   "state": "found"
+  },
+  {
+   "text": "New bridge 1950",
+   "source": "tacoma",
+   "find": "in 1950, a new Tacoma Narrows Bridge opened in the same location",
+   "state": "found"
+  },
+  {
+   "text": "Resonance is called an error",
+   "source": "aps",
+   "find": "one of the captions erroneously mentioned",
+   "state": "found"
+  },
+  {
+   "text": "286 km/h design",
+   "source": "akashi",
+   "find": "withstand winds of 286 kilometres per hour",
+   "state": "found"
+  },
+  {
+   "text": "Up to 2 m a day",
+   "source": "akashi",
+   "find": "the bridge can expand because of heat by up to 2 m",
+   "state": "found"
+  },
+  {
+   "text": "Quake: span 1 m longer",
+   "source": "akashi",
+   "find": "the central span had to be increased by 1 m",
+   "state": "found"
+  },
+  {
+   "text": "190 derailments",
+   "source": "heat",
+   "find": "190 train derailments during 1998–2002 in the US alone",
+   "state": "found"
+  },
+  {
+   "text": "Bridges need joints",
+   "source": "heat",
+   "find": "Large structures such as railways and bridges need expansion joints",
+   "state": "found"
+  },
+  {
+   "text": "Joints allow movement",
+   "source": "joint",
+   "find": "Bridge expansion joints are designed to allow for continuous traffic between structures while accommodating movement",
+   "state": "found"
+  },
+  {
+   "text": "Rubber bearings",
+   "source": "bearing",
+   "find": "A common form of modern bridge bearing is the elastomeric bridge bearing",
+   "state": "found"
+  },
+  {
+   "text": "74 soldiers",
+   "source": "brough",
+   "find": "a detachment of 74 men returned to barracks",
+   "state": "found"
+  },
+  {
+   "text": "Stepped in time",
+   "source": "brough",
+   "find": "humour it by the manner in which they stepped",
+   "state": "found"
+  },
+  {
+   "text": "About 40 fell",
+   "source": "brough",
+   "find": "throwing about forty of the soldiers into the water or against the chains",
+   "state": "found"
+  },
+  {
+   "text": "Break step order",
+   "source": "brough",
+   "find": "troops should \"break step\" when crossing a bridge",
+   "state": "found"
+  },
+  {
+   "text": "Albert Bridge sign",
+   "source": "res",
+   "find": "This sign on the Albert Bridge, London warns soldiers to break step",
+   "state": "found"
+  },
+  {
+   "text": "90,000 people, 2,000 at once",
+   "source": "london",
+   "find": "crossed by 90,000 people, with up to 2,000 on the bridge at a time",
+   "state": "found"
+  },
+  {
+   "text": "70 mm",
+   "source": "london",
+   "find": "the maximum sway was around 70 millimetres",
+   "state": "found"
+  },
+  {
+   "text": "37 dampers",
+   "source": "london",
+   "find": "retrofitting 37 viscous fluid dampers",
+   "state": "found"
+  },
+  {
+   "text": "52 tuned mass dampers",
+   "source": "london",
+   "find": "52 tuned mass dampers add inertia",
+   "state": "found"
+  },
+  {
+   "text": "£5 million",
+   "source": "london",
+   "find": "The work took from May 2001 to January 2002 and cost £5 million",
+   "state": "found"
+  },
+  {
+   "text": "700 staff test",
+   "source": "london",
+   "find": "tests were conducted by 700 staff",
+   "state": "found"
+  },
+  {
+   "text": "72.5 m span, 17 m up",
+   "source": "pib",
+   "find": "The 72.5-meter navigational span can be lifted up to 17 meters",
+   "state": "found"
+  },
+  {
+   "text": "2.07 km, first in India",
+   "source": "pib",
+   "find": "2.07-kilometre-long",
+   "state": "found"
+  },
+  {
+   "text": "Old bridge 1914",
+   "source": "pamban",
+   "find": "opened in February 1914",
+   "state": "found"
+  },
+  {
+   "text": "Closed 2022, corrosion",
+   "source": "pamban",
+   "find": "weakened significantly due to corrosion",
+   "state": "found"
+  },
+  {
+   "text": "100,000 vehicles",
+   "source": "howrah",
+   "find": "daily traffic of approximately 100,000 vehicles",
+   "state": "found"
+  },
+  {
+   "text": "No nuts and bolts",
+   "source": "howrah",
+   "find": "The bridge does not have nuts and bolts",
+   "state": "found"
+  },
+  {
+   "text": "Seismic arresters, 7.0",
+   "source": "sealink",
+   "find": "withstand earthquakes measuring up to 7.0 on the Richter scale",
+   "state": "found"
+  }
+ ],
+ "bad": []
+}

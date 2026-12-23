@@ -72,3 +72,4 @@ const steps = {
 void config;
 try { if (!steps[cmd]) throw new Error("Unknown step."); if (!channelIds().includes(ch)) throw new Error(`There is no folder called "${str(ch, 60)}".`); await steps[cmd](); }
 catch (e) { if (vid) try { addClaude(e.usage); note({ error: str(e.message, 500) }); } catch {} fail(e); }
+process.exit(process.exitCode ?? 0); // a leftover browser handle must not keep the machine waiting

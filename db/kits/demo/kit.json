@@ -1,0 +1,63 @@
+{
+ "id": "demo",
+ "at": "2026-12-23T23:17:27.138Z",
+ "names": [
+  {
+   "name": "Demo Kyun Aur Kaise",
+   "why": "Test folder that shows one complete video.",
+   "handle": "",
+   "handleState": "unknown"
+  }
+ ],
+ "pick": 0,
+ "language": "hi",
+ "country": "IN",
+ "categoryId": 27,
+ "categoryName": "Education",
+ "minutes": 9,
+ "promise": "Har video ek roz ki cheez ka raaz kholta hai, poore saboot ke saath.",
+ "audience": "Curious Hindi viewers, 15 to 40",
+ "format": "One question, five surprising steps, one clear answer.",
+ "pillars": [
+  {
+   "name": "Roz ki cheezein",
+   "what": "How everyday things really work"
+  },
+  {
+   "name": "Badi imaaratein",
+   "what": "Bridges, dams, towers"
+  }
+ ],
+ "schedule": {
+  "days": [
+   "sun"
+  ],
+  "times": [
+   "19:00"
+  ]
+ },
+ "colors": {
+  "bg": "#10131c",
+  "bg2": "#1b2340",
+  "accent": "#ffc93c",
+  "accent2": "#4cc9f0"
+ },
+ "fonts": {
+  "title": "Mukta",
+  "text": "Mukta"
+ },
+ "voice": {
+  "tone": "A curious friend who has done the homework.",
+  "free": "hm_omega"
+ },
+ "titles": [
+  "Pul ke khambe paani ke andar kaise bante hain?",
+  "Lift ki rassi toot jaye to kya hoga?",
+  "Railway track par patthar kyun hote hain?"
+ ],
+ "risks": [
+  "Demo only"
+ ],
+ "sample": "",
+ "created": "demo-kyun-aur-kaise"
+}

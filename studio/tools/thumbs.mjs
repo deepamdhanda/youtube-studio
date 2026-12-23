@@ -11,4 +11,4 @@ export const makeThumbs = async (P, v, only) => {
   if (files.length === 3) must("ffmpeg", ["-y", "-loglevel", "error", ...files.flatMap((f) => ["-i", f]), "-filter_complex", "[0]scale=640:-1[a];[1]scale=640:-1[b];[2]scale=640:-1[c];[0]scale=168:-1,pad=640:110:10:8:gray[d];[1]scale=168:-1,pad=640:110:10:8:gray[e];[2]scale=168:-1,pad=640:110:10:8:gray[f];[a][b][c]hstack=3[x];[d][e][f]hstack=3[y];[x][y]vstack", "-frames:v", "1", path.join(P.out, "thumbs.jpg")]);
   return { files, info };
 };
-if (import.meta.url === pathToFileURL(process.argv[1] || "").href) { const P = args(), r = await makeThumbs(P, readJson(P.video)); console.log(r.files.join("\n")); console.log(JSON.stringify(r.info)); }
+if (import.meta.url === pathToFileURL(process.argv[1] || "").href) { const P = args(), r = await makeThumbs(P, readJson(P.video)); console.log(r.files.join("\n")); console.log(JSON.stringify(r.info)); process.exit(0); }

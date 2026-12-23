@@ -1,0 +1,50 @@
+{
+ "name": "Demo: Kyun Aur Kaise",
+ "handle": "",
+ "status": "paused",
+ "lang": "hi",
+ "country": "IN",
+ "category": 27,
+ "createdAt": "2026-12-23T23:17:27.358Z",
+ "kit": "demo",
+ "video": {
+  "minutes": 9
+ },
+ "voice": {
+  "provider": "auto",
+  "id": "",
+  "free": "hm_omega",
+  "fallback": true,
+  "speed": 1
+ },
+ "colors": {
+  "bg": "#10131c",
+  "bg2": "#1b2340",
+  "surface": "#ffffff",
+  "text": "#ffffff",
+  "muted": "#aab3c8",
+  "accent": "#ffc93c",
+  "accent2": "#4cc9f0"
+ },
+ "fonts": {
+  "title": "Mukta",
+  "text": "Mukta"
+ },
+ "posting": {
+  "days": [
+   "sun"
+  ],
+  "times": [
+   "19:00"
+  ],
+  "mode": "test",
+  "samples": 2,
+  "auto": false,
+  "keepReady": 1
+ },
+ "postsTo": [],
+ "approve": false,
+ "clips": true,
+ "madeForKids": false,
+ "aiLabel": false
+}
