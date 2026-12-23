@@ -19,7 +19,7 @@
    "at": "2026-12-23T23:37:20.385Z",
    "topic": "Pul hilte kyun hain, aur kaun sa hilna khatarnak hai",
    "attempt": 1,
-   "state": "running",
+   "state": "done",
    "why": "by hand",
    "voice": {
     "provider": "kokoro",
@@ -35,7 +35,9 @@
     "seed": 2752011895,
     "effects": 74
    },
-   "seconds": 625
+   "seconds": 625,
+   "endedAt": "2026-12-23T23:54:20.352Z",
+   "error": null
   }
  ]
 }
