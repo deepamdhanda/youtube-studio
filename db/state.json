@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T23:36:14.130Z",
+ "at": "2026-12-23T23:37:17.153Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -105,7 +105,20 @@
    "queue": [],
    "posts": [],
    "runs": [],
-   "makes": [],
+   "makes": [
+    {
+     "id": "pul-kyun-hilte-hain",
+     "runId": "51464925498",
+     "url": "https://github.com/deepamdhanda/youtube-studio/actions/runs/51464925498",
+     "at": "2026-12-23T23:36:16.285Z",
+     "topic": "Pul hilte kyun hain, aur kaun sa hilna khatarnak hai",
+     "attempt": 1,
+     "state": "stopped",
+     "why": "by hand",
+     "endedAt": "2026-12-23T23:36:52.214Z",
+     "error": "The run stopped early. Open it on GitHub to see where."
+    }
+   ],
    "ideas": [
     "Pul ke khambe paani ke andar kaise bante hain?",
     "Lift ki rassi toot jaye to kya hoga?",
