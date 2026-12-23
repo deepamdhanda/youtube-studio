@@ -1,0 +1,2 @@
+#!/bin/sh
+exec node hub/guard.mjs

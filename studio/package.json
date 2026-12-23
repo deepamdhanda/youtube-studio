@@ -1,0 +1,32 @@
+{
+  "name": "youtube-studio-engine",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "One video engine for every channel: a video is data, drawn as 2D and 3D scenes.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "scenes": "node tools/demo-scenes.mjs"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^5.0.0",
+    "@fontsource/baloo-2": "^5.0.0",
+    "@fontsource/hind": "^5.0.0",
+    "@fontsource/inter": "^5.0.0",
+    "@fontsource/mukta": "^5.0.0",
+    "@fontsource/poppins": "^5.0.0",
+    "@remotion/bundler": "4.0.541",
+    "@remotion/cli": "4.0.541",
+    "@remotion/renderer": "4.0.541",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "remotion": "4.0.541",
+    "three": "^0.180.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.6.0"
+  }
+}

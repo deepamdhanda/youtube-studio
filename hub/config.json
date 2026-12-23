@@ -1,0 +1,9 @@
+{
+ "timezone": "Asia/Kolkata",
+ "reelsRepo": "deepamdhanda/reels",
+ "posting": { "days": ["sat"], "times": ["12:00", "18:00", "20:30"], "mode": "test", "samples": 2 },
+ "voice": { "model": "eleven_flash_v2_5", "creditsPerCharacter": 0.5, "monthlyCredits": 100000, "reelsUse": 60000 },
+ "render": { "fps": 24, "partSeconds": 45, "parallel": 14 },
+ "keepPostedDays": 21,
+ "keepWorkDays": 10
+}
