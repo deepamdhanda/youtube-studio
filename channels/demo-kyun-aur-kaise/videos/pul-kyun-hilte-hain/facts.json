@@ -1,7 +1,7 @@
 {
- "at": "2026-12-23T23:17:30.617Z",
- "found": 31,
- "unchecked": 0,
+ "at": "2026-12-23T23:38:47.743Z",
+ "found": 30,
+ "unchecked": 1,
  "wrong": 0,
  "claims": [
   {
@@ -38,7 +38,8 @@
    "text": "Resonance is called an error",
    "source": "aps",
    "find": "one of the captions erroneously mentioned",
-   "state": "found"
+   "state": "unchecked",
+   "why": "HTTP 403"
   },
   {
    "text": "286 km/h design",

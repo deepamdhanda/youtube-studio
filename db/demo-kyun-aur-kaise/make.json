@@ -20,7 +20,22 @@
    "topic": "Pul hilte kyun hain, aur kaun sa hilna khatarnak hai",
    "attempt": 1,
    "state": "running",
-   "why": "by hand"
+   "why": "by hand",
+   "voice": {
+    "provider": "kokoro",
+    "voice": "hm_omega",
+    "characters": 6987,
+    "paidCharacters": 0,
+    "seconds": 582.1,
+    "note": "There is no ElevenLabs key yet, so the free voice was used."
+   },
+   "music": {
+    "mood": "curious",
+    "bpm": 94,
+    "seed": 2752011895,
+    "effects": 74
+   },
+   "seconds": 625
   }
  ]
 }

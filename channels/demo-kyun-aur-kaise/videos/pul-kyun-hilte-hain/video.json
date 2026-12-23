@@ -2971,7 +2971,9 @@
      "Howrah Bridge",
      "Howrah Bridge Kolkata"
     ],
-    "caption": "Howrah Bridge, Kolkata"
+    "caption": "Howrah Bridge, Kolkata",
+    "src": "v/pul-kyun-hilte-hain/howrah.jpg",
+    "credit": "Photo: Pratik Das Gupta · CC BY-SA 4.0 · Wikimedia Commons"
    }
   },
   {
@@ -4450,7 +4452,9 @@
      "Akashi Kaikyo Bridge",
      "Akashi Bridge Kobe"
     ],
-    "caption": "Akashi Kaikyo Bridge, Japan"
+    "caption": "Akashi Kaikyo Bridge, Japan",
+    "src": "v/pul-kyun-hilte-hain/akashi.jpg",
+    "credit": "Photo: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team · Public domain · Wikimedia Commons"
    }
   },
   {
@@ -5020,12 +5024,8 @@
    "id": "albert",
    "say": "लंदन के अल्बर्ट ब्रिज पर यह चेतावनी आज भी लिखी है।",
    "visual": {
-    "type": "photo",
-    "search": [
-     "Albert Bridge London notice",
-     "Albert Bridge London"
-    ],
-    "caption": "Albert Bridge, London"
+    "type": "headline",
+    "text": "Albert Bridge, London"
    }
   },
   {
@@ -5057,7 +5057,9 @@
      "Millennium Bridge London",
      "Millennium Bridge"
     ],
-    "caption": "Millennium Bridge, London"
+    "caption": "Millennium Bridge, London",
+    "src": "v/pul-kyun-hilte-hain/london.jpg",
+    "credit": "Photo: Jan Kameníček · CC BY-SA 3.0 · Wikimedia Commons"
    },
    "chapter": "लंदन का डगमगाता पुल"
   },
@@ -7712,7 +7714,9 @@
      "Pamban Bridge",
      "New Pamban Bridge Rameswaram"
     ],
-    "caption": "Pamban, Tamil Nadu"
+    "caption": "Pamban, Tamil Nadu",
+    "src": "v/pul-kyun-hilte-hain/pamban.jpg",
+    "credit": "Photo: Tracy Hunter · CC BY 2.0 · Wikimedia Commons"
    },
    "chapter": "वह पुल जो जानबूझकर हिलता है"
   },
@@ -8094,12 +8098,8 @@
    "id": "sealink",
    "say": "मुंबई का बांद्रा वर्ली सी लिंक भी हिलने की तैयारी के साथ बना है। इसमें भूकंप के झटके रोकने वाले यंत्र लगे हैं।",
    "visual": {
-    "type": "photo",
-    "search": [
-     "Bandra Worli Sea Link",
-     "Bandra-Worli Sea Link Mumbai"
-    ],
-    "caption": "Bandra Worli Sea Link, Mumbai"
+    "type": "headline",
+    "text": "Bandra Worli Sea Link, Mumbai"
    }
   },
   {
@@ -8849,6 +8849,36 @@
     "text": "Paani ke andar\n*khamba* kaise banta hai?",
     "next": "Agla video"
    }
+  }
+ ],
+ "credits": [
+  {
+   "scene": "howrah",
+   "title": "Beautiful Howrah bridge.jpg",
+   "author": "Pratik Das Gupta",
+   "licence": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Beautiful_Howrah_bridge.jpg"
+  },
+  {
+   "scene": "akashi",
+   "title": "Akashi Kaikyo Bridge, Japan (ASTER).jpg",
+   "author": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team",
+   "licence": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Akashi_Kaikyo_Bridge,_Japan_(ASTER).jpg"
+  },
+  {
+   "scene": "london",
+   "title": "London Millennium Bridge from Saint Paul's.jpg",
+   "author": "Jan Kameníček",
+   "licence": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:London_Millennium_Bridge_from_Saint_Paul%27s.jpg"
+  },
+  {
+   "scene": "pamban",
+   "title": "02PambanBridge&IndianRailways.jpg",
+   "author": "Tracy Hunter",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:02PambanBridge%26IndianRailways.jpg"
   }
  ]
 }
