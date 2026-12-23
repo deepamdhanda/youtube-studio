@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T23:37:17.153Z",
+ "at": "2026-12-23T23:54:34.623Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -102,7 +102,728 @@
     "best": null,
     "mode": "testing"
    },
-   "queue": [],
+   "queue": [
+    {
+     "id": "pul-kyun-hilte-hain",
+     "title": "64 km/h की हवा ने इतना बड़ा पुल कैसे तोड़ दिया?",
+     "titles": [
+      "पुल हिलते क्यों हैं? जो नहीं हिलता, वो टूट जाता है",
+      "64 km/h की हवा ने इतना बड़ा पुल कैसे तोड़ दिया?",
+      "फ़्लाईओवर हिलता है तो डरें या नहीं? 5 पुलों का सच"
+     ],
+     "bestTitle": 1,
+     "titleWhy": "A small number against a huge result, and the answer is only in the video.",
+     "description": "सिर्फ़ 64 km/h की हवा, और चार महीने पुराना पुल टूटकर पानी में। जबकि जापान का एक पुल 286 km/h की हवा के लिए बना है, और वह भी हिलता है।\n\nइस वीडियो में पाँच असली पुलों से समझिए कि पुल को हिलना क्यों चाहिए, फ़्लाईओवर पर टक टक की आवाज़ क्यों आती है, सैनिक पुल पर क़दम क्यों नहीं मिलाते, लंदन का नया पुल खुलते ही क्यों बंद हुआ, और टकोमा पुल को असल में किसने तोड़ा।\n\nआपके शहर का कौन सा पुल सबसे ज़्यादा हिलता है? कमेंट में बताइए।\n\n0:00 शुरुआत\n0:49 पुल झुकता क्यों है\n1:59 धूप में लंबा होता पुल\n3:59 जब सैनिकों के क़दम मिले\n4:56 लंदन का डगमगाता पुल\n6:29 टकोमा को किसने तोड़ा\n8:17 वह पुल जो जानबूझकर हिलता है\n9:14 कब डरना चाहिए\n\nस्रोत / Sources:\n• Tacoma Narrows Bridge (1940), Wikipedia: https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)\n• November 7, 1940: Collapse of the Tacoma Narrows Bridge, American Physical Socie: https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge\n• Akashi Kaikyo Bridge, Wikipedia: https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge\n• Thermal expansion, Wikipedia: https://en.wikipedia.org/wiki/Thermal_expansion\n• Expansion joint, Wikipedia: https://en.wikipedia.org/wiki/Expansion_joint\n• Bridge bearing, Wikipedia: https://en.wikipedia.org/wiki/Bridge_bearing\n• Broughton Suspension Bridge, Wikipedia: https://en.wikipedia.org/wiki/Broughton_Suspension_Bridge\n• Mechanical resonance, Wikipedia: https://en.wikipedia.org/wiki/Mechanical_resonance\n• Millennium Bridge, London, Wikipedia: https://en.wikipedia.org/wiki/Millennium_Bridge,_London\n• New Pamban Bridge, Press Information Bureau, Government of India: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895\n• New Pamban Bridge, Wikipedia: https://en.wikipedia.org/wiki/New_Pamban_Bridge\n• Howrah Bridge, Wikipedia: https://en.wikipedia.org/wiki/Howrah_Bridge\n• Bandra–Worli Sea Link, Wikipedia: https://en.wikipedia.org/wiki/Bandra%E2%80%93Worli_Sea_Link\n\nPhotos (Wikimedia Commons):\n• Beautiful Howrah bridge.jpg: Pratik Das Gupta, CC BY-SA 4.0\n• Akashi Kaikyo Bridge, Japan (ASTER).jpg: NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Science Team, Public domain\n• London Millennium Bridge from Saint Paul's.jpg: Jan Kameníček, CC BY-SA 3.0\n• 02PambanBridge&IndianRailways.jpg: Tracy Hunter, CC BY 2.0\n\nIs video ki research, awaaz, pictures aur music AI aur code ki madad se bane hain.",
+     "tags": [
+      "pul kyun hilte hain",
+      "tacoma narrows bridge hindi",
+      "bridge engineering hindi",
+      "expansion joint",
+      "pamban bridge",
+      "millennium bridge london",
+      "akashi kaikyo bridge",
+      "howrah bridge",
+      "resonance in hindi",
+      "flutter",
+      "civil engineering hindi",
+      "science in hindi",
+      "flyover kyun hilta hai"
+     ],
+     "lang": "hi",
+     "seconds": 625.1,
+     "bytes": 133383117,
+     "asset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain.mp4",
+     "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain.mp4",
+     "srtAsset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain.srt",
+     "srtUrl": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain.srt",
+     "thumbs": [
+      {
+       "asset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain-1.jpg",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain-1.jpg",
+       "text": "सिर्फ़ 64 km/h?"
+      },
+      {
+       "asset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain-2.jpg",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain-2.jpg",
+       "text": "हिलना ज़रूरी है?"
+      },
+      {
+       "asset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain-3.jpg",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain-3.jpg",
+       "text": "पुल टूटा क्यों?"
+      }
+     ],
+     "bestThumb": 0,
+     "chapters": [
+      {
+       "at": 0,
+       "title": "शुरुआत"
+      },
+      {
+       "at": 49.63,
+       "title": "पुल झुकता क्यों है"
+      },
+      {
+       "at": 119.46,
+       "title": "धूप में लंबा होता पुल"
+      },
+      {
+       "at": 239.25,
+       "title": "जब सैनिकों के क़दम मिले"
+      },
+      {
+       "at": 296.96,
+       "title": "लंदन का डगमगाता पुल"
+      },
+      {
+       "at": 389.17,
+       "title": "टकोमा को किसने तोड़ा"
+      },
+      {
+       "at": 497.5,
+       "title": "वह पुल जो जानबूझकर हिलता है"
+      },
+      {
+       "at": 554.46,
+       "title": "कब डरना चाहिए"
+      }
+     ],
+     "sources": [
+      {
+       "id": "tacoma",
+       "title": "Tacoma Narrows Bridge (1940), Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1940)"
+      },
+      {
+       "id": "aps",
+       "title": "November 7, 1940: Collapse of the Tacoma Narrows Bridge, American Physical Society",
+       "url": "https://www.aps.org/apsnews/2016/11/collapse-of-tacoma-narrows-bridge"
+      },
+      {
+       "id": "akashi",
+       "title": "Akashi Kaikyo Bridge, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge"
+      },
+      {
+       "id": "heat",
+       "title": "Thermal expansion, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Thermal_expansion"
+      },
+      {
+       "id": "joint",
+       "title": "Expansion joint, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Expansion_joint"
+      },
+      {
+       "id": "bearing",
+       "title": "Bridge bearing, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Bridge_bearing"
+      },
+      {
+       "id": "brough",
+       "title": "Broughton Suspension Bridge, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Broughton_Suspension_Bridge"
+      },
+      {
+       "id": "res",
+       "title": "Mechanical resonance, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Mechanical_resonance"
+      },
+      {
+       "id": "london",
+       "title": "Millennium Bridge, London, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Millennium_Bridge,_London"
+      },
+      {
+       "id": "pib",
+       "title": "New Pamban Bridge, Press Information Bureau, Government of India",
+       "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2118895"
+      },
+      {
+       "id": "pamban",
+       "title": "New Pamban Bridge, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/New_Pamban_Bridge"
+      },
+      {
+       "id": "howrah",
+       "title": "Howrah Bridge, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Howrah_Bridge"
+      },
+      {
+       "id": "sealink",
+       "title": "Bandra–Worli Sea Link, Wikipedia",
+       "url": "https://en.wikipedia.org/wiki/Bandra%E2%80%93Worli_Sea_Link"
+      }
+     ],
+     "facts": {
+      "found": 30,
+      "total": 31
+     },
+     "sceneStarts": [
+      [
+       0,
+       "open",
+       "3d",
+       "सात नवंबर, उन्नीस सौ चालीस। अमेरिका का एक बड़ा पुल कपड़े की तरह मरोड़ खा रहा है।"
+      ],
+      [
+       7.2,
+       "four-months",
+       "timeline",
+       "यह पुल बूढ़ा नहीं था। इसे खुले हुए सिर्फ़ चार महीने हुए थे।"
+      ],
+      [
+       12.2,
+       "wind-speed",
+       "number",
+       "और हवा की रफ़्तार? क़रीब चौंसठ किलोमीटर प्रति घंटा। हाईवे पर कार इससे तेज़ चलती है।"
+      ],
+      [
+       19.6,
+       "fall",
+       "3d",
+       "कुछ ही देर में पुल का बीच का हिस्सा टूटकर सीधे पानी में जा गिरा।"
+      ],
+      [
+       25.1,
+       "akashi-hook",
+       "compare",
+       "अब जापान चलिए। यहाँ एक पुल दो सौ छियासी किलोमीटर प्रति घंटे की हवा झेलने के लिए बना है।"
+      ],
+      [
+       33.1,
+       "paradox",
+       "headline",
+       "मज़ेदार बात यह है कि हिलता वह भी है। तो एक हिलकर बच गया, और दूसरा हिलकर टूट गया। क्यों?"
+      ],
+      [
+       41.5,
+       "promise",
+       "flow",
+       "आज पाँच पुलों से यह राज़ खोलेंगे। और आख़िर में पता चलेगा कि कौन सा हिलना सच में ख़तरनाक है"
+      ],
+      [
+       49.6,
+       "flyover",
+       "3d",
+       "पहले अपने शहर का फ़्लाईओवर। ट्रैफ़िक में रुके हैं, और बगल से एक भारी ट्रक निकलता है।"
+      ],
+      [
+       56.6,
+       "feel",
+       "chat",
+       "अचानक पूरी सड़क हल्की सी काँपती है। दिल भी काँप जाता है, है ना?"
+      ],
+      [
+       62.1,
+       "bend",
+       "3d",
+       "असल में हर पुल वज़न पड़ने पर थोड़ा नीचे झुकता है, और वज़न हटते ही वापस सीधा हो जाता है।"
+      ],
+      [
+       69.8,
+       "scale",
+       "3d",
+       "जैसे प्लास्टिक की स्केल। बीच में दबाओ तो मुड़ती है, छोड़ो तो सीधी।"
+      ],
+      [
+       75.4,
+       "chalk",
+       "3d",
+       "अब चॉक को मोड़कर देखिए। चॉक ज़रा भी नहीं मुड़ती। सीधे दो टुकड़े।"
+      ],
+      [
+       81.3,
+       "rule-one",
+       "compare",
+       "तो पहला सबक़ यह है। जो चीज़ थोड़ा झुक सकती है, वह चेतावनी देती है। जो झुक नहीं सकती, वह अच"
+      ],
+      [
+       90.8,
+       "tree",
+       "3d",
+       "आँधी में भी यही होता है। हरा पेड़ झूमकर बच जाता है, और सूखी टहनी चटक जाती है।"
+      ],
+      [
+       97.8,
+       "howrah",
+       "photo",
+       "कोलकाता का हावड़ा ब्रिज देखिए। इस पर रोज़ क़रीब एक लाख गाड़ियाँ गुज़रती हैं।"
+      ],
+      [
+       104.4,
+       "rivets",
+       "3d",
+       "और पूरा ढाँचा नट और बोल्ट से नहीं, रिवेट से जुड़ा है। यानी लोहे की गरम कीलों से।"
+      ],
+      [
+       111.3,
+       "howrah-q",
+       "question",
+       "सोचिए, इतना लोहा, इतना वज़न। और ऊपर से कोलकाता की गर्मी। गर्मी लोहे के साथ क्या करती है?"
+      ],
+      [
+       119.5,
+       "heat",
+       "3d",
+       "गर्मी में लोहा फैलता है। बहुत थोड़ा। लेकिन पुल बहुत लंबा होता है, और थोड़ा थोड़ा मिलकर बहु"
+      ],
+      [
+       128.3,
+       "calc",
+       "equation",
+       "हिसाब लगाते हैं। एक किलोमीटर लोहा, और तीस डिग्री का फ़र्क़। लंबाई बढ़ेगी क़रीब छत्तीस सेंट"
+      ],
+      [
+       136.2,
+       "foot",
+       "number",
+       "छत्तीस सेंटीमीटर। यानी एक फ़ुट से भी ज़्यादा। अब यह एक फ़ुट जाएगा कहाँ?"
+      ],
+      [
+       142.4,
+       "no-gap",
+       "3d",
+       "अगर जगह नहीं छोड़ी, तो लोहा ख़ुद जगह बनाएगा। सड़क ऊपर उठ जाएगी, या खंभे धकेले जाएँगे।"
+      ],
+      [
+       150.3,
+       "rail",
+       "3d",
+       "रेल की पटरी में यह सच में होता है। ज़्यादा गर्मी में पटरी साँप की तरह मुड़ सकती है।"
+      ],
+      [
+       157.3,
+       "derail",
+       "number",
+       "अकेले अमेरिका में, उन्नीस सौ अट्ठानवे से दो हज़ार दो के बीच, इस वजह से एक सौ नब्बे बार ट्र"
+      ],
+      [
+       166.5,
+       "tak",
+       "myth",
+       "अब याद कीजिए। फ़्लाईओवर पर गाड़ी में टक टक की आवाज़ आती है। वह सड़क की ख़राबी नहीं है।"
+      ],
+      [
+       174.1,
+       "joint",
+       "3d",
+       "वह एक जोड़ है, जिसे जानबूझकर खुला छोड़ा जाता है। इसका नाम है एक्सपैंशन जॉइंट।"
+      ],
+      [
+       181,
+       "joint-work",
+       "3d",
+       "दिन में पुल फैलता है, तो दरार छोटी हो जाती है। रात में ठंडा होकर सिकुड़ता है, तो फिर खुल ज"
+      ],
+      [
+       189.1,
+       "bearing",
+       "3d",
+       "और नीचे, सड़क और खंभे के बीच, अक्सर रबर की मोटी गद्दी होती है। पुल उस पर आराम से सरकता है।"
+      ],
+      [
+       197.5,
+       "akashi",
+       "photo",
+       "अब जापान वाला पुल। नाम है आकाशी काइक्यो। गर्मी से यह एक ही दिन में दो मीटर तक फैल सकता है।"
+      ],
+      [
+       205.7,
+       "two-metre",
+       "3d",
+       "दो मीटर। एक लंबे आदमी से भी ज़्यादा। सुबह कुछ और लंबाई, दोपहर में कुछ और।"
+      ],
+      [
+       212.5,
+       "quake",
+       "3d",
+       "और एक क़िस्सा सुनिए। यह पुल बन ही रहा था कि कोबे में भूकंप आया, और दोनों मीनारें एक दूसरे "
+      ],
+      [
+       221.6,
+       "one-metre",
+       "number",
+       "नतीजा? बीच के हिस्से का डिज़ाइन एक मीटर लंबा करना पड़ा। ज़मीन ने नक़्शा बदल दिया।"
+      ],
+      [
+       228.8,
+       "bridge-to-steps",
+       "steps",
+       "तो वज़न और गर्मी, दोनों से पुल हिलता है, और इंजीनियर यह पहले से जानते हैं। असली गड़बड़ तब "
+      ],
+      [
+       239.3,
+       "broughton",
+       "3d",
+       "अठारह सौ इकतीस, इंग्लैंड। चौहत्तर सैनिक एक झूलते पुल से लौट रहे हैं।"
+      ],
+      [
+       245,
+       "whistle",
+       "quote",
+       "पुल उनके क़दमों के साथ हिलने लगा। उन्हें मज़ा आया। किसी ने सीटी बजाई, और सब ताल मिलाकर चलन"
+      ],
+      [
+       253.8,
+       "collapse31",
+       "3d",
+       "हर क़दम के साथ झटका बढ़ता गया। फिर एक कोना टूटा, और क़रीब चालीस सैनिक गिर पड़े।"
+      ],
+      [
+       261.1,
+       "swing",
+       "3d",
+       "ऐसा क्यों हुआ? झूला याद कीजिए। हर बार सही वक़्त पर हल्का धक्का दो, तो झूला ऊँचा होता जाता "
+      ],
+      [
+       269.3,
+       "resonance",
+       "line",
+       "ज़ोर बड़ा नहीं चाहिए। सही ताल चाहिए। विज्ञान में इसे रेज़ोनेंस कहते हैं।"
+      ],
+      [
+       275.5,
+       "order",
+       "headline",
+       "इसके बाद ब्रिटिश सेना ने आदेश दिया। पुल पर क़दम मिलाकर मत चलो। ताल तोड़ दो।"
+      ],
+      [
+       282.3,
+       "albert",
+       "headline",
+       "लंदन के अल्बर्ट ब्रिज पर यह चेतावनी आज भी लिखी है।"
+      ],
+      [
+       286.8,
+       "solved",
+       "timeline",
+       "सबको लगा कि बात ख़त्म। सैनिक ताल तोड़ेंगे, पुल बचेगा। लेकिन क़रीब एक सौ सत्तर साल बाद, लंद"
+      ],
+      [
+       297,
+       "london",
+       "photo",
+       "साल दो हज़ार। टेम्स नदी पर एक चमकता नया पुल खुला। नाम, मिलेनियम ब्रिज।"
+      ],
+      [
+       303.3,
+       "crowd",
+       "3d",
+       "पहले ही दिन नब्बे हज़ार लोग आ गए। एक वक़्त पर पुल पर दो हज़ार लोग थे।"
+      ],
+      [
+       309.5,
+       "sideways",
+       "3d",
+       "और पुल हिलने लगा। ऊपर नीचे नहीं, दाएँ बाएँ। क़रीब सत्तर मिलीमीटर तक।"
+      ],
+      [
+       315.3,
+       "nobody",
+       "question",
+       "अजीब बात यह थी कि कोई क़दम मिलाकर नहीं चल रहा था। ये सैनिक नहीं, घूमने आए लोग थे।"
+      ],
+      [
+       323.1,
+       "boat",
+       "3d",
+       "जवाब हमारे शरीर में है। हिलती ज़मीन पर हम ख़ुद को सँभालते हैं। जैसे नाव में पैर चौड़े करके"
+      ],
+      [
+       331.8,
+       "loop",
+       "flow",
+       "पुल ज़रा सा हिला। लोगों ने सँभलने के लिए उसी ताल में पैर रखे। पुल और हिला। लोग और मिल गए।"
+      ],
+      [
+       339.6,
+       "wobbly",
+       "headline",
+       "लोगों ने इसका नाम ही रख दिया, वॉबली ब्रिज। यानी डगमग पुल। और इसे क़रीब दो साल बंद रखना पड़"
+      ],
+      [
+       347.8,
+       "fix-q",
+       "icons",
+       "अब सोचिए, आप इंजीनियर हैं। लोगों से यह तो नहीं कह सकते कि पैर बदलकर चलो। तो क्या करेंगे?"
+      ],
+      [
+       355.7,
+       "damper",
+       "3d",
+       "जवाब गाड़ी में छिपा है। शॉक एब्ज़ॉर्बर। एक पिस्टन गाढ़े तेल को धकेलता है, और हिलने की ताक़"
+      ],
+      [
+       365.3,
+       "count37",
+       "bars",
+       "लंदन में ऐसे सैंतीस डैम्पर लगाए गए। साथ में बावन भारी वज़न, जो पुल के उलट हिलकर उसे शांत क"
+      ],
+      [
+       374.1,
+       "cost",
+       "3d",
+       "ख़र्च आया पचास लाख पाउंड। फिर सात सौ कर्मचारियों को पुल पर चलाकर जाँच हुई।"
+      ],
+      [
+       380.7,
+       "reopened",
+       "headline",
+       "दो हज़ार दो में पुल फिर खुला। और अब जो सवाल बचा है, वह सबसे डरावना है। टकोमा को किसने तोड़"
+      ],
+      [
+       389.2,
+       "gertie",
+       "3d",
+       "टकोमा का पुल पहले दिन से लहराता था। लोगों ने उसे प्यार से गैलपिंग गर्टी कहा, यानी दौड़ती ह"
+      ],
+      [
+       398.1,
+       "solid",
+       "3d",
+       "एक बड़ी वजह उसकी बनावट थी। दोनों तरफ़ लोहे की ठोस दीवार जैसी पट्टी, जिसके आर पार हवा नहीं "
+      ],
+      [
+       407.2,
+       "truss",
+       "compare",
+       "अगर वहाँ जाली होती, तो हवा आर पार निकल जाती। ठोस पट्टी से टकराकर हवा ऊपर और नीचे भँवर बनात"
+      ],
+      [
+       416.3,
+       "twist",
+       "3d",
+       "उस सुबह पुल ने एक नई हरकत की। वह लहराने के बजाय मरोड़ खाने लगा। कभी एक किनारा ऊपर, कभी दूस"
+      ],
+      [
+       425.5,
+       "flutter",
+       "flow",
+       "पुल मुड़ा, तो हवा ने उसे और मोड़ा। और मुड़ा, तो हवा को और पकड़ मिली। यानी पुल का अपना हिलन"
+      ],
+      [
+       436.1,
+       "paper",
+       "3d",
+       "घर पर देखना हो तो काग़ज़ की पट्टी के ऊपर फूँक मारिए। हवा सीधी जा रही है, फिर भी काग़ज़ फड़"
+      ],
+      [
+       444.8,
+       "not-res",
+       "myth",
+       "बहुत सी किताबों में लिखा है कि टकोमा रेज़ोनेंस से टूटा, सैनिकों वाले पुल की तरह। भौतिकी के"
+      ],
+      [
+       454.6,
+       "diff",
+       "table",
+       "फ़र्क़ समझिए। रेज़ोनेंस में बाहर से ताल मिलाकर धक्का चाहिए। फ़्लटर में हवा सीधी चलती है, त"
+      ],
+      [
+       464,
+       "dog",
+       "3d",
+       "उस दिन पुल पर एक कार फँसी थी, और उसमें एक तीन टाँगों वाला कुत्ता था। टबी। लोगों ने उसे बचा"
+      ],
+      [
+       475,
+       "only-death",
+       "headline",
+       "इस हादसे में किसी इंसान की जान नहीं गई। सिर्फ़ टबी नहीं बच सका।"
+      ],
+      [
+       480.8,
+       "lesson",
+       "timeline",
+       "पर इस एक पुल ने पूरी दुनिया के पुल बदल दिए। दस साल बाद उसी जगह नया पुल खुला।"
+      ],
+      [
+       487.8,
+       "tunnel",
+       "3d",
+       "अब बड़े पुल का छोटा मॉडल पहले हवा की सुरंग में रखा जाता है। तेज़ पंखे चलाकर देखते हैं कि व"
+      ],
+      [
+       497.5,
+       "pamban",
+       "photo",
+       "अब अपने देश चलते हैं। रामेश्वरम। यहाँ समुद्र पर एक पुल है जिसका काम ही हिलना है।"
+      ],
+      [
+       504.5,
+       "old-pamban",
+       "timeline",
+       "पुराना पामबन पुल उन्नीस सौ चौदह में खुला था। समुद्र के नमक से उसका लोहा गलता गया, और दो हज"
+      ],
+      [
+       515.5,
+       "lift",
+       "3d",
+       "नए पुल का बीच का हिस्सा साढ़े बहत्तर मीटर लंबा है। जहाज़ आए, तो यह पूरा टुकड़ा सत्रह मीटर "
+      ],
+      [
+       525.2,
+       "train",
+       "3d",
+       "जहाज़ निकला, पुल नीचे आया, और फिर ट्रेन। एक ही जगह, दो रास्ते।"
+      ],
+      [
+       530.9,
+       "length",
+       "number",
+       "पूरा पुल दो किलोमीटर से थोड़ा ज़्यादा लंबा है। और भारत में समुद्र पर ऐसा पुल पहली बार बना "
+      ],
+      [
+       539.2,
+       "sealink",
+       "headline",
+       "मुंबई का बांद्रा वर्ली सी लिंक भी हिलने की तैयारी के साथ बना है। इसमें भूकंप के झटके रोकने"
+      ],
+      [
+       548.7,
+       "seven",
+       "3d",
+       "दावा है कि ये इसे सात तीव्रता तक का भूकंप झेलने में मदद करेंगे।"
+      ],
+      [
+       554.5,
+       "five",
+       "icons",
+       "तो पाँच पुल, पाँच सबक़। वज़न से झुकना ठीक है। गर्मी से फैलना ठीक है। जगह दे दो, बस।"
+      ],
+      [
+       562.1,
+       "danger",
+       "line",
+       "ख़तरा तब है जब हिलना बढ़ता ही जाए। हर झटका पिछले से बड़ा। चाहे ताल क़दमों की हो, या हवा की"
+      ],
+      [
+       570.7,
+       "akashi-ans",
+       "3d",
+       "अब पहला सवाल। जापान वाला पुल क्यों नहीं टूटा? क्योंकि उसे अकड़कर खड़े रहने के लिए नहीं, क़"
+      ],
+      [
+       580.9,
+       "practical",
+       "3d",
+       "तो अगली बार फ़्लाईओवर हल्का सा काँपे, तो घबराइए मत। वह अपना काम कर रहा है।"
+      ],
+      [
+       587.6,
+       "report",
+       "steps",
+       "हाँ, अगर बड़ी दरार दिखे, सड़क धँसी हो, या लोहे की छड़ बाहर निकली हो, तो वह हिलना नहीं, ख़र"
+      ],
+      [
+       598.1,
+       "moral",
+       "headline",
+       "एक बात याद रखिए। मज़बूत वह नहीं जो कभी न हिले। मज़बूत वह है जो हिलकर वापस अपनी जगह आ जाए।"
+      ],
+      [
+       607.1,
+       "next",
+       "end",
+       "लेकिन एक सवाल रह गया। ये पुल जिन खंभों पर खड़े हैं, वे गहरे पानी के अंदर बनते कैसे हैं? वह"
+      ]
+     ],
+     "report": {
+      "at": "2026-12-23T23:52:32.389Z",
+      "ok": true,
+      "seconds": 625.1,
+      "bytes": 133383117,
+      "items": [
+       {
+        "name": "Length",
+        "ok": true,
+        "text": "10:25 (asked for about 9 min)"
+       },
+       {
+        "name": "Picture",
+        "ok": true,
+        "text": "1920x1080, 133 MB"
+       },
+       {
+        "name": "Black frames",
+        "ok": true,
+        "text": "None"
+       },
+       {
+        "name": "Frozen picture",
+        "ok": true,
+        "text": "None"
+       },
+       {
+        "name": "Silence",
+        "ok": true,
+        "text": "None"
+       },
+       {
+        "name": "Loudness",
+        "ok": true,
+        "text": "-14 LUFS, peak -1.5 dB"
+       },
+       {
+        "name": "Text on screen",
+        "ok": true,
+        "text": "78 scenes looked at, nothing cut off or overlapping"
+       },
+       {
+        "name": "Captions",
+        "ok": true,
+        "text": "195 captions, all in step with the voice"
+       },
+       {
+        "name": "Chapters",
+        "ok": true,
+        "text": "8 chapters"
+       },
+       {
+        "name": "Facts",
+        "ok": true,
+        "text": "30 of 31 facts found word for word on their source page, 1 on pages that can't be opened by a machine"
+       },
+       {
+        "name": "Thumbnails",
+        "ok": true,
+        "text": "3 made, letters 188 px or bigger"
+       },
+       {
+        "name": "Licences",
+        "ok": true,
+        "text": "4 photos, all free licences with credit"
+       }
+      ]
+     },
+     "clips": [
+      {
+       "title": "फ़्लाईओवर हिलता क्यों है?",
+       "caption": "Agli baar flyover kaanpe to yaad rakhna.",
+       "seconds": 25.8,
+       "asset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain-clip1.mp4",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain-clip1.mp4"
+      },
+      {
+       "title": "74 सैनिकों ने पुल तोड़ दिया",
+       "caption": "Kadam milana mehnga pad gaya.",
+       "seconds": 30.1,
+       "asset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain-clip2.mp4",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain-clip2.mp4"
+      },
+      {
+       "title": "90,000 लोग, और पुल डगमगा गया",
+       "caption": "London ka Wobbly Bridge.",
+       "seconds": 28.5,
+       "asset": "demo-kyun-aur-kaise--pul-kyun-hilte-hain-clip3.mp4",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--pul-kyun-hilte-hain-clip3.mp4"
+      }
+     ],
+     "topic": "Pul hilte kyun hain, aur kaun sa hilna khatarnak hai",
+     "madeAt": "2026-12-23T23:54:07.959Z"
+    }
+   ],
    "posts": [],
    "runs": [],
    "makes": [
@@ -117,6 +838,33 @@
      "why": "by hand",
      "endedAt": "2026-12-23T23:36:52.214Z",
      "error": "The run stopped early. Open it on GitHub to see where."
+    },
+    {
+     "id": "pul-kyun-hilte-hain",
+     "runId": "51465085342",
+     "url": "https://github.com/deepamdhanda/youtube-studio/actions/runs/51465085342",
+     "at": "2026-12-23T23:37:20.385Z",
+     "topic": "Pul hilte kyun hain, aur kaun sa hilna khatarnak hai",
+     "attempt": 1,
+     "state": "done",
+     "why": "by hand",
+     "voice": {
+      "provider": "kokoro",
+      "voice": "hm_omega",
+      "characters": 6987,
+      "paidCharacters": 0,
+      "seconds": 582.1,
+      "note": "There is no ElevenLabs key yet, so the free voice was used."
+     },
+     "music": {
+      "mood": "curious",
+      "bpm": 94,
+      "seed": 2752011895,
+      "effects": 74
+     },
+     "seconds": 625,
+     "endedAt": "2026-12-23T23:54:20.352Z",
+     "error": null
     }
    ],
    "ideas": [
