@@ -728,15 +728,14 @@
      "account": "youtube:UC5MD0et_MoI7BlqKVcg11kg",
      "platform": "youtube",
      "tries": 1,
-     "at": "2026-12-25T13:45:04.796Z",
+     "at": "2026-12-25T14:00:36.087Z",
      "handle": "kyunaurkaiseai",
      "videoId": "0snOIRG1gQM",
      "privacy": "public",
      "extras": {
       "thumbnail": {
-       "ok": false,
-       "tries": 1,
-       "error": "YouTube doesn't allow custom thumbnails on this channel yet. Verify a phone number at youtube.com/verify."
+       "ok": true,
+       "tries": 2
       },
       "captions": {
        "ok": true,
