@@ -116,7 +116,7 @@ select.sel { border: 0; background: var(--card2); border-radius: 10px; padding: 
 .tabbar button { flex: 1; border: 0; background: none; display: flex; flex-direction: column; align-items: center; gap: 2px; font-size: 11px; font-weight: 600; color: var(--muted); padding: 4px 0; cursor: pointer; position: relative; }
 .tabbar button .i { font-size: 23px; line-height: 1; filter: grayscale(1) opacity(.65); }
 .tabbar button.on { color: var(--accent); } .tabbar button.on .i { filter: none; }
-.tabbar .badge { position: absolute; top: 0; left: 52%; min-width: 18px; height: 18px; border-radius: 9px; background: var(--busy); color: #fff; font-size: 11px; display: grid; place-items: center; padding: 0 5px; }
+.tabbar .badge { position: absolute; top: 0; left: 52%; min-width: 18px; height: 18px; border-radius: 9px; background: #2563eb; color: #fff; font-size: 11px; display: grid; place-items: center; padding: 0 5px; }
 
 /* sheets */
 .sheet-bg { position: fixed; inset: 0; z-index: 50; background: rgba(0,0,0,.4); display: flex; align-items: flex-end; justify-content: center; animation: fade .18s; }
@@ -182,7 +182,7 @@ details.film .txt { white-space: pre-wrap; font-size: 14px; margin-top: 8px; ove
 .steps-bar { display: flex; gap: 3px; margin-top: 8px; } .steps-bar i { flex: 1; height: 4px; border-radius: 2px; background: var(--card2); } .steps-bar i.d { background: var(--busy); }
 .empty { text-align: center; color: var(--muted); padding: 30px 10px; }
 .toasts { position: fixed; left: 0; right: 0; bottom: calc(76px + var(--safe-b)); z-index: 80; display: flex; flex-direction: column; align-items: center; gap: 8px; pointer-events: none; padding: 0 16px; }
-.toast { background: rgba(30,30,32,.94); color: #fff; padding: 11px 16px; border-radius: 14px; font-size: 14px; max-width: 520px; box-shadow: 0 6px 20px rgba(0,0,0,.25); animation: up .2s; pointer-events: auto; }
+.toast { background: rgba(30,30,32,.94); color: #fff; padding: 11px 16px; border-radius: 14px; font-size: 14px; max-width: 520px; box-shadow: 0 6px 20px rgba(0,0,0,.25); animation: up .2s; }
 .voice { display: flex; align-items: center; gap: 10px; }
 .voice .play { width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--accent-soft); color: var(--accent); font-size: 14px; cursor: pointer; flex: none; }
 

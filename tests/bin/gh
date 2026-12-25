@@ -1,0 +1,3 @@
+#!/bin/bash
+# Stands in for the GitHub command line in tests.
+case "$1 $2" in "release view") echo '{"assets":[{"name":"a.mp4","size":123456789}]}';; *) echo '[]';; esac

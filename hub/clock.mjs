@@ -12,7 +12,7 @@ export const due = (now, done, cs) => {
 };
 const look = () => channels().map((c) => { const r = loadMake(c.id).runs; return { ...c, ready: queueOf(c.id).length, making: r.some((x) => x.state === "running" && Date.now() - Date.parse(x.at) < 5 * 36e5), failsToday: r.filter((x) => x.state === "failed" && Date.now() - Date.parse(x.at) < 20 * 36e5).length, numbers: queueCount(c.id) }; });
 import { loadPosts } from "./lib.mjs"; const queueCount = (id) => loadPosts(id).posts.filter((e) => e.numbers?.averagePercent != null).length;
-if (process.argv[1]?.endsWith("clock.mjs")) {
+if (process.argv[1]?.endsWith("hub/clock.mjs")) {
   const t0 = Date.now(), done = new Set(), LIFE = 340 * 60000; let pulled = 0, cs = [];
   // A new clock run must not repeat what the one before started: read what already ran in the last hours.
   try { const seen = JSON.parse(gh("run", "list", "--limit", "100", "--json", "workflowName,createdAt,displayTitle").out); for (const r of seen) { const at = new Date(r.createdAt); for (const x of due(at, new Set(), look())) if ((x.wf === "make.yml" && r.workflowName === "Make video" && r.displayTitle.includes(x.inputs.channel)) || (x.wf === "clean.yml" && r.workflowName === "Clean up") || (x.wf === "research.yml" && r.workflowName === "Channel ideas") || (x.wf === "chat.yml" && r.workflowName === "Chat") || (x.wf === "stats.yml" && r.workflowName === "Numbers") || (x.wf === "post.yml" && r.workflowName === "Post")) done.add(x.key); } } catch {}
