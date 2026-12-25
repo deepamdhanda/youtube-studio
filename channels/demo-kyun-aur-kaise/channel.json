@@ -32,7 +32,9 @@
  },
  "posting": {
   "days": [
-   "sun"
+   "thu",
+   "fri",
+   "sat"
   ],
   "times": [
    "09:00",
