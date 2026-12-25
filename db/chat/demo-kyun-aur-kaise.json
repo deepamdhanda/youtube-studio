@@ -131,6 +131,55 @@
      }
     }
    }
+  },
+  {
+   "id": "tmy33uqhte4b6",
+   "user": "turn it on",
+   "at": 1798210096823,
+   "text": "**Auto on ho gaya** (`auto: true` in `channel.json`). Ab bina puche **public** post hoga:\n\n- **Kal (26 Dec) se:** pehle wale pul video ke 3 short clips, roz ek, 9 baje ke baad.\n- **Sunday (27 Dec), lagbhag 9 baje:** tayyar video \"पुल के खंभे पानी के अंदर कैसे बनते हैं?\"\n- **Naye videos:** 3 ready rakhne ke liye apne-aap bante rahenge.\n\nTest wali timings (09:00, 13:00, 21:00) abhi bhi lagi hain. Sirf 19:00 rakhna ho to bol dijiye.",
+   "steps": [
+    "Read channel.json",
+    "Grep",
+    "Ran cd /home/runner/work/youtube-studio/youtube-studio; sed -n 40,75p hub/lib.mjs; sed -n 25,50p hub/post.mjs;",
+    "Read lib.mjs",
+    "Read post.mjs",
+    "Edited channel.json",
+    "Grep",
+    "Read posts.json",
+    "Grep"
+   ],
+   "error": null,
+   "claude": {
+    "at": "2026-12-25T14:48:35.059Z",
+    "minutes": 0.3,
+    "turns": 11,
+    "tokens": 234083,
+    "outputTokens": 2322,
+    "costUsd": 0.1623521,
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1798223400,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.32,
+       "resetsAt": 1798223400,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.09,
+       "resetsAt": 1798722000,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   }
   }
  ]
 }
