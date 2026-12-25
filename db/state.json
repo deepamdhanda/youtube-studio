@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T15:31:17.452Z",
+ "at": "2026-12-25T16:14:03.626Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -38,9 +38,12 @@
   }
  ],
  "limits": {
-  "at": "2026-12-25T13:41:49.983Z",
+  "at": "2026-12-25T15:45:27.932Z",
   "elevenlabs": {
-   "error": "The key can't read the plan (it lacks the \"User: Read\" permission), so the numbers below are estimates."
+   "plan": "starter",
+   "used": 18136,
+   "limit": 47685,
+   "resetsAt": "2027-01-10T07:53:26.000Z"
   },
   "voices": [
    {
@@ -62,7 +65,7 @@
    {
     "id": "FGY2WhTYpPnrIDTdsKH5",
     "name": "Laura - Enthusiast, Quirky Attitude",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "en",
     "gender": "female",
     "use": "social_media"
@@ -70,7 +73,7 @@
    {
     "id": "IKne3meq5aSn9XLyUdCD",
     "name": "Charlie - Deep, Confident, Energetic",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "en",
     "gender": "male",
     "use": "conversational"
@@ -78,7 +81,7 @@
    {
     "id": "JBFqnCBsd6RMkjVDRZzb",
     "name": "George - Warm, Captivating Storyteller",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "en",
     "gender": "male",
     "use": "narrative_story"
@@ -174,7 +177,7 @@
    {
     "id": "nPczCjzI2devNBz1zQrb",
     "name": "Brian - Deep, Resonant and Comforting",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "en",
     "gender": "male",
     "use": "social_media"
@@ -182,7 +185,7 @@
    {
     "id": "onwK4e9ZLuTAKqWW03F9",
     "name": "Daniel - Steady Broadcaster",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "en",
     "gender": "male",
     "use": "informative_educational"
@@ -214,7 +217,7 @@
    {
     "id": "Sm1seazb4gs7RSlUVw7c",
     "name": "Anika - Animated and Friendly",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "hi",
     "gender": "female",
     "use": "characters_animation"
@@ -254,7 +257,7 @@
    {
     "id": "ZuwDzHyjerDGOsNEDssb",
     "name": "Shyam – Strong Hindi Voice for Podcasts & YouTube Content",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "hi",
     "gender": "male",
     "use": "social_media"
@@ -262,7 +265,7 @@
    {
     "id": "Rg5w9usCZCJdEdW501zk",
     "name": "Vidya – Warm & Motherly Story Voice",
-    "preview": "https://api.us.elevenlabs.io/v1/voices/Rg5w9usCZCJdEdW501zk/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaWxRRkdFT2dzN3h0am9WYlh1SnIubXAzIiwidGltZXN0YW1wIjoxNzk4MjAzNjAwMDAwMDAwfQ%3D%3D",
+    "preview": "https://api.us.elevenlabs.io/v1/voices/Rg5w9usCZCJdEdW501zk/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaWxRRkdFT2dzN3h0am9WYlh1SnIubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
     "language": "hi",
     "gender": "female",
     "use": "characters_animation"
@@ -311,51 +314,51 @@
   "voiceUse": [
    {
     "id": "demo-kyun-aur-kaise",
-    "status": "paused",
-    "perVideo": 6987,
-    "videosPerMonth": 4.3,
-    "perMonth": 0,
-    "credits": 0,
-    "usedThisMonth": 0
+    "status": "active",
+    "perVideo": 6887,
+    "videosPerMonth": 13,
+    "perMonth": 89458,
+    "credits": 44729,
+    "usedThisMonth": 6900
    }
   ],
   "voiceBudget": {
-   "limit": 100000,
-   "known": false,
+   "limit": 47685,
+   "known": true,
    "reelsUse": 60000,
    "creditsPerCharacter": 0.5,
-   "planned": 0,
-   "usedHere": 0
+   "planned": 44729,
+   "usedHere": 3450
   },
   "claude": {
    "week": {
-    "runs": 2,
-    "tokens": 990433,
-    "minutes": 8
+    "runs": 11,
+    "tokens": 7908727,
+    "minutes": 26
    },
    "last": {
-    "kind": "kit",
-    "at": "2026-12-25T13:23:31.884Z",
-    "minutes": 2.6,
-    "turns": 21,
-    "tokens": 490443,
-    "outputTokens": 18057,
-    "costUsd": 1.0034136,
+    "kind": "make",
+    "at": "2026-12-25T15:14:41.825Z",
+    "minutes": 1.1,
+    "turns": 31,
+    "tokens": 755072,
+    "outputTokens": 11294,
+    "costUsd": 0.5559489,
     "rateLimit": {
      "status": "allowed",
-     "resetsAt": 1798205400,
+     "resetsAt": 1798223400,
      "rateLimitType": "five_hour",
      "overageStatus": "rejected",
      "overageDisabledReason": "org_level_disabled",
      "isUsingOverage": false,
      "unifiedWindows": {
       "five_hour": {
-       "utilization": 0.07,
-       "resetsAt": 1798205400,
+       "utilization": 0.47,
+       "resetsAt": 1798223400,
        "status": "allowed"
       },
       "seven_day": {
-       "utilization": 0.06,
+       "utilization": 0.1,
        "resetsAt": 1798722000,
        "status": "allowed"
       }
@@ -367,19 +370,19 @@
    },
    "rateLimit": {
     "status": "allowed",
-    "resetsAt": 1798205400,
+    "resetsAt": 1798223400,
     "rateLimitType": "five_hour",
     "overageStatus": "rejected",
     "overageDisabledReason": "org_level_disabled",
     "isUsingOverage": false,
     "unifiedWindows": {
      "five_hour": {
-      "utilization": 0.07,
-      "resetsAt": 1798205400,
+      "utilization": 0.47,
+      "resetsAt": 1798223400,
       "status": "allowed"
      },
      "seven_day": {
-      "utilization": 0.06,
+      "utilization": 0.1,
       "resetsAt": 1798722000,
       "status": "allowed"
      }
@@ -390,26 +393,40 @@
    }
   },
   "youtube": {
-   "uploads": 0,
+   "uploads": 1,
    "uploadLimit": 100,
    "note": "100 uploads a day for the whole app, shared with the Reels Hub. Resets at midnight Pacific."
   },
   "github": {
    "videos": {
-    "files": 8,
-    "bytes": 148118555
+    "files": 24,
+    "bytes": 352891028
    },
    "work": {
-    "files": 1,
-    "bytes": 56125440
+    "files": 3,
+    "bytes": 159139840
    },
    "jobs": 20,
    "note": "Free for public repos: 20 jobs at a time (shared with the Reels Hub), 6 hours a job, 2 GB a file."
   }
  },
  "clock": null,
- "reach": {},
- "history": {},
+ "reach": {
+  "youtube:UC5MD0et_MoI7BlqKVcg11kg": {
+   "waiting": false,
+   "error": "YouTube Reporting API has not been used in project 970192265109 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/y"
+  }
+ },
+ "history": {
+  "youtube:UC5MD0et_MoI7BlqKVcg11kg": [
+   {
+    "d": "2026-12-25",
+    "subscribers": 0,
+    "views": 0,
+    "videos": 1
+   }
+  ]
+ },
  "channels": [
   {
    "id": "demo-kyun-aur-kaise",
@@ -1968,6 +1985,669 @@
      ],
      "topic": "Lift ki rassi toot jaye to kya hoga",
      "madeAt": "2026-12-25T15:30:50.244Z"
+    },
+    {
+     "id": "20261225-ba0c",
+     "title": "रेल की पटरी पर पत्थर क्यों? वजह सिर्फ़ एक नहीं",
+     "titles": [
+      "रेल की पटरी पर पत्थर क्यों? वजह सिर्फ़ एक नहीं",
+      "पटरी के नीचे दस मीटर तक धँसे पत्थर: आख़िर क्यों?",
+      "अगर पटरी से सारे पत्थर हटा दें तो क्या होगा?"
+     ],
+     "bestTitle": 0,
+     "titleWhy": "It uses the exact words people search, and 'not just one reason' opens a gap. The only posted video has no views or click rate yet, so there is no data to go by.",
+     "description": "रेलवे ट्रैक पर पत्थर क्यों होते हैं? ये नुकीले पत्थर (ballast) सिर्फ़ भराव नहीं हैं। इनके बिना पटरी अपनी जगह पर टिक नहीं सकती।\n\nइस वीडियो में एक पत्थर की पूरी ज़िंदगी के साथ समझिए: सिक्के जितनी जगह से शुरू हुआ वज़न ज़मीन तक कैसे फैलता है, गोल कंकड़ क्यों नहीं चलते, गर्मी में पटरी को कौन पकड़ता है, पानी और घास का क्या होता है, घिसे हुए पत्थरों को मशीनें कैसे ठीक करती हैं, और कुछ लाइनों पर पत्थर बिल्कुल क्यों नहीं होते।\n\nआपने सफ़र में पटरी के पास और क्या अजीब चीज़ देखी है? कमेंट में बताइए।\n\n0:00 दस मीटर पत्थर\n0:55 सिक्के जितनी जगह\n2:25 गोल क्यों नहीं\n3:16 गर्मी का हमला\n4:29 पानी और घास\n5:18 पत्थर भी बूढ़ा होता है\n6:53 पत्थर हटा क्यों न दें\n8:06 असली जवाब\n\nस्रोत / Sources:\n• Track ballast (Wikipedia): https://en.wikipedia.org/wiki/Track_ballast\n• Why rails buckle in Britain (Network Rail): https://www.networkrail.co.uk/stories/why-rails-buckle-in-britain/\n• Tamping machine (Wikipedia): https://en.wikipedia.org/wiki/Tamping_machine\n• Ballast cleaner (Wikipedia): https://en.wikipedia.org/wiki/Ballast_cleaner\n• Ballastless track (Wikipedia): https://en.wikipedia.org/wiki/Ballastless_track\n• Chat Moss (Wikipedia): https://en.wikipedia.org/wiki/Chat_Moss\n• Thermal expansion (Wikipedia): https://en.wikipedia.org/wiki/Thermal_expansion\n• Contact patch (Wikipedia): https://en.wikipedia.org/wiki/Contact_patch\n• Track, rail transport (Wikipedia): https://en.wikipedia.org/wiki/Track_(rail_transport)\n• Rail stressing (Wikipedia): https://en.wikipedia.org/wiki/Rail_stressing\n\nPhotos (Wikimedia Commons):\n• Ballast left from the dismantled harbour rail tracks in Eira: Vestman, CC BY 2.0\n\nIs video ki research, awaaz, pictures aur music AI aur code ki madad se bane hain.",
+     "tags": [
+      "railway track par patthar kyun hote hain",
+      "train track stones",
+      "track ballast hindi",
+      "ballast kya hai",
+      "railway engineering hindi",
+      "ballastless track",
+      "tamping machine",
+      "rail buckling",
+      "indian railways",
+      "science in hindi",
+      "civil engineering hindi",
+      "Chat Moss railway",
+      "kyun aur kaise"
+     ],
+     "lang": "hi",
+     "seconds": 529,
+     "bytes": 94691137,
+     "asset": "demo-kyun-aur-kaise--20261225-ba0c.mp4",
+     "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c.mp4",
+     "srtAsset": "demo-kyun-aur-kaise--20261225-ba0c.srt",
+     "srtUrl": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c.srt",
+     "thumbs": [
+      {
+       "asset": "demo-kyun-aur-kaise--20261225-ba0c-1.jpg",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c-1.jpg",
+       "text": "ये बेकार नहीं"
+      },
+      {
+       "asset": "demo-kyun-aur-kaise--20261225-ba0c-2.jpg",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c-2.jpg",
+       "text": "पटरी मुड़ गई"
+      },
+      {
+       "asset": "demo-kyun-aur-kaise--20261225-ba0c-3.jpg",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c-3.jpg",
+       "text": "10 मीटर नीचे"
+      }
+     ],
+     "bestThumb": 0,
+     "chapters": [
+      {
+       "at": 0,
+       "title": "दस मीटर पत्थर"
+      },
+      {
+       "at": 55.46,
+       "title": "सिक्के जितनी जगह"
+      },
+      {
+       "at": 145.63,
+       "title": "गोल क्यों नहीं"
+      },
+      {
+       "at": 196.04,
+       "title": "गर्मी का हमला"
+      },
+      {
+       "at": 269.79,
+       "title": "पानी और घास"
+      },
+      {
+       "at": 318.54,
+       "title": "पत्थर भी बूढ़ा होता है"
+      },
+      {
+       "at": 413.58,
+       "title": "पत्थर हटा क्यों न दें"
+      },
+      {
+       "at": 486.5,
+       "title": "असली जवाब"
+      }
+     ],
+     "sources": [
+      {
+       "id": "s1",
+       "title": "Track ballast (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Track_ballast"
+      },
+      {
+       "id": "s2",
+       "title": "Why rails buckle in Britain (Network Rail)",
+       "url": "https://www.networkrail.co.uk/stories/why-rails-buckle-in-britain/"
+      },
+      {
+       "id": "s3",
+       "title": "Tamping machine (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Tamping_machine"
+      },
+      {
+       "id": "s4",
+       "title": "Ballast cleaner (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ballast_cleaner"
+      },
+      {
+       "id": "s5",
+       "title": "Ballastless track (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Ballastless_track"
+      },
+      {
+       "id": "s6",
+       "title": "Chat Moss (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Chat_Moss"
+      },
+      {
+       "id": "s7",
+       "title": "Thermal expansion (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Thermal_expansion"
+      },
+      {
+       "id": "s8",
+       "title": "Contact patch (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Contact_patch"
+      },
+      {
+       "id": "s9",
+       "title": "Track, rail transport (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Track_(rail_transport)"
+      },
+      {
+       "id": "s10",
+       "title": "Rail stressing (Wikipedia)",
+       "url": "https://en.wikipedia.org/wiki/Rail_stressing"
+      }
+     ],
+     "facts": {
+      "found": 42,
+      "total": 42
+     },
+     "sceneStarts": [
+      [
+       0,
+       "open",
+       "3d",
+       "एक जगह पटरी के नीचे दस मीटर तक पत्थर धँसे पड़े हैं। डेढ़ सौ साल से ऊपर से और डाले जाते रहे"
+      ],
+      [
+       6.9,
+       "depth",
+       "number",
+       "यह जगह है ऑस्ट्रेलिया का हेक्सम, और दस मीटर एक अंदाज़ा है। यानी लगभग तीन मंज़िल की इमारत ज"
+      ],
+      [
+       14.6,
+       "you",
+       "3d",
+       "यही पत्थर आप हर सफ़र में खिड़की से देखते हैं। तो आख़िर इतनी महँगी पटरी के नीचे ये रोड़े क्"
+      ],
+      [
+       21.5,
+       "one-stone",
+       "3d",
+       "जवाब के लिए हम एक पत्थर की पूरी ज़िंदगी देखेंगे। भर्ती से लेकर रिटायरमेंट तक।"
+      ],
+      [
+       26.8,
+       "five-jobs",
+       "icons",
+       "इस ज़िंदगी में वह चुपचाप पाँच काम करता है। और आख़िरी हिस्से में पता चलेगा कि कुछ पटरियाँ उ"
+      ],
+      [
+       34.3,
+       "name",
+       "3d",
+       "इसका असली नाम है बैलास्ट। यह शब्द जहाज़ों से आया है, जहाँ जहाज़ को संभालने के लिए पत्थर भर"
+      ],
+      [
+       41.3,
+       "crushed",
+       "photo",
+       "और यह नदी का कोई भी कंकड़ नहीं होता। अच्छा बैलास्ट चट्टान को तोड़कर बनाया जाता है।"
+      ],
+      [
+       47.6,
+       "recruit",
+       "3d",
+       "हमारे पत्थर की भर्ती यहीं से होती है। बड़ी चट्टान टूटी, और वह तीखे कोनों के साथ ड्यूटी पर "
+      ],
+      [
+       55.5,
+       "coin",
+       "3d",
+       "पहला काम समझने के लिए पहिये के नीचे झाँकिए। लोहे का पहिया पटरी को सिर्फ़ एक छोटे सिक्के जि"
+      ],
+      [
+       62.6,
+       "area",
+       "number",
+       "करीब ढाई सौ वर्ग मिलीमीटर। भारी डिब्बे का बोझ इतने से धब्बों से होकर नीचे उतरता है।"
+      ],
+      [
+       69.5,
+       "soil-problem",
+       "3d",
+       "अगर यह बोझ सीधे मिट्टी पर पड़े, तो पटरी कीचड़ में वैसे ही धँसेगी जैसे गीली ज़मीन में साइकि"
+      ],
+      [
+       76.5,
+       "chain",
+       "flow",
+       "इसलिए वज़न को सीढ़ी दर सीढ़ी फैलाया जाता है। पहिया, पटरी, स्लीपर, पत्थर और आख़िर में मिट्ट"
+      ],
+      [
+       84.5,
+       "spread-sleeper",
+       "3d",
+       "स्लीपर यानी पटरी के नीचे आड़े पड़े मोटे पट्टे। ये बोझ को पटरी से लेकर पत्थरों को सौंपते है"
+      ],
+      [
+       91.5,
+       "spread-soil",
+       "3d",
+       "पत्थरों की मोटी परत उस बोझ को और चौड़े हिस्से में बाँट देती है। मिट्टी तक पहुँचते-पहुँचते "
+      ],
+      [
+       100.9,
+       "thin",
+       "compare",
+       "और यह परत पतली रह जाए, तो नीचे की मिट्टी पर हद से ज़्यादा बोझ पड़ता है। पटरी की नींव ही कम"
+      ],
+      [
+       107.5,
+       "moss",
+       "headline",
+       "पर अगर नीचे ज़मीन ही पक्की न हो तो? इंग्लैंड में चैट मॉस नाम का दलदल था, जिसमें सात से नौ "
+      ],
+      [
+       116.2,
+       "moss-fail",
+       "3d",
+       "इंजीनियर जॉर्ज स्टीफ़ेन्सन ने पहले सोचा कि मलबा भरते जाओ, कभी तो तली मिलेगी। पर मलबा बहकर "
+      ],
+      [
+       125,
+       "moss-float",
+       "3d",
+       "तो उसने पटरी को तैरा दिया। झाड़ियों और टहनियों के गट्ठर बिछाए, ऊपर तारकोल और फिर पत्थर।"
+      ],
+      [
+       131.8,
+       "moss-win",
+       "timeline",
+       "अठारह सौ तीस में पहली ट्रेन उस दलदल से गुज़री। वह लाइन आज भी चल रही है।"
+      ],
+      [
+       137.6,
+       "hexham-why",
+       "3d",
+       "अब हेक्सम का राज़ भी खुलता है। दलदली ज़मीन पर पत्थर लगातार धँसते हैं, और पटरी को बराबर रखन"
+      ],
+      [
+       145.6,
+       "shape-q",
+       "question",
+       "अब एक सवाल। पटरी के नीचे चिकने गोल कंकड़ डालें या टेढ़े-मेढ़े नुकीले पत्थर? कौन बेहतर टिके"
+      ],
+      [
+       154.5,
+       "round",
+       "3d",
+       "गोल कंकड़ कंचों की तरह हैं। ऊपर से दबाओ, तो एक-दूसरे पर लुढ़ककर किनारे भाग जाते हैं।"
+      ],
+      [
+       160.3,
+       "sharp",
+       "3d",
+       "नुकीले पत्थरों के कोने एक-दूसरे में फँस जाते हैं। दबाव पड़े तो वे और कसकर अटकते हैं।"
+      ],
+      [
+       166.2,
+       "ship-compare",
+       "compare",
+       "इसी को इंटरलॉक होना कहते हैं। हज़ारों ढीले टुकड़े, बिना किसी सीमेंट के, एक मज़बूत बिस्तर ब"
+      ],
+      [
+       173.2,
+       "side-hold",
+       "3d",
+       "यह है दूसरा काम। पत्थर स्लीपर को चारों तरफ़ से जकड़ते हैं, ताकि ट्रेन के धक्कों से पटरी दा"
+      ],
+      [
+       180.8,
+       "not-glued",
+       "headline",
+       "और कमाल यह है कि ढीले होने की वजह से इन्हें बाद में हिलाया, भरा और सीधा किया जा सकता है। य"
+      ],
+      [
+       188.5,
+       "tease-heat",
+       "3d",
+       "लेकिन पटरी पर एक ऐसी ताक़त भी लगती है जिसमें कोई ट्रेन शामिल ही नहीं। वह आसमान से आती है।"
+      ],
+      [
+       196,
+       "heat-start",
+       "equation",
+       "गर्मी में लोहा फैलता है। एक किलोमीटर स्टील को चालीस डिग्री और गर्म करो, तो वह करीब आधा मीट"
+      ],
+      [
+       203.6,
+       "gaps",
+       "3d",
+       "पुरानी पटरियों में जोड़ों पर थोड़ी खाली जगह छोड़ी जाती थी, ताकि लोहा उसमें फैल सके।"
+      ],
+      [
+       210.9,
+       "welded",
+       "headline",
+       "आज कई लाइनों पर पटरियाँ जोड़कर लंबी कर दी जाती हैं। जोड़ कम, तो सफ़र मुलायम और मरम्मत कम।"
+      ],
+      [
+       217.6,
+       "force",
+       "3d",
+       "पर अब फैलने की जगह नहीं बची। तो लोहा अपने ही अंदर ज़ोर जमा करता है, दबे हुए स्प्रिंग की तर"
+      ],
+      [
+       225.5,
+       "buckle",
+       "3d",
+       "ज़ोर हद से बढ़े, तो पटरी अचानक बगल में टेढ़ी हो जाती है। इसे बकलिंग या सन किंक कहते हैं।"
+      ],
+      [
+       231.6,
+       "buckle-photo",
+       "3d",
+       "मुड़ी हुई पटरी पर ट्रेन का पहिया अपना रास्ता खो सकता है। यानी पटरी से उतरने का ख़तरा।"
+      ],
+      [
+       238.9,
+       "heat-hold",
+       "3d",
+       "यहीं हमारा पत्थर तीसरा काम करता है। स्लीपर और पत्थरों का भारी बोझ मिलकर उस ज़ोर को दबाए रख"
+      ],
+      [
+       246.3,
+       "neutral",
+       "table",
+       "एक चाल और है। पटरी को कसते समय एक आराम वाला तापमान चुना जाता है, जिस पर लोहे में कोई खिंचा"
+      ],
+      [
+       254.5,
+       "britain",
+       "number",
+       "ब्रिटेन में यह सत्ताईस डिग्री है, वहाँ की गर्मियों का औसत। अमेरिका में पैंतीस से तैंतालीस "
+      ],
+      [
+       262.5,
+       "slow",
+       "3d",
+       "फिर भी बहुत तपती दोपहर में वहाँ ट्रेनें जान-बूझकर धीमी की जाती हैं, ताकि पटरी पर और ज़ोर न"
+      ],
+      [
+       269.8,
+       "rain",
+       "3d",
+       "गर्मी संभल गई। अब आसमान से दूसरा हमला होता है: बारिश। और पानी मिट्टी को हलवा बना सकता है।"
+      ],
+      [
+       277.5,
+       "drain",
+       "3d",
+       "पत्थरों के बीच खाली जगहें हैं। पानी उनमें से सीधा नीचे और किनारे बह जाता है, पटरी के पास र"
+      ],
+      [
+       286.8,
+       "weeds",
+       "3d",
+       "पाँचवाँ काम छोटा लगता है, पर है ज़रूरी। पत्थरों की परत में घास-पौधों का जमना मुश्किल होता "
+      ],
+      [
+       293.7,
+       "jobs-recap",
+       "steps",
+       "तो गिनिए। वज़न फैलाना, पटरी को पकड़ना, गर्मी का ज़ोर सहना, पानी निकालना और घास रोकना।"
+      ],
+      [
+       301.5,
+       "thick",
+       "bars",
+       "इसीलिए परत पतली नहीं रख सकते। कम से कम पंद्रह सेंटीमीटर, और तेज़ रफ़्तार लाइनों पर आधे मीट"
+      ],
+      [
+       308.6,
+       "tired",
+       "3d",
+       "यानी हमारा पत्थर बड़ा काम का है। लेकिन हर कर्मचारी की तरह वह भी थकता है। और थका पत्थर ख़तर"
+      ],
+      [
+       318.5,
+       "wear",
+       "3d",
+       "हर ट्रेन के साथ पत्थर आपस में रगड़ते हैं। धीरे-धीरे उनके नुकीले कोने घिस जाते हैं और वे गो"
+      ],
+      [
+       326.2,
+       "lump",
+       "flow",
+       "घिसकर बना बारीक चूरा पानी से मिलता है और चिपककर कंक्रीट के ढेले जैसा बन जाता है।"
+      ],
+      [
+       331.7,
+       "bad",
+       "3d",
+       "अब न पकड़ पहले जैसी, न पानी का रास्ता। पटरी के कुछ हिस्से बैठने लगते हैं।"
+      ],
+      [
+       337.2,
+       "tamp-q",
+       "question",
+       "तो बैठी हुई पटरी को ऊपर कैसे लाएँगे? पूरी पटरी उखाड़कर, या बिना कुछ खोले?"
+      ],
+      [
+       343.2,
+       "beaters",
+       "3d",
+       "पहले यह काम मज़दूर हाथ के औज़ारों से करते थे, स्लीपर के नीचे पत्थर ठोक-ठोककर।"
+      ],
+      [
+       349.8,
+       "tamper",
+       "3d",
+       "आज यह काम टैम्पिंग मशीन करती है। वह स्लीपर और पटरी को पकड़कर सही ऊँचाई तक उठाती है।"
+      ],
+      [
+       356.5,
+       "tines",
+       "3d",
+       "फिर लोहे की काँपती उँगलियाँ पत्थरों में घुसती हैं। कंपन इतना तेज़ कि पत्थर कुछ पल के लिए प"
+      ],
+      [
+       364.3,
+       "packed",
+       "3d",
+       "उँगलियाँ नीचे से भिंचती हैं, पत्थर स्लीपर के नीचे ठस जाते हैं। पटरी ऊपर, और एक भी बोल्ट खो"
+      ],
+      [
+       371,
+       "cleaner-intro",
+       "headline",
+       "पर अगर पत्थरों के बीच चूरा ही भर गया हो, तो उठाना काफ़ी नहीं। अब उन्हें नहलाने का नहीं, छा"
+      ],
+      [
+       378.3,
+       "cutter",
+       "3d",
+       "एक मशीन स्लीपर के नीचे पट्टी चलाकर सारे पत्थर खोद निकालती है, पटरी अपनी जगह पर ही रहती है।"
+      ],
+      [
+       384.7,
+       "sieve",
+       "3d",
+       "पत्थर हिलती हुई जाली पर गिरते हैं। चूरा और छोटे टुकड़े नीचे निकल जाते हैं। यही उनका रिटायर"
+      ],
+      [
+       391.9,
+       "return",
+       "3d",
+       "जो पत्थर अब भी बड़े और काम के हैं, वे नए पत्थरों के साथ वापस पटरी पर लौट आते हैं।"
+      ],
+      [
+       397.5,
+       "retire",
+       "3d",
+       "और हमारा पत्थर? किसी दिन वह भी इतना घिसेगा कि जाली से निकल जाएगा। तब उसकी ड्यूटी कोई नया न"
+      ],
+      [
+       405.7,
+       "slow-after",
+       "3d",
+       "ताज़े पत्थर अभी पूरी तरह बैठे नहीं होते। इसलिए ऐसे हिस्से पर कुछ समय अक्सर ट्रेन धीमी चलाई"
+      ],
+      [
+       413.6,
+       "why-keep",
+       "headline",
+       "इतनी घिसाई, इतनी मशीनें, इतनी मरम्मत। तो पत्थर हटाकर सीधे कंक्रीट क्यों न बिछा दें?"
+      ],
+      [
+       421.3,
+       "slab",
+       "headline",
+       "ऐसा होता है। इसे बैलास्टलेस ट्रैक कहते हैं, जिसमें पटरी कंक्रीट की सिल्लियों पर कसी जाती ह"
+      ],
+      [
+       427.9,
+       "slab-3d",
+       "3d",
+       "यहाँ पत्थर खिसकते नहीं, टैम्पिंग की ज़रूरत नहीं, और इसकी उम्र सौ साल तक बताई जाती है।"
+      ],
+      [
+       433.5,
+       "flying",
+       "3d",
+       "तेज़ रफ़्तार पर एक और फ़ायदा है। पत्थर उछलकर ट्रेन या ढाँचे को चोट पहुँचा सकते हैं। पत्थर "
+      ],
+      [
+       442.3,
+       "rrts",
+       "headline",
+       "भारत में भी दिल्ली-मेरठ की तेज़ क्षेत्रीय रेल में बिना पत्थर वाली पटरी का एक सिस्टम इस्तेम"
+      ],
+      [
+       449.1,
+       "cost-q",
+       "question",
+       "तो हर जगह यही क्यों नहीं? अंदाज़ा लगाइए, सबसे बड़ी रुकावट क्या होगी?"
+      ],
+      [
+       454.5,
+       "cost-de",
+       "number",
+       "बनाने का ख़र्च। जर्मनी की रेलवे के एक अनुमान में कई मामलों में अट्ठाईस प्रतिशत ज़्यादा।"
+      ],
+      [
+       460.9,
+       "cost-uk",
+       "bars",
+       "ब्रिटेन की नेटवर्क रेल तो इसे लगभग चार गुना महँगा बताती है। यानी फ़र्क़ जगह और काम के हिसा"
+      ],
+      [
+       469.5,
+       "repair",
+       "3d",
+       "ऊपर से शोर आम तौर पर ज़्यादा। और अगर कंक्रीट की सिल्ली टूट जाए, तो मरम्मत लंबी और महँगी।"
+      ],
+      [
+       475.9,
+       "verdict",
+       "compare",
+       "इसलिए तेज़ और भारी लाइनों पर कंक्रीट को मानक माना जाने लगा है, पर दुनिया की ढेरों पटरियाँ "
+      ],
+      [
+       486.5,
+       "answer",
+       "icons",
+       "तो पटरी पर पत्थर क्यों? क्योंकि एक सस्ता, ढीला ढेर एक साथ वज़न, पकड़, गर्मी, पानी और घास स"
+      ],
+      [
+       494,
+       "loose",
+       "3d",
+       "और याद है वह बात? ढीला होना उसकी कमज़ोरी नहीं, खूबी है। जब चाहो हिलाओ, ठूँसो, छानो, फिर से"
+      ],
+      [
+       502.8,
+       "safety",
+       "3d",
+       "अगली बार खिड़की से देखिए तो याद रखिए, वह रोड़ों का ढेर पटरी की नींव है। उसे छेड़ना या पटरी"
+      ],
+      [
+       511,
+       "end",
+       "end",
+       "अब अगला सवाल सोचिए। ट्रेन में कोई स्टीयरिंग नहीं होता, फिर पहिये मोड़ पर अपने आप कैसे मुड़"
+      ]
+     ],
+     "report": {
+      "at": "2026-12-25T16:11:18.839Z",
+      "ok": true,
+      "seconds": 529,
+      "bytes": 94691137,
+      "items": [
+       {
+        "name": "Length",
+        "ok": true,
+        "text": "8:48 (asked for about 9 min)"
+       },
+       {
+        "name": "Picture",
+        "ok": true,
+        "text": "1920x1080, 95 MB"
+       },
+       {
+        "name": "Black frames",
+        "ok": true,
+        "text": "None"
+       },
+       {
+        "name": "Frozen picture",
+        "ok": true,
+        "text": "None"
+       },
+       {
+        "name": "Silence",
+        "ok": true,
+        "text": "None"
+       },
+       {
+        "name": "Loudness",
+        "ok": true,
+        "text": "-14 LUFS, peak -1.4 dB"
+       },
+       {
+        "name": "Text on screen",
+        "ok": true,
+        "text": "71 scenes looked at, nothing cut off or overlapping"
+       },
+       {
+        "name": "Captions",
+        "ok": true,
+        "text": "152 captions, all in step with the voice"
+       },
+       {
+        "name": "Chapters",
+        "ok": true,
+        "text": "8 chapters"
+       },
+       {
+        "name": "Facts",
+        "ok": true,
+        "text": "42 of 42 facts found word for word on their source page"
+       },
+       {
+        "name": "Thumbnails",
+        "ok": true,
+        "text": "3 made, letters 200 px or bigger"
+       },
+       {
+        "name": "Licences",
+        "ok": true,
+        "text": "1 photos, all free licences with credit"
+       }
+      ]
+     },
+     "clips": [
+      {
+       "title": "पूरी ट्रेन, सिक्के जितनी जगह पर",
+       "caption": "पहिये का वज़न ज़मीन तक कैसे पहुँचता है?",
+       "seconds": 45.4,
+       "asset": "demo-kyun-aur-kaise--20261225-ba0c-clip1.mp4",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c-clip1.mp4"
+      },
+      {
+       "title": "पटरी पर गोल कंकड़ क्यों नहीं?",
+       "caption": "नुकीले पत्थरों का राज़",
+       "seconds": 35.2,
+       "asset": "demo-kyun-aur-kaise--20261225-ba0c-clip2.mp4",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c-clip2.mp4"
+      },
+      {
+       "title": "गर्मी में पटरी मुड़ क्यों सकती है?",
+       "caption": "और उसे कौन पकड़े रखता है?",
+       "seconds": 35.3,
+       "asset": "demo-kyun-aur-kaise--20261225-ba0c-clip3.mp4",
+       "url": "https://github.com/deepamdhanda/youtube-studio/releases/download/videos/demo-kyun-aur-kaise--20261225-ba0c-clip3.mp4"
+      }
+     ],
+     "topic": "Railway track par patthar kyun hote hain: ek patthar ki poori zindagi",
+     "madeAt": "2026-12-25T16:13:32.172Z"
     }
    ],
    "posts": [
@@ -2231,7 +2911,14 @@
        "error": null
       }
      ],
-     "views": {}
+     "views": {},
+     "gone": false,
+     "numbers": {
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "at": "2026-12-25T15:45:27.611Z"
+     }
     }
    ],
    "runs": [
@@ -2488,11 +3175,110 @@
      "seconds": 548,
      "endedAt": "2026-12-25T15:31:03.458Z",
      "error": null
+    },
+    {
+     "id": "20261225-ba0c",
+     "runId": "51809833593",
+     "url": "https://github.com/deepamdhanda/youtube-studio/actions/runs/51809833593",
+     "at": "2026-12-25T15:50:10.841Z",
+     "topic": "Railway track par patthar kyun hote hain?",
+     "attempt": 1,
+     "state": "done",
+     "why": "by hand",
+     "claude": [
+      {
+       "at": "2026-12-25T15:57:19.806Z",
+       "minutes": 6.4,
+       "turns": 97,
+       "tokens": 1808959,
+       "outputTokens": 52465,
+       "costUsd": 1.4621182000000001,
+       "rateLimit": {
+        "status": "allowed",
+        "resetsAt": 1798223400,
+        "rateLimitType": "five_hour",
+        "overageStatus": "rejected",
+        "overageDisabledReason": "org_level_disabled",
+        "isUsingOverage": false,
+        "unifiedWindows": {
+         "five_hour": {
+          "utilization": 0.58,
+          "resetsAt": 1798223400,
+          "status": "allowed"
+         },
+         "seven_day": {
+          "utilization": 0.1,
+          "resetsAt": 1798722000,
+          "status": "allowed"
+         }
+        },
+        "usageScopes": {
+         "others": {}
+        }
+       }
+      },
+      {
+       "at": "2026-12-25T16:01:36.717Z",
+       "minutes": 1.7,
+       "turns": 36,
+       "tokens": 1025690,
+       "outputTokens": 18033,
+       "costUsd": 0.7334049000000001,
+       "rateLimit": {
+        "status": "allowed",
+        "resetsAt": 1798223400,
+        "rateLimitType": "five_hour",
+        "overageStatus": "rejected",
+        "overageDisabledReason": "org_level_disabled",
+        "isUsingOverage": false,
+        "unifiedWindows": {
+         "five_hour": {
+          "utilization": 0.62,
+          "resetsAt": 1798223400,
+          "status": "allowed"
+         },
+         "seven_day": {
+          "utilization": 0.11,
+          "resetsAt": 1798722000,
+          "status": "allowed"
+         }
+        },
+        "usageScopes": {
+         "others": {}
+        }
+       }
+      }
+     ],
+     "title": "रेल की पटरी पर पत्थर क्यों? वजह सिर्फ़ एक नहीं",
+     "script": {
+      "minutes": 8.7,
+      "scenes": 71,
+      "types": 14,
+      "share3d": 55,
+      "characters": 6801,
+      "chapters": 8,
+      "sources": 10,
+      "claims": 42
+     },
+     "voice": {
+      "provider": "elevenlabs",
+      "voice": "tA6LGZpsqStKtSaGiXND",
+      "characters": 6801,
+      "paidCharacters": 6801,
+      "seconds": 482.9
+     },
+     "music": {
+      "mood": "curious",
+      "bpm": 98,
+      "seed": 2990663745,
+      "effects": 75
+     },
+     "seconds": 529,
+     "endedAt": "2026-12-25T16:13:44.911Z",
+     "error": null
     }
    ],
-   "ideas": [
-    "Railway track par patthar kyun hote hain?"
-   ],
+   "ideas": [],
    "hasKit": false
   }
  ],
