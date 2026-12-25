@@ -1,0 +1,68 @@
+{
+ "at": "2026-12-25T16:11:18.839Z",
+ "ok": true,
+ "seconds": 529,
+ "bytes": 94691137,
+ "items": [
+  {
+   "name": "Length",
+   "ok": true,
+   "text": "8:48 (asked for about 9 min)"
+  },
+  {
+   "name": "Picture",
+   "ok": true,
+   "text": "1920x1080, 95 MB"
+  },
+  {
+   "name": "Black frames",
+   "ok": true,
+   "text": "None"
+  },
+  {
+   "name": "Frozen picture",
+   "ok": true,
+   "text": "None"
+  },
+  {
+   "name": "Silence",
+   "ok": true,
+   "text": "None"
+  },
+  {
+   "name": "Loudness",
+   "ok": true,
+   "text": "-14 LUFS, peak -1.4 dB"
+  },
+  {
+   "name": "Text on screen",
+   "ok": true,
+   "text": "71 scenes looked at, nothing cut off or overlapping"
+  },
+  {
+   "name": "Captions",
+   "ok": true,
+   "text": "152 captions, all in step with the voice"
+  },
+  {
+   "name": "Chapters",
+   "ok": true,
+   "text": "8 chapters"
+  },
+  {
+   "name": "Facts",
+   "ok": true,
+   "text": "42 of 42 facts found word for word on their source page"
+  },
+  {
+   "name": "Thumbnails",
+   "ok": true,
+   "text": "3 made, letters 200 px or bigger"
+  },
+  {
+   "name": "Licences",
+   "ok": true,
+   "text": "1 photos, all free licences with credit"
+  }
+ ]
+}
