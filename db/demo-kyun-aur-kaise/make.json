@@ -79,6 +79,37 @@
        "others": {}
       }
      }
+    },
+    {
+     "at": "2026-12-25T14:07:03.114Z",
+     "minutes": 2.9,
+     "turns": 67,
+     "tokens": 1318621,
+     "outputTokens": 30702,
+     "costUsd": 0.8981674,
+     "rateLimit": {
+      "status": "allowed",
+      "resetsAt": 1798223400,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+       "five_hour": {
+        "utilization": 0.14,
+        "resetsAt": 1798223400,
+        "status": "allowed"
+       },
+       "seven_day": {
+        "utilization": 0.07,
+        "resetsAt": 1798722000,
+        "status": "allowed"
+       }
+      },
+      "usageScopes": {
+       "others": {}
+      }
+     }
     }
    ],
    "title": "पुल के खंभे पानी के अंदर कैसे बनते हैं?",
@@ -91,7 +122,22 @@
     "chapters": 7,
     "sources": 14,
     "claims": 50
-   }
+   },
+   "voice": {
+    "provider": "kokoro",
+    "voice": "hm_omega",
+    "characters": 6773,
+    "paidCharacters": 0,
+    "seconds": 571.3,
+    "note": "No ElevenLabs voice is picked for this folder, so the free voice was used."
+   },
+   "music": {
+    "mood": "curious",
+    "bpm": 97,
+    "seed": 2793407210,
+    "effects": 88
+   },
+   "seconds": 626
   }
  ]
 }
