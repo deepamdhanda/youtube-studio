@@ -46,7 +46,7 @@
    "at": "2026-12-25T13:50:10.938Z",
    "topic": "Pul ke khambe paani ke andar kaise bante hain?",
    "attempt": 1,
-   "state": "running",
+   "state": "done",
    "why": "the queue was short",
    "claude": [
     {
@@ -137,7 +137,9 @@
     "seed": 2793407210,
     "effects": 88
    },
-   "seconds": 626
+   "seconds": 626,
+   "endedAt": "2026-12-25T14:34:53.077Z",
+   "error": null
   }
  ]
 }
