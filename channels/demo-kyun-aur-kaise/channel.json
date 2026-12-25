@@ -45,7 +45,9 @@
   "auto": false,
   "keepReady": 1
  },
- "postsTo": [],
+ "postsTo": [
+  "youtube:UC5MD0et_MoI7BlqKVcg11kg"
+ ],
  "approve": false,
  "clips": true,
  "madeForKids": false,
