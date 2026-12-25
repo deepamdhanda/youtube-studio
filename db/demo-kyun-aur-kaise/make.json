@@ -148,7 +148,7 @@
    "at": "2026-12-25T15:04:05.633Z",
    "topic": "Lift ki rassi toot jaye to kya hoga?",
    "attempt": 1,
-   "state": "running",
+   "state": "done",
    "why": "by hand",
    "claude": [
     {
@@ -238,7 +238,9 @@
     "seed": 1121961126,
     "effects": 99
    },
-   "seconds": 548
+   "seconds": 548,
+   "endedAt": "2026-12-25T15:31:03.458Z",
+   "error": null
   }
  ]
 }
