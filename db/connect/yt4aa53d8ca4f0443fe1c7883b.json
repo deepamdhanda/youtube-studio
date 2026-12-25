@@ -1,0 +1,5 @@
+{
+ "at": "2026-12-25T13:36:19.680Z",
+ "ok": false,
+ "error": "GOOGLE_CLIENT_ID is missing from the STUDIO_KEYS secret. Add it as SETUP.md shows."
+}
