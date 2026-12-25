@@ -1,0 +1,261 @@
+{
+ "at": "2026-12-25T15:57:20.106Z",
+ "found": 42,
+ "unchecked": 0,
+ "wrong": 0,
+ "claims": [
+  {
+   "text": "Over a swamp the ballast is likely to sink continuously",
+   "source": "s1",
+   "find": "Where the track is laid over a swamp the ballast is likely to sink continuously",
+   "state": "found"
+  },
+  {
+   "text": "In the US rails are stressed to between 35 and 43 °C",
+   "source": "s10",
+   "find": "35 to 43",
+   "state": "found"
+  },
+  {
+   "text": "Chat Moss was a challenge to the engineers in 1826",
+   "source": "s6",
+   "find": "Liverpool and Manchester Railway in 1826",
+   "state": "found"
+  },
+  {
+   "text": "At Hexham, Australia, about 10 m of ballast appears to have sunk under the tracks after 150 years of topping up",
+   "source": "s1",
+   "find": "After 150 years of topping up at Hexham, Australia, there appears to be 10 m",
+   "state": "found"
+  },
+  {
+   "text": "Good ballast is crushed stone",
+   "source": "s1",
+   "find": "Good quality track ballast is made of crushed stone",
+   "state": "found"
+  },
+  {
+   "text": "The word ballast comes from stones used to steady ships",
+   "source": "s1",
+   "find": "nautical term for the stones used to stabilize a ship",
+   "state": "found"
+  },
+  {
+   "text": "A railway wheel's contact patch is about the size of a dime, 252 square mm",
+   "source": "s8",
+   "find": "about the size of a dime",
+   "state": "found"
+  },
+  {
+   "text": "Sleepers pass loads from the rails to the ballast and ground",
+   "source": "s9",
+   "find": "to transfer loads from the rails to the track ballast and the ground beneath",
+   "state": "found"
+  },
+  {
+   "text": "Too little ballast overloads the soil underneath",
+   "source": "s1",
+   "find": "An insufficient depth of ballast causes overloading of the underlying soil",
+   "state": "found"
+  },
+  {
+   "text": "Chat Moss peat is 7 to 9 m deep",
+   "source": "s6",
+   "find": "The depth of peat ranges from 24 to 30 feet",
+   "state": "found"
+  },
+  {
+   "text": "Dumped spoil flowed away in the bog",
+   "source": "s6",
+   "find": "the liquidity of the bog allowed the spoil to flow away",
+   "state": "found"
+  },
+  {
+   "text": "The line was floated on heather and branches topped with tar and rubble stone",
+   "source": "s6",
+   "find": "bound heather and branches topped with tar and covered with rubble stone",
+   "state": "found"
+  },
+  {
+   "text": "The first train crossed Chat Moss in 1830 and the line is still used",
+   "source": "s6",
+   "find": "The first train ran through Chat Moss in 1830, and the line is still in use today",
+   "state": "found"
+  },
+  {
+   "text": "Sharp edges make the stones interlock",
+   "source": "s1",
+   "find": "The sharp edges help the particles interlock with each other",
+   "state": "found"
+  },
+  {
+   "text": "Ballast restrains sideways movement of the track",
+   "source": "s1",
+   "find": "to stabilize and restrain lateral movement of the track",
+   "state": "found"
+  },
+  {
+   "text": "Steel expands 11 to 13 millionths of its length per degree",
+   "source": "s7",
+   "find": "11.0 to 13.0",
+   "state": "found"
+  },
+  {
+   "text": "Heat expansion of long rails drives rail buckling",
+   "source": "s7",
+   "find": "Thermal expansion of long continuous sections of rail tracks is the driving force for rail buckling",
+   "state": "found"
+  },
+  {
+   "text": "Welded track has few joints, is strong and rides smoothly",
+   "source": "s9",
+   "find": "this form of track is very strong, provides a smooth ride, and requires less maintenance",
+   "state": "found"
+  },
+  {
+   "text": "The mass of sleepers and ballast contains rail forces and prevents buckling",
+   "source": "s2",
+   "find": "The mass of the sleepers and ballast are designed to contain these forces and prevent the track from buckling",
+   "state": "found"
+  },
+  {
+   "text": "Britain's rails have a stress-free temperature of 27 degrees",
+   "source": "s2",
+   "find": "Our rails have a stress-free temperature of 27 degrees",
+   "state": "found"
+  },
+  {
+   "text": "Trains slow down in heat to reduce forces on the track",
+   "source": "s2",
+   "find": "slow down to reduce the additional forces they apply to the railway",
+   "state": "found"
+  },
+  {
+   "text": "Ballast lets water drain freely",
+   "source": "s9",
+   "find": "while allowing free drainage",
+   "state": "found"
+  },
+  {
+   "text": "Ballast keeps down vegetation",
+   "source": "s1",
+   "find": "keep down vegetation",
+   "state": "found"
+  },
+  {
+   "text": "Ballast is never laid less than 150 mm thick",
+   "source": "s1",
+   "find": "never be laid down less than 150 mm",
+   "state": "found"
+  },
+  {
+   "text": "High-speed lines may need ballast up to half a metre thick",
+   "source": "s1",
+   "find": "may require ballast up to 0.5 metres",
+   "state": "found"
+  },
+  {
+   "text": "Ballast wears, loses its sharp edges and becomes round",
+   "source": "s4",
+   "find": "loses its angularity, becoming rounded",
+   "state": "found"
+  },
+  {
+   "text": "Fine dust and water stick together like a lump of concrete",
+   "source": "s4",
+   "find": "these fines stick together, making the ballast like a lump of concrete",
+   "state": "found"
+  },
+  {
+   "text": "Before machines, track was packed by hand with beaters",
+   "source": "s3",
+   "find": "manual labour with the help of beaters",
+   "state": "found"
+  },
+  {
+   "text": "A tamper lifts sleepers and rails and packs ballast underneath",
+   "source": "s3",
+   "find": "lifts each sleeper and the rails up, and packs ballast underneath",
+   "state": "found"
+  },
+  {
+   "text": "Vibrating tines in effect liquefy the ballast",
+   "source": "s3",
+   "find": "in effect liquefy the ballast",
+   "state": "found"
+  },
+  {
+   "text": "A cutter bar digs out ballast beneath the sleepers",
+   "source": "s4",
+   "find": "A cutter bar runs beneath sleeper level",
+   "state": "found"
+  },
+  {
+   "text": "Good stones are returned to the track with fresh ballast",
+   "source": "s4",
+   "find": "returned to the track along with fresh ballast",
+   "state": "found"
+  },
+  {
+   "text": "Speed limits are often reduced after fresh ballast is laid",
+   "source": "s1",
+   "find": "Speed limits are often reduced for a period of time",
+   "state": "found"
+  },
+  {
+   "text": "Ballastless track is considered standard for high-speed and heavy-haul lines",
+   "source": "s5",
+   "find": "considered the standard for high-speed and heavy-haul railway lines",
+   "state": "found"
+  },
+  {
+   "text": "Ballastless track can last up to 100 years",
+   "source": "s5",
+   "find": "up to 100 years",
+   "state": "found"
+  },
+  {
+   "text": "It needs no tamping",
+   "source": "s5",
+   "find": "tamping is not necessary due to the absence of ballast",
+   "state": "found"
+  },
+  {
+   "text": "It removes flying-ballast damage",
+   "source": "s5",
+   "find": "elimination of flying-ballast damage",
+   "state": "found"
+  },
+  {
+   "text": "Delhi-Meerut RRTS uses a ballastless system",
+   "source": "s5",
+   "find": "Delhi-Meerut RRTS",
+   "state": "found"
+  },
+  {
+   "text": "Deutsche Bahn: in many cases 28 percent costlier to build",
+   "source": "s5",
+   "find": "28 percent higher",
+   "state": "found"
+  },
+  {
+   "text": "Network Rail: slab track costs about four times as much to install",
+   "source": "s2",
+   "find": "approximately four times as much to install",
+   "state": "found"
+  },
+  {
+   "text": "Ballastless track is noisier",
+   "source": "s5",
+   "find": "higher noise",
+   "state": "found"
+  },
+  {
+   "text": "Damaged slabs mean longer and costlier repairs",
+   "source": "s5",
+   "find": "longer and more expensive repairs",
+   "state": "found"
+  }
+ ],
+ "bad": []
+}
