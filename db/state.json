@@ -1,5 +1,5 @@
 {
- "at": "2026-12-23T23:54:34.623Z",
+ "at": "2026-12-25T13:20:40.253Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -25,7 +25,118 @@
   }
  },
  "accounts": [],
- "limits": null,
+ "limits": {
+  "at": "2026-12-25T13:20:22.637Z",
+  "elevenlabs": {
+   "missing": true
+  },
+  "voiceUse": [
+   {
+    "id": "demo-kyun-aur-kaise",
+    "status": "paused",
+    "perVideo": 6987,
+    "videosPerMonth": 4.3,
+    "perMonth": 0,
+    "credits": 0,
+    "usedThisMonth": 0
+   }
+  ],
+  "voiceBudget": {
+   "limit": 100000,
+   "known": false,
+   "reelsUse": 60000,
+   "creditsPerCharacter": 0.5,
+   "planned": 0,
+   "usedHere": 0
+  },
+  "claude": {
+   "week": {
+    "runs": 1,
+    "tokens": 499990,
+    "minutes": 6
+   },
+   "last": {
+    "kind": "research",
+    "at": "2026-12-23T23:18:06.693Z",
+    "minutes": 5.5,
+    "turns": 27,
+    "tokens": 499990,
+    "outputTokens": 15099,
+    "costUsd": 1.7821163200000003,
+    "rateLimit": {
+     "status": "allowed_warning",
+     "resetsAt": 1798117200,
+     "rateLimitType": "seven_day",
+     "utilization": 0.87,
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "surpassedThreshold": 0.75,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.66,
+       "resetsAt": 1798072200,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.87,
+       "resetsAt": 1798117200,
+       "status": "allowed_warning",
+       "surpassedThreshold": 0.75
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     },
+     "overageEnabled": false
+    }
+   },
+   "rateLimit": {
+    "status": "allowed_warning",
+    "resetsAt": 1798117200,
+    "rateLimitType": "seven_day",
+    "utilization": 0.87,
+    "overageStatus": "rejected",
+    "overageDisabledReason": "org_level_disabled",
+    "isUsingOverage": false,
+    "surpassedThreshold": 0.75,
+    "unifiedWindows": {
+     "five_hour": {
+      "utilization": 0.66,
+      "resetsAt": 1798072200,
+      "status": "allowed"
+     },
+     "seven_day": {
+      "utilization": 0.87,
+      "resetsAt": 1798117200,
+      "status": "allowed_warning",
+      "surpassedThreshold": 0.75
+     }
+    },
+    "usageScopes": {
+     "others": {}
+    },
+    "overageEnabled": false
+   }
+  },
+  "youtube": {
+   "uploads": 0,
+   "uploadLimit": 100,
+   "note": "100 uploads a day for the whole app, shared with the Reels Hub. Resets at midnight Pacific."
+  },
+  "github": {
+   "videos": {
+    "files": 8,
+    "bytes": 148118555
+   },
+   "work": {
+    "files": 1,
+    "bytes": 56125440
+   },
+   "jobs": 20,
+   "note": "Free for public repos: 20 jobs at a time (shared with the Reels Hub), 6 hours a job, 2 GB a file."
+  }
+ },
  "clock": null,
  "reach": {},
  "history": {},
@@ -81,7 +192,6 @@
     "keepReady": 1
    },
    "plan": {
-    "2026-12-24": [],
     "2026-12-25": [],
     "2026-12-26": [],
     "2026-12-27": [
@@ -90,7 +200,8 @@
     "2026-12-28": [],
     "2026-12-29": [],
     "2026-12-30": [],
-    "2026-12-31": []
+    "2026-12-31": [],
+    "2027-01-01": []
    },
    "timing": {
     "summary": {
