@@ -11,10 +11,10 @@
   "minutes": 9
  },
  "voice": {
-  "provider": "auto",
-  "id": "",
+  "provider": "elevenlabs",
+  "id": "4BoDaQ6aygOP6fpsUmJe",
   "free": "hm_omega",
-  "fallback": true,
+  "fallback": false,
   "speed": 1
  },
  "colors": {

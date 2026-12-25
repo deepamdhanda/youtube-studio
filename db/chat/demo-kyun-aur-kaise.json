@@ -180,6 +180,53 @@
      }
     }
    }
+  },
+  {
+   "id": "tmy347579239f",
+   "user": "eleven labs sorted now only use eleven labs voice",
+   "at": 1798210675834,
+   "text": "Ab se sirf ElevenLabs voice lagane ki setting kar di hai; bas aapko jo batana hai, woh likh raha hoon.\n\n**Ho gaya:** naye videos sirf **ElevenLabs** voice se banenge, awaaz **Raghav (calm, confident Hindi storyteller)**. Free voice band hai, to credits khatam hue ya ElevenLabs ne mana kiya to video banega hi nahi. Voice abhi test nahi hui; agla video banne par pata chalega.\n\n⚠️ **Purana tayyar video free voice mein hi hai.** Auto on hai, isliye pehle pul video ke clips kal (26 Dec) se aur \"पुल के खंभे\" wala video Sunday ko usi awaaz mein post honge. Ye nahi chahiye to abhi bataiye, main auto off kar dunga.\n\nDoosri awaaz chahiye to bolein: **Neel**, **Viraj** (energetic) ya **Tara** (female).",
+   "steps": [
+    "Ran cd /home/runner/work/youtube-studio/youtube-studio; cat channels/demo-kyun-aur-kaise/channel.json; ls chan",
+    "Read channel.json",
+    "Grep",
+    "Read voice.mjs",
+    "Grep",
+    "Read limits.json",
+    "Edited channel.json"
+   ],
+   "error": null,
+   "claude": {
+    "at": "2026-12-25T14:58:12.285Z",
+    "minutes": 0.3,
+    "turns": 8,
+    "tokens": 208849,
+    "outputTokens": 2088,
+    "costUsd": 0.158692,
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1798223400,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.35,
+       "resetsAt": 1798223400,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.09,
+       "resetsAt": 1798722000,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   }
   }
  ]
 }
