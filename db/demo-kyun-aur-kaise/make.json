@@ -181,6 +181,37 @@
        "others": {}
       }
      }
+    },
+    {
+     "at": "2026-12-25T15:14:41.825Z",
+     "minutes": 1.1,
+     "turns": 31,
+     "tokens": 755072,
+     "outputTokens": 11294,
+     "costUsd": 0.5559489,
+     "rateLimit": {
+      "status": "allowed",
+      "resetsAt": 1798223400,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+       "five_hour": {
+        "utilization": 0.47,
+        "resetsAt": 1798223400,
+        "status": "allowed"
+       },
+       "seven_day": {
+        "utilization": 0.1,
+        "resetsAt": 1798722000,
+        "status": "allowed"
+       }
+      },
+      "usageScopes": {
+       "others": {}
+      }
+     }
     }
    ],
    "title": "लिफ्ट की रस्सी टूट जाए तो क्या होगा?",
@@ -193,7 +224,21 @@
     "chapters": 8,
     "sources": 14,
     "claims": 41
-   }
+   },
+   "voice": {
+    "provider": "elevenlabs",
+    "voice": "tA6LGZpsqStKtSaGiXND",
+    "characters": 6900,
+    "paidCharacters": 6900,
+    "seconds": 496.1
+   },
+   "music": {
+    "mood": "tense",
+    "bpm": 87,
+    "seed": 1121961126,
+    "effects": 99
+   },
+   "seconds": 548
   }
  ]
 }
