@@ -1,0 +1,283 @@
+{
+ "at": "2026-12-25T13:23:31.907Z",
+ "idea": "kaise-bana",
+ "pick": 0,
+ "names": [
+  {
+   "name": "Kaise Bana?",
+   "why": "It is the exact question viewers ask, and it fits any object, big or small. Easy to say and remember.",
+   "handle": "KaiseBanaHindi",
+   "handleState": "unknown",
+   "checkedAt": "2026-12-25T13:23:37.303Z"
+  },
+  {
+   "name": "Nakshe Se",
+   "why": "Means 'from the blueprint'. Short, and it promises the story from first drawing to finished thing.",
+   "handle": "NaksheSe",
+   "handleState": "unknown",
+   "checkedAt": "2026-12-25T13:23:41.175Z"
+  },
+  {
+   "name": "Purza Purza",
+   "why": "Means 'part by part', which is how the 3D videos open things up. Has rhythm and is easy to repeat.",
+   "handle": "PurzaPurza",
+   "handleState": "unknown",
+   "checkedAt": "2026-12-25T13:23:45.512Z"
+  },
+  {
+   "name": "Andar Ka Design",
+   "why": "Tells people they will see inside things. Works for a lock, a lift or a dam.",
+   "handle": "AndarKaDesign",
+   "handleState": "unknown",
+   "checkedAt": "2026-12-25T13:23:49.431Z"
+  },
+  {
+   "name": "Banne Ki Kahani",
+   "why": "Means 'the story of the making'. Warm and family friendly, and it puts the story first.",
+   "handle": "BanneKiKahani",
+   "handleState": "unknown",
+   "checkedAt": "2026-12-25T13:23:53.586Z"
+  }
+ ],
+ "promise": "Ek cheez, ek kahani: dekho woh andar se kaise bani",
+ "bio": "हर चीज़ के पीछे एक सवाल छिपा है: यह बनी कैसे?\n\nसड़क का ढक्कन गोल क्यों है? जहाज़ पहाड़ जैसी ऊँचाई कैसे चढ़ता है? नदी के ऊपर पुल का पहला टुकड़ा किसने और कैसे टिकाया?\n\nयहाँ हर वीडियो में एक ही चीज़ की पूरी कहानी है। हम उसे 3D में खोलते हैं, अंदर के पुर्ज़े दिखाते हैं और समझते हैं कि इंजीनियरों के सामने क्या मुश्किल थी, क्या ग़लत हुआ और आख़िर में हल क्या निकला।\n\nकभी चेनाब ब्रिज जैसी विशाल चीज़, कभी प्रेशर कुकर की सीटी जैसी छोटी। भाषा आसान हिंदी, मुश्किल शब्द का मतलब वहीं पर। जानकारी के स्रोत हर वीडियो के नीचे लिखे होते हैं। ग़लती दिखे तो कमेंट में बताइए, हम सुधारेंगे।\n\nहर शनिवार एक नई कहानी। सब्सक्राइब कीजिए और बताइए: अगली बार क्या खोलकर देखें?",
+ "keywords": [
+  "kaise bana",
+  "kaise banta hai",
+  "kaise kaam karta hai",
+  "engineering in hindi",
+  "3d animation hindi",
+  "how it works hindi",
+  "how it is made hindi",
+  "manhole cover gol kyun",
+  "panama canal hindi",
+  "chenab bridge kaise bana",
+  "bridge kaise banta hai",
+  "mega projects hindi",
+  "civil engineering hindi",
+  "science hindi",
+  "design ki kahani",
+  "कैसे बना",
+  "कैसे काम करता है",
+  "इंजीनियरिंग हिंदी"
+ ],
+ "categoryId": "27",
+ "country": "IN",
+ "language": "hi",
+ "links": [
+  {
+   "title": "Instagram",
+   "note": "Your reels page, where the short versions of these stories go"
+  },
+  {
+   "title": "Sabhi kahaniyan",
+   "note": "A playlist with every full video, best one first"
+  }
+ ],
+ "contact": "Business aur sponsorship ke liye: is channel ke About page par diya gaya email dekhein",
+ "audience": "Hindi-speaking students, young workers and curious families in India who watch on phones and TVs and like to know how things work",
+ "why": "Your reel on why manhole covers are round got 13,440 views against a page median of 181, so the question can pull people in. Hindi demand for 3D engineering is proven by much bigger channels, but few seem to make long building stories now. TV viewing in India is growing and suits 10 minutes. Two reels are a hint, not proof, so judge it after the first 6 to 8 videos.",
+ "pillars": [
+  {
+   "name": "Roz ki cheezein",
+   "what": "Everyday objects opened up in 3D to show the clever idea inside. Best for first clicks.",
+   "example": "Pressure cooker ki seeti kab aur kyun bajti hai"
+  },
+  {
+   "name": "Bharat ke bade nirmaan",
+   "what": "Indian bridges, tunnels, dams and railways: the problem, the plan and how it was built.",
+   "example": "Chenab Bridge: nadi se 359 metre upar pul kaise bana"
+  },
+  {
+   "name": "Duniya ke ajoobe",
+   "what": "Famous projects around the world, each told through one hard problem that had to be solved.",
+   "example": "Panama Canal: jahaaz 26 metre upar kaise chadhta hai"
+  },
+  {
+   "name": "Chhupi hui machine",
+   "what": "The safety and movement systems we trust every day without ever seeing them.",
+   "example": "Lift ki rassi toot jaye to kya hoga?"
+  }
+ ],
+ "format": "One object per video. Open with a true surprise, show the problem, open the thing in 3D, test the wrong design until it fails, then build the right one part by part. A new question every minute. Big answer near the end, then the question for next week. Sources go below the video.",
+ "minutes": 10,
+ "schedule": {
+  "days": [
+   "sat"
+  ],
+  "times": [
+   "12:00",
+   "18:00",
+   "20:30"
+  ],
+  "why": "Saturday gives students and families free time for a longer video, often on the TV. Noon, evening and night are tested to find the best one."
+ },
+ "voice": {
+  "tone": "Calm, curious older-brother voice. Clear and warm, a little playful at questions, slower on numbers. Never shouting.",
+  "gender": "male",
+  "free": "hm_psi"
+ },
+ "colors": {
+  "bg": "#0b1a1f",
+  "bg2": "#12323a",
+  "accent": "#ff8a1f",
+  "accent2": "#3ee0c5"
+ },
+ "fonts": {
+  "title": "Baloo 2",
+  "text": "Mukta"
+ },
+ "visualStyle": "Clean low-poly 3D on dark teal. The part being explained is orange, water or movement is mint, everything else stays grey. Things are cut open, lifted apart and put back. Real photos show the true place or object. Few words on screen. Change place and camera angle often so weeks don't look alike.",
+ "thumbnailStyle": "One big object filling about half the picture, cut open or caught at the moment it fails. Orange on the key part, dark background, one arrow at most. 2 to 4 thick Hinglish words that ask or shock, never repeating the title. Change the side, angle and background each week.",
+ "languageNote": "Simple spoken Hindi in short sentences, as if telling a friend. Keep common English words like bridge, pipe and design. Explain any hard word at once. Compare numbers with everyday things. Say clearly when something is only a belief.",
+ "art": {
+  "tagline": "Ek cheez. Ek sawaal. Poori kahani 3D mein.",
+  "schedule": "Har Shanivaar nayi kahani",
+  "letters": "",
+  "profile": {
+   "things": [
+    {
+     "kind": "gear",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "ry": 0,
+     "s": 1.6,
+     "color": "#ff8a1f"
+    }
+   ],
+   "camera": {
+    "yaw": 18,
+    "pitch": 12,
+    "zoom": 1.2
+   }
+  },
+  "banner": {
+   "place": "city",
+   "time": "sunset",
+   "things": [
+    {
+     "kind": "tower",
+     "at": [
+      -25,
+      0,
+      -2
+     ],
+     "ry": 0,
+     "s": 1,
+     "color": "#3ee0c5"
+    },
+    {
+     "kind": "building",
+     "at": [
+      -20,
+      0,
+      -1
+     ],
+     "ry": 10,
+     "s": 1,
+     "color": "#2b5f6b"
+    },
+    {
+     "kind": "gear",
+     "at": [
+      -15.5,
+      0,
+      1
+     ],
+     "ry": 15,
+     "s": 1.5,
+     "color": "#ff8a1f"
+    },
+    {
+     "kind": "worker",
+     "at": [
+      -12,
+      0,
+      2
+     ],
+     "ry": 25,
+     "s": 1.3,
+     "color": "#ff8a1f"
+    },
+    {
+     "kind": "worker",
+     "at": [
+      12,
+      0,
+      2
+     ],
+     "ry": -25,
+     "s": 1.3,
+     "color": "#3ee0c5"
+    },
+    {
+     "kind": "pipe",
+     "at": [
+      15,
+      0,
+      1
+     ],
+     "ry": 0,
+     "s": 1.2,
+     "color": "#ff8a1f"
+    },
+    {
+     "kind": "truck",
+     "at": [
+      19.5,
+      0,
+      1
+     ],
+     "ry": -20,
+     "s": 1,
+     "color": "#3ee0c5"
+    },
+    {
+     "kind": "building",
+     "at": [
+      25,
+      0,
+      -2
+     ],
+     "ry": -10,
+     "s": 1,
+     "color": "#2b5f6b"
+    }
+   ]
+  }
+ },
+ "risks": [
+  "A wrong mechanism in 3D will be noticed fast. Check every moving part against two sources before posting.",
+  "If every video has the same layout, YouTube may treat it as mass-made. Change the opening, places and structure each week.",
+  "Hindi pay per view is low, so money needs many views and may take many months.",
+  "The name 'Kaise Bana?' is a common phrase, so it may be hard to find in search at first. Look it up on YouTube before you decide."
+ ],
+ "titles": [
+  "Manhole ka dhakkan gol kyun hota hai? Poori kahani",
+  "Panama Canal: jahaaz 26 metre upar kaise chadhta hai",
+  "Chenab Bridge: nadi se 359 metre upar pul kaise bana",
+  "Lift ki rassi toot jaye to kya hoga?",
+  "Pressure cooker ki seeti kab aur kyun bajti hai",
+  "Howrah Bridge: nadi ke beech ek bhi khamba kyun nahi",
+  "Metro ki surang: chalte shehar ke neeche khudai kaise hoti hai",
+  "Train ka pahiya seedha nahi, tircha kyun hota hai",
+  "Burj Khalifa: registan ki zameen par itni oonchi imarat kaise tiki",
+  "Taala apni chaabi ko kaise pehchanta hai",
+  "Pamban Bridge: samudra ke beech rail pul upar kaise uthta hai",
+  "Zip kaise band hoti hai? Chhote daanton ka bada kamaal",
+  "Atal Tunnel: pahaad ke andar 9 kilometre ka raasta kaise bana",
+  "Ball pen ki nok mein ghoomti goli kaise banti hai",
+  "Taj Mahal ki neev: nadi ke kinare itna wazan kaise tika",
+  "Thermos mein chai ghanton garam kaise rehti hai",
+  "Bhakra Dam: itne paani ko ek deewar kaise rokti hai",
+  "Maachis ki teeli ragadte hi kyun jalti hai",
+  "Statue of Unity: 182 metre ki murti hawa mein kaise khadi hai",
+  "Samudra ke neeche internet ki cable kaise bichhti hai"
+ ],
+ "sample": "एक ढक्कन जिसने रेस रोक दी\n\nसाल दो हज़ार तेईस। लास वेगास की सड़क पर फ़ॉर्मूला वन की प्रैक्टिस चल रही है। अचानक एक फ़रारी रुक जाती है। उसके नीचे का फ़र्श फट चुका है। वजह कोई दूसरी गाड़ी नहीं थी। वजह थी सड़क में लगा लोहे का एक ढीला ढक्कन।\nरेस कार ज़मीन से चिपककर चलती है। माना जाता है कि उसके नीचे हवा का दबाव इतना कम हो जाता है कि वह ढीले ढक्कन को ऊपर खींच सकती है।\nदो साल बाद, उसी शहर में, एक ढीले ढक्कन की वजह से प्रैक्टिस फिर रुकी। और रात में ढक्कनों को वेल्ड करना पड़ा।\nजिस चीज़ पर हम रोज़ बिना देखे चल देते हैं, उसे अपनी जगह टिकाए रखना इतना मुश्किल क्यों है? और वह ज़्यादातर गोल ही क्यों दिखती है?\nआपने एक जवाब सुना होगा: गोल ढक्कन छेद में गिरता नहीं। यह सच है, पर अधूरा है। क्योंकि ब्रिटेन में लगभग सारे ढक्कन चौकोर हैं। तो क्या वहाँ के इंजीनियर ग़लत हैं? जवाब आख़िर में मिलेगा। पहले ढक्कन उठाते हैं।\n\nढक्कन के नीचे क्या है\n\nनीचे एक कुआँ है। उसकी तली में सीवर की पाइप गुज़रती है। पाइप जाम हो जाए, तो उसे साफ़ करने का रास्ता यही है।\nअब सोचिए, इस कुएँ को चारों तरफ़ से कौन दबा रहा है? मिट्टी। और मिट्टी हर तरफ़ से दबाती है।\nचौकोर कुएँ की सीधी दीवार बीच से अंदर की ओर मुड़ना चाहती है। गोल दीवार में ऐसा कोई कमज़ोर बीच नहीं होता। दबाव पूरे घेरे में बँट जाता है। हर ईंट अपनी पड़ोसी ईंट को और कसकर पकड़ लेती है। इसीलिए गाँव के पुराने कुएँ भी अक्सर गोल ही दिखते हैं।\nयानी एक गोल कुएँ का मुँह भी आसानी से गोल बनता है।\nपर मुँह तो चौकोर भी बनाया जा सकता था। तो चौकोर ढक्कन रखने में ख़तरा क्या है?\n\nचौकोर ढक्कन का इम्तिहान\n\nचलिए, दोनों को गिराकर देखते हैं।\nमान लीजिए छेद साठ सेंटीमीटर का है। ढक्कन किनारे पर टिकता है, इसलिए वह थोड़ा बड़ा है, चौंसठ सेंटीमीटर का।\nपहले चौकोर। छेद की एक भुजा साठ सेंटीमीटर है। लेकिन एक कोने से सामने वाले कोने तक नापिए। करीब पचासी सेंटीमीटर!\nअब ढक्कन को खड़ा कीजिए और कोने की तरफ़ घुमाइए। चौंसठ का ढक्कन, पचासी का रास्ता। ढक्कन सीधा नीचे। और नीचे कोई काम कर रहा हो, तो?\nअब गोल ढक्कन। उसे खड़ा कीजिए, घुमाइए, तिरछा कीजिए। छेद हर तरफ़ से साठ है और ढक्कन हर तरफ़ से चौंसठ। वह फँस जाएगा, गिरेगा नहीं।\nफ़र्क सिर्फ़ इतना है: चौकोर की चौड़ाई दिशा के साथ बदलती है। गोल की कभी नहीं बदलती।\nपर क्या गोल ही अकेला आकार है जो नहीं गिरता?\n\nवह तिकोना जो गोल जैसा है\n\nनहीं। एक फूला हुआ तिकोना भी है, जिसका नाम है रूलो त्रिकोण। इसे किसी भी तरफ़ से नापिए, चौड़ाई एक ही आती है। इसलिए यह भी अपने छेद में नहीं गिरता।\nअमेरिका के नैशुआ शहर ने भी तिकोने ढक्कन लगाए थे। कहा जाता है कि इंजीनियर वॉल्टर एलिस को लगा, तिकोना ढक्कन गाड़ियों के नीचे कम खड़खड़ाएगा।\nसोच में दम था। तीन पैर वाला स्टूल टेढ़ी ज़मीन पर भी नहीं डगमगाता। चार पैर वाला डगमगा सकता है।\nतो फिर ये ढक्कन हटाए क्यों जाने लगे? क्योंकि वे छोटे थे। सबसे चौड़ी जगह पर करीब पैंसठ सेंटीमीटर। उनकी जगह लगने वाले गोल ढक्कन करीब अस्सी सेंटीमीटर के हैं। ऊपर से, तिकोने ढक्कन अब कोई बनाता भी नहीं था।\nयानी आकार अच्छा होना काफ़ी नहीं। उसे बनाना और बदलना भी आसान होना चाहिए। तो यह बनता कैसे है?\n\nरेत से निकला लोहा\n\nसबसे पहले ढक्कन का एक नमूना बनता है। उसे नम रेत में दबाया जाता है। नमूना निकालो, तो रेत में उसकी छाप रह जाती है।\nइस छाप में पिघला हुआ लोहा डाला जाता है। लोहा ठंडा होता है, रेत तोड़ी जाती है, और अंदर से ढक्कन निकलता है।\nऊपर बने उभार सिर्फ़ सजावट नहीं हैं। चिकना लोहा बारिश में फिसलन भरा हो जाता है। ये उभार टायर और जूते को पकड़ देते हैं।\nअब एक चौंकाने वाली बात। न्यूयॉर्क की सड़कों के कई ढक्कन भारत में बने हैं। उनमें से कई हावड़ा की भट्ठियों से निकले हैं। एक पुरानी रिपोर्ट के मुताबिक, वहाँ की बिजली कंपनी अपने करीब एक चौथाई ढक्कन भारत से ख़रीदती थी।\nऔर यहाँ गोल आकार पैसे भी बचाता है। बराबर चौड़ाई के चौकोर ढक्कन से गोल ढक्कन में करीब इक्कीस प्रतिशत कम जगह घिरती है। मोटाई वही रहे, तो लोहा भी उतना ही कम।\nफिर भी ढक्कन इतना भारी क्यों रखा जाता है?\n\nनब्बे किलो का पहरेदार\n\nन्यूयॉर्क का एक आम ढक्कन करीब नब्बे से एक सौ छत्तीस किलो का होता है। हल्का ढक्कन गाड़ियों के झटके से उछल सकता है। भारी ढक्कन अपने वज़न से ही बैठा रहता है।\nलेकिन वज़न से बड़ी बात है मज़बूती। यूरोप के नियम में मुख्य सड़क के ढक्कन को चार सौ किलोन्यूटन का दबाव सहना पड़ता है। यह करीब चालीस टन का भार है। समझिए, डेढ़ टन वाली छब्बीस कारें, एक ढक्कन पर!\nइतना भार एक प्लेट कैसे सहे? कई ढक्कनों को पलटिए, तो नीचे लोहे की पसलियाँ दिखेंगी। प्लेट कम मोटी, पर पसलियाँ उसे मुड़ने नहीं देतीं।\nअब इसे हटाना हो तो? गोल ढक्कन को किनारे पर खड़ा करके पहिए की तरह लुढ़काया जा सकता है। और वापस रखते समय कोना मिलाने की ज़रूरत नहीं। किसी भी तरफ़ घुमाकर रखो, बैठ जाएगा।\nइतना सब ठीक है, तो हमारे शहरों में ढक्कन ग़ायब क्यों हो जाते हैं?\n\nढक्कन का चोर\n\nक्योंकि लोहा बिकता है। अकेले मुंबई में दो हज़ार बाईस में आठ सौ छत्तीस ढक्कन चोरी हुए। अगले साल, सात सौ इक्यानवे।\nएक रिपोर्ट के मुताबिक, चोर को एक ढक्कन के करीब एक हज़ार से बारह सौ रुपये मिलते हैं। पर शहर को उसकी क़ीमत किसी की जान से चुकानी पड़ सकत��� है। सड़क पर पानी भरा हो, तो खुला मैनहोल दिखता ही नहीं।\nतो इंजीनियरों ने क्या किया? कुछ जगह ढक्कन का मटीरियल ही बदल दिया। मुंबई के पास मीरा भायंदर में फ़ाइबर और प्लास्टिक वाले ढक्कन लगाए गए। कबाड़ में उनका दाम नहीं मिलता, तो चोर उन्हें क्यों ले जाए?\nमुंबई में कई ढक्कनों के नीचे जाली भी लगी। ढक्कन चला जाए, तब भी जाली इंसान को रोक ले।\n\nतो आख़िर गोल क्यों\n\nअब ब्रिटेन वाला सवाल। वहाँ चौकोर ढक्कन क्यों चलते हैं?\nक्योंकि गिरने का ख़तरा दूसरे तरीक़ों से भी कम हो सकता है। ढक्कन को कब्ज़े से बाँध दो। या उसे ऐसे टुकड़ों में बनाओ जो छेद से निकल न सकें। चौकोर ग़लत नहीं है। बस उसे सुरक्षित बनाने के लिए अलग से इंतज़ाम करना पड़ता है।\nऔर यही है असली जवाब। ढक्कन गोल होने की कोई एक वजह नहीं है। गोल आकार पाँच काम एक साथ कर देता है, बिना किसी अतिरिक्त पुर्ज़े के। वह छेद में गिरता नहीं। गोल कुएँ पर ठीक बैठता है। लोहा कम लेता है। लुढ़क जाता है। और किसी भी तरफ़ से फ़िट हो जाता है।\nअच्छा डिज़ाइन वह नहीं जो सिर्फ़ एक सवाल का जवाब दे। अच्छा डिज़ाइन वह है जो पाँच सवाल पूछे जाने से पहले ही ख़त्म कर दे।\nअगली बार सड़क पर ढक्कन दिखे, तो एक पल रुककर देखिए। आपके शहर में वह गोल है या चौकोर? कमेंट में लिखिए।\nऔर अगली कहानी में: एक जहाज़, जिसे समुद्र से छब्बीस मीटर ऊपर चढ़ना है। बिना किसी क्रेन के। कैसे?",
+ "categoryName": "Education",
+ "artAt": "2026-12-25T13:24:03.308Z"
+}

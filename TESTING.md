@@ -12,6 +12,7 @@
 - Posting 11 of 11, schedule 12 of 12, clean-up 2 of 2.
 - **Full video on GitHub:** 10:25, 1080p, 78 scenes, free Hindi voice, 12 parts. About 20 minutes in all. All 12 self-checks passed, then looked at by eye. 3 clips made.
 - Real web research for channel ideas: 5 ideas with sources.
+- One real channel kit written by Claude (Kaise Bana?): 5 names, 20 titles, a full sample script, profile picture and banners. Handles could not be confirmed yet.
 
 ## Not tested, because they need the owner's logins or keys
-Real YouTube, Instagram and Facebook login and upload · ElevenLabs voice inside this repo · Claude runs on GitHub (research, kit, script, chat) · real numbers from a real channel · a real channel kit written by Claude.
+Real YouTube, Instagram and Facebook login and upload · ElevenLabs voice inside this repo · Claude runs on GitHub (research, kit, script, chat) · real numbers from a real channel.
