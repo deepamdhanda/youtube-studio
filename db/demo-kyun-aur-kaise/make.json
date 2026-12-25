@@ -47,7 +47,51 @@
    "topic": "Pul ke khambe paani ke andar kaise bante hain?",
    "attempt": 1,
    "state": "running",
-   "why": "the queue was short"
+   "why": "the queue was short",
+   "claude": [
+    {
+     "at": "2026-12-25T13:57:40.979Z",
+     "minutes": 6.6,
+     "turns": 77,
+     "tokens": 2189244,
+     "outputTokens": 53283,
+     "costUsd": 1.5021319,
+     "rateLimit": {
+      "status": "allowed",
+      "resetsAt": 1798223400,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+       "five_hour": {
+        "utilization": 0.09,
+        "resetsAt": 1798223400,
+        "status": "allowed"
+       },
+       "seven_day": {
+        "utilization": 0.07,
+        "resetsAt": 1798722000,
+        "status": "allowed"
+       }
+      },
+      "usageScopes": {
+       "others": {}
+      }
+     }
+    }
+   ],
+   "title": "पुल के खंभे पानी के अंदर कैसे बनते हैं?",
+   "script": {
+    "minutes": 8.8,
+    "scenes": 78,
+    "types": 16,
+    "share3d": 51,
+    "characters": 6773,
+    "chapters": 7,
+    "sources": 14,
+    "claims": 50
+   }
   }
  ]
 }

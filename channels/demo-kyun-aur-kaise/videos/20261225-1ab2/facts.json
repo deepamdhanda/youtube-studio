@@ -1,0 +1,309 @@
+{
+ "at": "2026-12-25T13:57:42.515Z",
+ "found": 50,
+ "unchecked": 0,
+ "wrong": 0,
+ "claims": [
+  {
+   "text": "A cofferdam is an enclosure in water that can be pumped out",
+   "source": "coffer",
+   "find": "an enclosure built within a body of water to allow the enclosed area to be pumped out",
+   "state": "found"
+  },
+  {
+   "text": "Sheet piles make cofferdams",
+   "source": "coffer",
+   "find": "interlocking steel sheet piles",
+   "state": "found"
+  },
+  {
+   "text": "Hydraulic cement sets by chemical reaction with water",
+   "source": "cement",
+   "find": "chemical reaction between the dry ingredients and water",
+   "state": "found"
+  },
+  {
+   "text": "It can set under water",
+   "source": "cement",
+   "find": "setting in wet conditions or under water",
+   "state": "found"
+  },
+  {
+   "text": "Romans used volcanic ash and lime; Vitruvius wrote that it set hard underwater",
+   "source": "cement",
+   "find": "set hard underwater",
+   "state": "found"
+  },
+  {
+   "text": "A tremie is a watertight pipe, about 250 mm",
+   "source": "tremie",
+   "find": "A tremie is a watertight pipe, usually of about 250",
+   "state": "found"
+  },
+  {
+   "text": "Its lower end stays buried in fresh concrete",
+   "source": "tremie",
+   "find": "The lower end of the pipe is kept immersed in fresh concrete",
+   "state": "found"
+  },
+  {
+   "text": "The cutting edge is the lowest part of the well",
+   "source": "well",
+   "find": "The lowermost portion of the well curb the cutting edge",
+   "state": "found"
+  },
+  {
+   "text": "The well is sunk by digging soil from inside",
+   "source": "well",
+   "find": "The well is sunk by excavating soil from within the well",
+   "state": "found"
+  },
+  {
+   "text": "Another segment is added on top as it goes down",
+   "source": "well",
+   "find": "another segment is added to it",
+   "state": "found"
+  },
+  {
+   "text": "The steining gives weight for sinking",
+   "source": "well",
+   "find": "provides weight for sinking",
+   "state": "found"
+  },
+  {
+   "text": "The base of the well is plugged with concrete",
+   "source": "well",
+   "find": "the base of well is plugged with concrete",
+   "state": "found"
+  },
+  {
+   "text": "A caisson is sunk by its own weight, ballast or jacks",
+   "source": "caisson",
+   "find": "A caisson is sunk by self-weight",
+   "state": "found"
+  },
+  {
+   "text": "Bogibeel has 42 double D wells",
+   "source": "bogi1",
+   "find": "42 double D-shaped wells",
+   "state": "found"
+  },
+  {
+   "text": "Bogibeel foundation is 58.6 metres deep",
+   "source": "bogi1",
+   "find": "58.6 metres deep",
+   "state": "found"
+  },
+  {
+   "text": "Bogibeel bridge is 4.94 km",
+   "source": "bogi1",
+   "find": "4.94 km Bogibeel bridge",
+   "state": "found"
+  },
+  {
+   "text": "Rain and floods limited the working time",
+   "source": "bogi1",
+   "find": "frequent floods restricted the construction work period",
+   "state": "found"
+  },
+  {
+   "text": "Bogibeel wells are 16.2 m by 10.5 m",
+   "source": "bogi2",
+   "find": "16.2 m x 10.5 m",
+   "state": "found"
+  },
+  {
+   "text": "Tilt and shift are the major challenge",
+   "source": "narmada",
+   "find": "The major challenge associated with well foundation structures",
+   "state": "found"
+  },
+  {
+   "text": "Tides, river flow and soil cause it",
+   "source": "narmada",
+   "find": "tidal waves, high river flow",
+   "state": "found"
+  },
+  {
+   "text": "Narmada deepest well 77.11 m",
+   "source": "narmada",
+   "find": "77.11",
+   "state": "found"
+  },
+  {
+   "text": "Some Narmada wells are deeper than the Qutub Minar is tall",
+   "source": "narmada",
+   "find": "surpass the inverted height of the Qutub Minar",
+   "state": "found"
+  },
+  {
+   "text": "Howrah: the ground yielded and the mass plunged two feet",
+   "source": "howrah",
+   "find": "the ground below it yielded, and the entire mass plunged two feet, shaking the ground",
+   "state": "found"
+  },
+  {
+   "text": "A seismograph at Kidderpore registered it as an earthquake",
+   "source": "howrah",
+   "find": "seismograph at Kidderpore registered it as an earthquake",
+   "state": "found"
+  },
+  {
+   "text": "Howrah caissons went to stiff yellow clay 26.5 m down",
+   "source": "howrah",
+   "find": "to a stiff yellow clay 26.5 m below ground level",
+   "state": "found"
+  },
+  {
+   "text": "Anchors, cannons and East India Company coins came up",
+   "source": "howrah",
+   "find": "coins dating back to the East India Company",
+   "state": "found"
+  },
+  {
+   "text": "Pneumatic caissons are bottomless boxes filled with compressed air",
+   "source": "caisson",
+   "find": "are bottomless boxes sealed at the top and filled with compressed air to keep water and mud out",
+   "state": "found"
+  },
+  {
+   "text": "Workers were called sandhogs",
+   "source": "caisson",
+   "find": "called sandhogs in American English",
+   "state": "found"
+  },
+  {
+   "text": "Decompression sickness is dissolved gas coming out as bubbles",
+   "source": "dcs",
+   "find": "dissolved gases emerging from solution as bubbles",
+   "state": "found"
+  },
+  {
+   "text": "It was called caisson disease",
+   "source": "dcs",
+   "find": "caisson disease",
+   "state": "found"
+  },
+  {
+   "text": "Brooklyn doctor treated 110 cases, three workers died",
+   "source": "brooklyn",
+   "find": "110 cases of decompression sickness, while three workers died",
+   "state": "found"
+  },
+  {
+   "text": "Washington Roebling was paralysed by caisson disease",
+   "source": "brooklyn",
+   "find": "suffered a paralyzing injury as a result of caisson disease",
+   "state": "found"
+  },
+  {
+   "text": "Manhattan caisson reached 78.5 feet",
+   "source": "brooklyn",
+   "find": "reached a depth of 78.5 feet",
+   "state": "found"
+  },
+  {
+   "text": "Roebling halted because of decompression sickness risk",
+   "source": "brooklyn",
+   "find": "halted construction due to the increased risk of decompression sickness",
+   "state": "found"
+  },
+  {
+   "text": "He judged the sandy subsoil, 30 feet above bedrock, firm enough",
+   "source": "brooklyn",
+   "find": "to be sufficiently firm",
+   "state": "found"
+  },
+  {
+   "text": "Bedrock lay 30 feet lower",
+   "source": "brooklyn",
+   "find": "30 feet (9.1 m) beneath",
+   "state": "found"
+  },
+  {
+   "text": "The bridge opened in 1883",
+   "source": "brooklyn",
+   "find": "opened for use on May 24, 1883",
+   "state": "found"
+  },
+  {
+   "text": "Scour removes sand and gravel from around piers",
+   "source": "scour",
+   "find": "the removal of sediment such as sand and gravel from around bridge abutments or piers",
+   "state": "found"
+  },
+  {
+   "text": "Scour is the most common cause of highway bridge failure in the US",
+   "source": "scour",
+   "find": "the most common cause of highway bridge failure in the US",
+   "state": "found"
+  },
+  {
+   "text": "Schoharie Creek bridge fell on 5 April 1987",
+   "source": "schoharie",
+   "find": "April 5, 1987",
+   "state": "found"
+  },
+  {
+   "text": "Ten people died",
+   "source": "schoharie",
+   "find": "The collapse killed ten people",
+   "state": "found"
+  },
+  {
+   "text": "Scour under pier three",
+   "source": "schoharie",
+   "find": "extensive scour under pier three",
+   "state": "found"
+  },
+  {
+   "text": "Riprap protection and inspection were inadequate",
+   "source": "schoharie",
+   "find": "inspection, and maintenance were determined to have been inadequate",
+   "state": "found"
+  },
+  {
+   "text": "The sharp upstream edge of a pier is called a cutwater",
+   "source": "pier",
+   "find": "sharpened upstream edge sometimes called a cutwater",
+   "state": "found"
+  },
+  {
+   "text": "A cofferdam is usually dismantled afterwards",
+   "source": "coffer",
+   "find": "dismantled",
+   "state": "found"
+  },
+  {
+   "text": "Water can make the base of a caisson pipe or boil",
+   "source": "caisson",
+   "find": "boil",
+   "state": "found"
+  },
+  {
+   "text": "The well gets sand filling above the bottom plug",
+   "source": "well",
+   "find": "Sand filling",
+   "state": "found"
+  },
+  {
+   "text": "Narmada tilt and shift were handled with the jack-down method",
+   "source": "narmada",
+   "find": "Jack-Down",
+   "state": "found"
+  },
+  {
+   "text": "Roebling followed the work through a telescope",
+   "source": "brooklyn",
+   "find": "telescope",
+   "state": "found"
+  },
+  {
+   "text": "Emily Roebling carried his instructions to the site",
+   "source": "brooklyn",
+   "find": "Emily",
+   "state": "found"
+  }
+ ],
+ "bad": []
+}

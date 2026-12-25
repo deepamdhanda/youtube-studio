@@ -1,0 +1,423 @@
+{
+"lang": "hi", "minutes": 9, "mood": "curious",
+"topic": "Pul ke khambe paani ke andar kaise bante hain",
+"idea": "Pul ke khambe paani ke andar kaise bante hain?",
+"titles": [
+ "पुल के खंभे पानी के अंदर कैसे बनते हैं?",
+ "नदी के बीच खंभा: पहले एक खोखला कुआँ धँसाते हैं",
+ "मशहूर पुल का टावर चट्टान पर नहीं, रेत पर खड़ा है"
+],
+"bestTitle": 0,
+"titleWhy": "It is the exact question people type and wonder about on a train; the thumbnail adds the other half, the hollow well under the river.",
+"description": "पुल के खंभे पानी के अंदर कैसे बनते हैं? नदी तो रुकती नहीं, फिर गहरे पानी के नीचे नींव कौन और कैसे डालता है?\n\nइस वीडियो में देखिए: कॉफ़रडैम से पानी हटाना, पानी के अंदर कंक्रीट कैसे पक्का होता है, अपने ही वज़न से धँसने वाला वेल फ़ाउंडेशन, टेढ़े होते कुएँ, नदी के नीचे हवा के दबाव वाले कमरे में काम करते मज़दूर, और वह दुश्मन जो खंभे के नीचे से रेत चुरा लेता है।\n\nअगली बार ट्रेन किसी पुल से गुज़रे, तो आपको पता होगा कि नीचे क्या छुपा है।",
+"tags": ["pul ke khambe kaise bante hain", "bridge pillar in water", "well foundation hindi", "cofferdam", "caisson", "bridge construction hindi", "underwater concrete", "bogibeel bridge", "howrah bridge foundation", "brooklyn bridge hindi", "bridge scour", "civil engineering hindi", "science in hindi", "pul kaise banta hai"],
+"thumbs": [
+ {"text": "नीचे *कुआँ*?", "tag": "पुल", "layout": "left", "color": "#ffc93c", "scene": {"place": "studio", "time": "day", "things": [
+  {"kind": "box", "size": [12, 6, 0.3], "at": [0, 0, -2.5], "color": "#1f7fb4"},
+  {"kind": "box", "size": [3.6, 3.5, 2.5], "at": [-4.2, 0, 0], "color": "#d9a860"},
+  {"kind": "box", "size": [3.6, 3.5, 2.5], "at": [4.2, 0, 0], "color": "#d9a860"},
+  {"kind": "box", "size": [0.8, 4.2, 2.5], "at": [-1.8, 0, 0], "color": "#e9ecef"},
+  {"kind": "box", "size": [0.8, 4.2, 2.5], "at": [1.8, 0, 0], "color": "#e9ecef"},
+  {"kind": "box", "size": [4.6, 0.8, 2.6], "at": [0, 4.2, 0], "color": "#c9ced6"},
+  {"kind": "cylinder", "size": [0.9, 3.5, 0.9], "at": [0, 5, 0], "color": "#c9ced6"},
+  {"kind": "box", "size": [11, 0.6, 2], "at": [0, 8.5, 0], "color": "#c8553d"}
+ ], "camera": {"yaw": 14, "pitch": 8, "zoom": 1.1}}},
+ {"text": "*टेढ़ा* हो गया!", "layout": "right", "color": "#ff6b5e", "scene": {"place": "sea", "time": "storm", "things": [
+  {"kind": "cylinder", "size": [2.2, 7, 2.2], "at": [0, 0, 0], "rot": [0, 0, 16], "color": "#d5d9e0"},
+  {"kind": "ring", "size": [2.3, 0.25], "at": [-1.9, 6.5, 0], "rot": [90, 16, 0], "color": "#ffc93c"},
+  {"kind": "worker", "at": [5, 0.3, 1], "s": 1.3}
+ ], "camera": {"yaw": 10, "pitch": 10, "zoom": 1.2}}},
+ {"text": "*रेत* पर पुल?", "layout": "top", "color": "#ffc93c", "scene": {"place": "studio", "time": "day", "things": [
+  {"kind": "box", "size": [12, 2, 4], "at": [0, 0, 0], "color": "#e3b778"},
+  {"kind": "box", "size": [4, 6, 2.4], "at": [0, 2, 0], "color": "#a9774f"},
+  {"kind": "box", "size": [1, 2.6, 0.2], "at": [-0.9, 3.4, 1.25], "color": "#1b2340"},
+  {"kind": "box", "size": [1, 2.6, 0.2], "at": [0.9, 3.4, 1.25], "color": "#1b2340"}
+ ], "camera": {"yaw": 18, "pitch": 9, "zoom": 1.15}}}
+],
+"bestThumb": 0,
+"sources": [
+ {"id": "coffer", "title": "Cofferdam (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Cofferdam"},
+ {"id": "caisson", "title": "Caisson, engineering (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Caisson_(engineering)"},
+ {"id": "tremie", "title": "Tremie (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tremie"},
+ {"id": "cement", "title": "Hydraulic cement (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Hydraulic_cement"},
+ {"id": "well", "title": "Well foundation (Sudhanshu Civil)", "url": "https://www.sudhanshucivil.com/post/well-foundation"},
+ {"id": "bogi1", "title": "Bridging the Brahmaputra (Indian Infrastructure)", "url": "https://indianinfrastructure.com/2019/01/01/bridging-the-brahmaputra/"},
+ {"id": "bogi2", "title": "Bogibeel Bridge (The Constructor)", "url": "https://theconstructor.org/structures/bridges/bogibeel-bridge/81748/"},
+ {"id": "narmada", "title": "Narmada bridge well foundations (DeshGujarat)", "url": "https://deshgujarat.com/2024/08/24/bullet-train-project-19-well-foundations-out-of-25-completed-for-narmada-river-bridge-in-gujarat"},
+ {"id": "howrah", "title": "Howrah Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Howrah_Bridge"},
+ {"id": "brooklyn", "title": "Brooklyn Bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Brooklyn_Bridge"},
+ {"id": "dcs", "title": "Decompression sickness (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Decompression_sickness"},
+ {"id": "scour", "title": "Bridge scour (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Bridge_scour"},
+ {"id": "schoharie", "title": "Schoharie Creek Bridge collapse (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Schoharie_Creek_Bridge_collapse"},
+ {"id": "pier", "title": "Pier, bridge (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Pier_(bridge)"}
+],
+"claims": [
+ {"text": "A cofferdam is an enclosure in water that can be pumped out", "source": "coffer", "find": "an enclosure built within a body of water to allow the enclosed area to be pumped out"},
+ {"text": "Sheet piles make cofferdams", "source": "coffer", "find": "interlocking steel sheet piles"},
+ {"text": "Hydraulic cement sets by chemical reaction with water", "source": "cement", "find": "chemical reaction between the dry ingredients and water"},
+ {"text": "It can set under water", "source": "cement", "find": "setting in wet conditions or under water"},
+ {"text": "Romans used volcanic ash and lime; Vitruvius wrote that it set hard underwater", "source": "cement", "find": "set hard underwater"},
+ {"text": "A tremie is a watertight pipe, about 250 mm", "source": "tremie", "find": "A tremie is a watertight pipe, usually of about 250"},
+ {"text": "Its lower end stays buried in fresh concrete", "source": "tremie", "find": "The lower end of the pipe is kept immersed in fresh concrete"},
+ {"text": "The cutting edge is the lowest part of the well", "source": "well", "find": "The lowermost portion of the well curb the cutting edge"},
+ {"text": "The well is sunk by digging soil from inside", "source": "well", "find": "The well is sunk by excavating soil from within the well"},
+ {"text": "Another segment is added on top as it goes down", "source": "well", "find": "another segment is added to it"},
+ {"text": "The steining gives weight for sinking", "source": "well", "find": "provides weight for sinking"},
+ {"text": "The base of the well is plugged with concrete", "source": "well", "find": "the base of well is plugged with concrete"},
+ {"text": "A caisson is sunk by its own weight, ballast or jacks", "source": "caisson", "find": "A caisson is sunk by self-weight"},
+ {"text": "Bogibeel has 42 double D wells", "source": "bogi1", "find": "42 double D-shaped wells"},
+ {"text": "Bogibeel foundation is 58.6 metres deep", "source": "bogi1", "find": "58.6 metres deep"},
+ {"text": "Bogibeel bridge is 4.94 km", "source": "bogi1", "find": "4.94 km Bogibeel bridge"},
+ {"text": "Rain and floods limited the working time", "source": "bogi1", "find": "frequent floods restricted the construction work period"},
+ {"text": "Bogibeel wells are 16.2 m by 10.5 m", "source": "bogi2", "find": "16.2 m x 10.5 m"},
+ {"text": "Tilt and shift are the major challenge", "source": "narmada", "find": "The major challenge associated with well foundation structures"},
+ {"text": "Tides, river flow and soil cause it", "source": "narmada", "find": "tidal waves, high river flow"},
+ {"text": "Narmada deepest well 77.11 m", "source": "narmada", "find": "77.11"},
+ {"text": "Some Narmada wells are deeper than the Qutub Minar is tall", "source": "narmada", "find": "surpass the inverted height of the Qutub Minar"},
+ {"text": "Howrah: the ground yielded and the mass plunged two feet", "source": "howrah", "find": "the ground below it yielded, and the entire mass plunged two feet, shaking the ground"},
+ {"text": "A seismograph at Kidderpore registered it as an earthquake", "source": "howrah", "find": "seismograph at Kidderpore registered it as an earthquake"},
+ {"text": "Howrah caissons went to stiff yellow clay 26.5 m down", "source": "howrah", "find": "to a stiff yellow clay 26.5 m below ground level"},
+ {"text": "Anchors, cannons and East India Company coins came up", "source": "howrah", "find": "coins dating back to the East India Company"},
+ {"text": "Pneumatic caissons are bottomless boxes filled with compressed air", "source": "caisson", "find": "are bottomless boxes sealed at the top and filled with compressed air to keep water and mud out"},
+ {"text": "Workers were called sandhogs", "source": "caisson", "find": "called sandhogs in American English"},
+ {"text": "Decompression sickness is dissolved gas coming out as bubbles", "source": "dcs", "find": "dissolved gases emerging from solution as bubbles"},
+ {"text": "It was called caisson disease", "source": "dcs", "find": "caisson disease"},
+ {"text": "Brooklyn doctor treated 110 cases, three workers died", "source": "brooklyn", "find": "110 cases of decompression sickness, while three workers died"},
+ {"text": "Washington Roebling was paralysed by caisson disease", "source": "brooklyn", "find": "suffered a paralyzing injury as a result of caisson disease"},
+ {"text": "Manhattan caisson reached 78.5 feet", "source": "brooklyn", "find": "reached a depth of 78.5 feet"},
+ {"text": "Roebling halted because of decompression sickness risk", "source": "brooklyn", "find": "halted construction due to the increased risk of decompression sickness"},
+ {"text": "He judged the sandy subsoil, 30 feet above bedrock, firm enough", "source": "brooklyn", "find": "to be sufficiently firm"},
+ {"text": "Bedrock lay 30 feet lower", "source": "brooklyn", "find": "30 feet (9.1 m) beneath"},
+ {"text": "The bridge opened in 1883", "source": "brooklyn", "find": "opened for use on May 24, 1883"},
+ {"text": "Scour removes sand and gravel from around piers", "source": "scour", "find": "the removal of sediment such as sand and gravel from around bridge abutments or piers"},
+ {"text": "Scour is the most common cause of highway bridge failure in the US", "source": "scour", "find": "the most common cause of highway bridge failure in the US"},
+ {"text": "Schoharie Creek bridge fell on 5 April 1987", "source": "schoharie", "find": "April 5, 1987"},
+ {"text": "Ten people died", "source": "schoharie", "find": "The collapse killed ten people"},
+ {"text": "Scour under pier three", "source": "schoharie", "find": "extensive scour under pier three"},
+ {"text": "Riprap protection and inspection were inadequate", "source": "schoharie", "find": "inspection, and maintenance were determined to have been inadequate"},
+ {"text": "The sharp upstream edge of a pier is called a cutwater", "source": "pier", "find": "sharpened upstream edge sometimes called a cutwater"},
+ {"text": "A cofferdam is usually dismantled afterwards", "source": "coffer", "find": "dismantled"},
+ {"text": "Water can make the base of a caisson pipe or boil", "source": "caisson", "find": "boil"},
+ {"text": "The well gets sand filling above the bottom plug", "source": "well", "find": "Sand filling"},
+ {"text": "Narmada tilt and shift were handled with the jack-down method", "source": "narmada", "find": "Jack-Down"},
+ {"text": "Roebling followed the work through a telescope", "source": "brooklyn", "find": "telescope"},
+ {"text": "Emily Roebling carried his instructions to the site", "source": "brooklyn", "find": "Emily"}],
+"clips": [
+ {"from": "q-concrete", "to": "tremie-buried", "title": "पानी के अंदर कंक्रीट सूखता कैसे है?", "caption": "सूखता ही नहीं, और फिर भी पक्का हो जाता है।"},
+ {"from": "how-night", "to": "how-finds", "title": "जिस रात हावड़ा पुल ने भूकंप कर दिया", "caption": "नींव धँसाते वक़्त ज़मीन ने जवाब दे दिया।"},
+ {"from": "br-deeper", "to": "br-stands", "title": "यह मशहूर पुल रेत पर खड़ा है", "caption": "इंजीनियर ने चट्टान से पहले ही खुदाई रोक दी।"}
+],
+"scenes": [
+{"id": "open", "chapter": "पानी के नीचे क्या है", "say": "एक बहुत मशहूर पुल का भारी-भरकम टावर चट्टान पर नहीं, रेत पर खड़ा है।", "visual": {"type": "3d", "place": "studio", "headline": "चट्टान नहीं, *रेत*", "things": [
+ {"kind": "box", "size": [16, 7, 0.3], "at": [0, 0, -3], "color": "#1f7fb4"},
+ {"kind": "box", "size": [16, 1, 4], "at": [0, 0, 0], "color": "#59616e", "label": "Chattaan", "cue": "चट्टान"},
+ {"kind": "box", "size": [16, 2.4, 4], "at": [0, 1, 0], "color": "#e3b778", "label": "Ret", "cue": "रेत"},
+ {"kind": "box", "size": [4, 9, 2.4], "at": [0, 11, 0], "color": "#a9774f", "move": {"to": [0, 3.4, 0], "cue": "मशहूर", "cue2": "चट्टान"}}
+], "camera": {"move": "push", "yaw": 14, "pitch": 8}}},
+{"id": "open-years", "say": "वह भी एक सौ चालीस साल से ज़्यादा से।", "visual": {"type": "photo", "search": ["Brooklyn Bridge tower East River", "Brooklyn Bridge"], "caption": "1883 se khada"}},
+{"id": "open-q", "say": "तो बहती नदी के बीच, पानी के कई मीटर नीचे, कोई खंभा बनाता कैसे है?", "visual": {"type": "3d", "place": "sea", "time": "morning", "headline": "Paani ke andar *kaise*?", "things": [
+ {"kind": "cylinder", "size": [1.4, 6, 1.4], "at": [-6, 0, 0], "color": "#c9ced6"},
+ {"kind": "cylinder", "size": [1.4, 6, 1.4], "at": [6, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [20, 0.8, 3], "at": [0, 6, 0], "color": "#c8553d"},
+ {"kind": "engine", "at": [-11, 6.8, 0], "ry": 90, "move": {"to": [9, 6.8, 0]}}
+], "camera": {"move": "orbit", "yaw": 30, "pitch": 12}}},
+{"id": "open-dry", "say": "मज़दूर साँस कैसे लेते हैं? गीली जगह पर सीमेंट जमता कैसे है? और नदी उसे बहा क्यों नहीं ले जाती?", "visual": {"type": "icons", "title": "Teen uljhan", "items": [{"icon": "🫁", "text": "Saans", "cue": "साँस"}, {"icon": "🧱", "text": "Cement", "cue": "सीमेंट"}, {"icon": "🌊", "text": "Bahav", "cue": "नदी"}]}},
+{"id": "open-well", "say": "जवाब का पहला टुकड़ा अजीब है। भारत के कई बड़े पुलों के नीचे, नदी में धँसे हुए खोखले कुएँ हैं।", "visual": {"type": "3d", "place": "studio", "headline": "Pul ke neeche *kuan*", "things": [
+ {"kind": "box", "size": [14, 8, 0.3], "at": [0, 0, -2.5], "color": "#1f7fb4"},
+ {"kind": "box", "size": [4, 4, 2.5], "at": [-4.4, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [4, 4, 2.5], "at": [4.4, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [0.8, 4.6, 2.5], "at": [-1.8, 0, 0], "color": "#e9ecef", "label": "Khokhla kuan", "cue": "खोखले"},
+ {"kind": "box", "size": [0.8, 4.6, 2.5], "at": [1.8, 0, 0], "color": "#e9ecef"},
+ {"kind": "box", "size": [4.6, 0.8, 2.6], "at": [0, 4.6, 0], "color": "#c9ced6"},
+ {"kind": "cylinder", "size": [0.9, 4, 0.9], "at": [0, 5.4, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [13, 0.6, 2], "at": [0, 9.4, 0], "color": "#c8553d"}
+], "camera": {"move": "rise", "yaw": 16, "pitch": 8}}},
+{"id": "open-promise", "say": "इस वीडियो के आख़िर तक आप जानेंगे कि रेत पर खड़ा पुल टिकता कैसे है, और उसका असली दुश्मन कौन है।", "visual": {"type": "headline", "text": "Asli *dushman* kaun?", "sub": "aakhir mein"}},
+
+{"id": "ch-coffer", "chapter": "पहला तरीका: पानी हटा दो", "say": "", "visual": {"type": "chapter", "title": "Paani hi hata do", "kicker": "Tareeka 1"}},
+{"id": "c-easy", "say": "सबसे सीधा ख्याल यही आता है। नदी को रोक दो, ज़मीन सुखा लो, फिर आराम से खंभा बनाओ।", "visual": {"type": "flow", "title": "Seedha plan?", "nodes": [{"icon": "🛑", "text": "Nadi roko", "cue": "रोक"}, {"icon": "☀️", "text": "Sukhao", "cue": "सुखा"}, {"icon": "🏗️", "text": "Banao", "cue": "बनाओ"}]}},
+{"id": "c-no", "say": "लेकिन गंगा या ब्रह्मपुत्र को कोई नल की तरह बंद नहीं कर सकता। पानी जाएगा कहाँ?", "visual": {"type": "3d", "place": "village", "time": "day", "things": [
+ {"kind": "water", "size": [30, 12], "at": [0, 0.2, 0]},
+ {"kind": "wall", "at": [0, 0, 0], "ry": 90, "s": 1.5, "cue": "बंद"},
+ {"kind": "house", "at": [-9, 0, -8]},
+ {"kind": "person", "at": [-3, 0, 8], "s": 1.5},
+ {"kind": "water", "size": [12, 8], "at": [-7, 0.2, 8], "cue": "जाएगा"}
+], "camera": {"move": "pull", "yaw": 35, "pitch": 28}}},
+{"id": "c-ring", "say": "तो चाल बदलो। पूरी नदी नहीं, सिर्फ़ उतनी जगह को घेरो, जहाँ खंभा खड़ा होना है।", "visual": {"type": "3d", "place": "sea", "headline": "Sirf *itni* jagah", "things": [
+ {"kind": "box", "size": [0.5, 2.4, 1], "at": [0, 0, 0], "color": "#8a94a6", "count": 36, "layout": "ring", "radius": 5, "over": 3, "cue": "घेरो"},
+ {"kind": "crate", "at": [10, 0, 0], "s": 2}
+], "camera": {"move": "orbit", "yaw": 20, "pitch": 38}}},
+{"id": "c-sheet", "say": "लोहे की चादरें एक दूसरे में फँसाकर नदी के तल में ठोक दी जाती हैं। एक गोल या चौकोर दीवार बन जाती है।", "visual": {"type": "3d", "place": "studio", "things": [
+ {"kind": "box", "size": [12, 1.5, 6], "at": [0, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [0.9, 5, 0.3], "at": [-3, 6, 0], "color": "#8a94a6", "move": {"to": [-3, 0.6, 0], "cue": "लोहे", "cue2": "फँसाकर"}},
+ {"kind": "box", "size": [0.9, 5, 0.3], "at": [-1.9, 7, 0], "color": "#aab3c0", "move": {"to": [-1.9, 0.6, 0], "cue": "एक दूसरे", "cue2": "तल"}},
+ {"kind": "box", "size": [0.9, 5, 0.3], "at": [-0.8, 8, 0], "color": "#8a94a6", "move": {"to": [-0.8, 0.6, 0], "cue": "नदी", "cue2": "ठोक"}},
+ {"kind": "box", "size": [0.9, 5, 0.3], "at": [0.3, 9, 0], "color": "#aab3c0", "move": {"to": [0.3, 0.6, 0], "cue": "तल", "cue2": "जाती"}},
+ {"kind": "box", "size": [0.9, 5, 0.3], "at": [1.4, 10, 0], "color": "#8a94a6", "move": {"to": [1.4, 0.6, 0], "cue": "ठोक", "cue2": "दीवार"}}
+], "camera": {"move": "push", "yaw": 30, "pitch": 14}}},
+{"id": "c-pump", "say": "फिर पंप अंदर का पानी बाहर फेंक देते हैं, और नदी के बीच में एक सूखा गड्ढा तैयार।", "visual": {"type": "3d", "place": "studio", "things": [
+ {"kind": "box", "size": [14, 1, 5], "at": [0, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [0.4, 5, 4], "at": [-2.8, 1, 0], "color": "#8a94a6"},
+ {"kind": "box", "size": [0.4, 5, 4], "at": [2.8, 1, 0], "color": "#8a94a6"},
+ {"kind": "box", "size": [4, 4, 4.2], "at": [-5.1, 1, 0], "color": "#1f7fb4"},
+ {"kind": "box", "size": [4, 4, 4.2], "at": [5.1, 1, 0], "color": "#1f7fb4"},
+ {"kind": "box", "size": [5, 4, 3.6], "at": [0, 1, 0], "color": "#2aa7c9", "move": {"to": [0, -3.2, 0], "cue": "पंप", "cue2": "बाहर"}},
+ {"kind": "worker", "at": [0, 1, 0], "s": 1.4, "cue": "सूखा"}
+], "camera": {"move": "static", "yaw": 8, "pitch": 18}}},
+{"id": "c-name", "say": "इसे कॉफ़रडैम कहते हैं। काम पूरा होने पर यह घेरा आम तौर पर निकाल लिया जाता है।", "visual": {"type": "photo", "search": ["cofferdam bridge pier construction", "cofferdam"], "caption": "Cofferdam"}},
+{"id": "c-limit", "say": "उथले पानी में यह शानदार है। पर पानी जितना गहरा, दीवार पर उतना ज़्यादा दबाव।", "visual": {"type": "compare", "title": "Cofferdam kab?", "left": {"title": "Uthla paani", "points": ["Kam dabaav", "Badhiya tareeka"], "cue": "उथले"}, "right": {"title": "Gehra paani", "points": ["Zyada dabaav", "Mushkil badhti"], "cue": "गहरा"}}},
+{"id": "c-sand", "say": "और नीचे अगर ढीली रेत हो, तो पानी दीवार के नीचे से रिसकर वापस अंदर घुस सकता है।", "visual": {"type": "3d", "place": "studio", "headline": "Neeche se *risav*", "things": [
+ {"kind": "box", "size": [12, 3, 4], "at": [0, 0, 0], "color": "#e3b778"},
+ {"kind": "box", "size": [0.4, 4, 4.2], "at": [0, 2, 0], "color": "#8a94a6"},
+ {"kind": "box", "size": [5.5, 3.4, 3.8], "at": [-3.1, 3, 0], "color": "#1f7fb4"},
+ {"kind": "sphere", "size": [0.35], "at": [-2, 2.2, 2.3], "color": "#4cc9f0", "move": {"to": [2, 3.3, 2.3], "arc": -2.4, "cue": "रिसकर", "cue2": "घुस"}},
+ {"kind": "box", "size": [3, 0.5, 3], "at": [2.5, 2.6, 0], "color": "#4cc9f0", "move": {"to": [2.5, 3.6, 0], "cue": "वापस", "cue2": "सकता"}}
+], "camera": {"move": "push", "yaw": 6, "pitch": 10}}},
+{"id": "c-turn", "say": "तो एक उल्टा सवाल पूछिए। अगर पानी हटाना ही न पड़े, और सीधे पानी के अंदर कंक्रीट डाल दें तो?", "visual": {"type": "headline", "text": "Paani hataye *bina*?", "sub": "seedha andar daal do"}},
+
+{"id": "q-concrete", "chapter": "पानी के अंदर कंक्रीट", "say": "आपको क्या लगता है, पानी में डूबा हुआ गीला कंक्रीट आगे क्या करेगा?", "pause": 1.2, "visual": {"type": "question", "text": "Paani ke andar concrete?", "options": ["Ghul jayega", "Sookhne tak geela rahega", "Pathar ban jayega"], "answer": 2}},
+{"id": "q-myth", "say": "हम सोचते हैं कि सीमेंट सूखकर पक्का होता है। असल में वह पानी के साथ रासायनिक क्रिया करके पक्का होता है।", "visual": {"type": "myth", "mythLabel": "Lagta hai", "factLabel": "Asal mein", "myth": "Sookhkar pakka", "fact": "Paani se *reaction*", "cue": "असल में"}},
+{"id": "q-roti", "say": "जैसे आटे की लोई में पानी गायब नहीं होता, वैसे ही यहाँ पानी अंदर ही बँध जाता है।", "visual": {"type": "equation", "title": "Jadu nahi, reaction", "parts": [{"value": "Cement", "label": "powder"}, {"value": "Paani", "label": "saathi", "op": "+", "cue": "पानी गायब"}], "result": "Pathar jaisa", "cue": "बँध"}},
+{"id": "q-rome", "say": "यह नई खोज भी नहीं है। पुराने रोमन लोग ज्वालामुखी की राख और चूने से ऐसा गारा बनाते थे, जो पानी के अंदर जम जाता था।", "visual": {"type": "timeline", "title": "Purana raaz", "items": [{"when": "Purana Rome", "text": "Raakh + chuna", "cue": "रोमन"}, {"when": "Aaj", "text": "Hydraulic cement", "cue": "पानी के अंदर"}]}},
+{"id": "q-wash", "say": "पर एक पकड़ है। ऊपर से बाल्टी भर कंक्रीट गिराओ, तो रास्ते में ही पानी सीमेंट को धो ले जाएगा।", "visual": {"type": "3d", "place": "studio", "headline": "Seedha giraya to?", "things": [
+ {"kind": "box", "size": [10, 7, 0.3], "at": [0, 0, -2], "color": "#1f7fb4"},
+ {"kind": "box", "size": [10, 1, 3], "at": [0, 0, 0], "color": "#d9a860"},
+ {"kind": "cylinder", "size": [1, 1.4, 0.8], "at": [0, 7.5, 0], "color": "#ffc93c"},
+ {"kind": "sphere", "size": [0.18], "at": [0, 6.5, 0], "color": "#8d929c", "count": 60, "layout": "scatter", "spread": 2.5, "over": 2.5, "cue": "गिराओ", "move": {"to": [0, 1.2, 0], "cue": "गिराओ", "cue2": "जाएगा"}}
+], "camera": {"move": "static", "yaw": 8, "pitch": 8}}},
+{"id": "tremie-pipe", "say": "इसलिए एक पाइप उतारा जाता है, जिसे ट्रेमी कहते हैं। ऊपर कीप, और नीचे का मुँह तल के पास।", "visual": {"type": "3d", "place": "studio", "headline": "*Tremie* pipe", "things": [
+ {"kind": "box", "size": [10, 6, 0.3], "at": [0, 0, -2], "color": "#1f7fb4"},
+ {"kind": "box", "size": [10, 1, 3], "at": [0, 0, 0], "color": "#d9a860"},
+ {"kind": "group", "at": [0, 8, 0], "move": {"to": [0, 1.2, 0], "cue": "उतारा", "cue2": "पास"}, "parts": [
+  {"kind": "cylinder", "size": [0.3, 6, 0.3], "at": [0, 0, 0], "color": "#c9ced6"},
+  {"kind": "cylinder", "size": [1, 1.2, 0.3], "at": [0, 6, 0], "color": "#ffc93c"}
+ ]}
+], "camera": {"move": "push", "yaw": 12, "pitch": 8}}},
+{"id": "tremie-buried", "say": "पाइप का मुँह हमेशा ताज़े कंक्रीट में डूबा रहता है। नया माल अंदर से आता है, और पानी को ऊपर धकेलता जाता है।", "visual": {"type": "3d", "place": "studio", "caption": "Munh hamesha concrete ke andar", "things": [
+ {"kind": "box", "size": [0.4, 6, 3], "at": [-3.5, 0, 0], "color": "#8a94a6"},
+ {"kind": "box", "size": [0.4, 6, 3], "at": [3.5, 0, 0], "color": "#8a94a6"},
+ {"kind": "box", "size": [6.6, 6, 0.3], "at": [0, 0, -2], "color": "#1f7fb4"},
+ {"kind": "box", "size": [6.6, 3, 2.6], "at": [0, -2.8, 0], "color": "#9aa0aa", "move": {"to": [0, 0, 0], "cue": "नया", "cue2": "जाता"}},
+ {"kind": "cylinder", "size": [0.3, 6, 0.3], "at": [0, 0.4, 0.2], "color": "#e9ecef", "move": {"to": [0, 2.2, 0.2], "cue": "नया", "cue2": "जाता"}},
+ {"kind": "cylinder", "size": [0.9, 1, 0.3], "at": [0, 6.4, 0.2], "color": "#ffc93c", "move": {"to": [0, 8.2, 0.2], "cue": "नया", "cue2": "जाता"}}
+], "camera": {"move": "static", "yaw": 6, "pitch": 9}}},
+{"id": "tremie-but", "say": "लेकिन यहाँ सबसे बड़ी मुसीबत बाकी है। कंक्रीट बैठेगा किस पर? नदी का तल तो अक्सर नरम रेत और कीचड़ है।", "visual": {"type": "3d", "place": "studio", "things": [
+ {"kind": "box", "size": [12, 3, 4], "at": [0, 0, 0], "color": "#c9a873", "label": "Naram ret", "cue": "रेत"},
+ {"kind": "box", "size": [3, 3, 3], "at": [0, 7, 0], "color": "#9aa0aa", "move": {"to": [0, 1.2, 0], "cue": "बैठेगा", "cue2": "कीचड़"}}
+], "camera": {"move": "crane", "yaw": 24, "pitch": 14}}},
+{"id": "tremie-deep", "say": "भारी खंभे को मज़बूत परत चाहिए, और वह कई मंज़िल नीचे हो सकती है। वहाँ तक पहुँचें कैसे?", "visual": {"type": "headline", "text": "Mazboot parat *kahan*?", "sub": "kai manzil neeche"}},
+
+{"id": "ch-well", "chapter": "खोखला कुआँ", "say": "", "visual": {"type": "chapter", "title": "Kuan dhansao", "kicker": "Tareeka 3"}},
+{"id": "w-idea", "say": "भारत के बड़े पुलों में एक तरीका बहुत चलता है, वेल फ़ाउंडेशन। यानी कुएँ वाली नींव।", "visual": {"type": "headline", "text": "*Well* foundation", "sub": "kuen wali neev"}},
+{"id": "w-edge", "say": "सबसे पहले नीचे एक धारदार किनारा रखा जाता है, लोहे का कटिंग एज। यही मिट्टी को काटता हुआ उतरेगा।", "visual": {"type": "3d", "place": "studio", "headline": "Cutting edge", "things": [
+ {"kind": "box", "size": [10, 1, 7], "at": [0, -1, 0], "color": "#d9a860"},
+ {"kind": "ring", "size": [2.6, 0.22], "at": [0, 5, 0], "rot": [90, 0, 0], "color": "#59616e", "label": "Dhaardar kinara", "cue": "धारदार", "move": {"to": [0, 0.3, 0], "cue": "नीचे", "cue2": "रखा"}}
+], "camera": {"move": "push", "yaw": 20, "pitch": 30}}},
+{"id": "w-wall", "say": "उसके ऊपर कंक्रीट की मोटी गोल दीवार खड़ी होती है। अंदर से पूरी खोखली, बिल्कुल गाँव के कुएँ जैसी।", "visual": {"type": "3d", "place": "village", "things": [
+ {"kind": "box", "size": [1, 2.4, 1], "at": [0, 0, 0], "color": "#c9ced6", "count": 18, "layout": "ring", "radius": 3, "over": 2.5, "cue": "दीवार"},
+ {"kind": "ring", "size": [3, 0.25], "at": [0, 2.4, 0], "rot": [90, 0, 0], "color": "#8a94a6", "cue": "खोखली"},
+ {"kind": "person", "at": [5.5, 0, 2], "cue": "गाँव"}
+], "camera": {"move": "orbit", "yaw": 15, "pitch": 34}}},
+{"id": "w-q", "say": "अब बताइए, इतना भारी ढाँचा रेत के अंदर नीचे कैसे उतरेगा?", "pause": 1.2, "visual": {"type": "question", "text": "Kuan neeche kaise jayega?", "options": ["Bade hathaude se thokenge", "Beech ki mitti nikalenge", "Zameen ko pighlayenge"], "answer": 1}},
+{"id": "w-dig", "say": "क्रेन एक बड़ी पकड़ वाली बाल्टी अंदर डालती है, और कुएँ के बीच से मिट्टी निकालती रहती है।", "visual": {"type": "3d", "place": "studio", "things": [
+ {"kind": "box", "size": [3.5, 3, 3], "at": [-4.2, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [3.5, 3, 3], "at": [4.2, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [0.8, 5, 3], "at": [-2, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [0.8, 5, 3], "at": [2, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [3.2, 1.2, 2.8], "at": [0, 0, 0], "color": "#d9a860"},
+ {"kind": "beam", "from": [-6, 9, 0], "to": [0, 9, 0], "width": 0.3, "color": "#ffc93c"},
+ {"kind": "group", "at": [0, 6.5, 0], "move": {"to": [0, 1.3, 0], "cue": "अंदर", "cue2": "निकालती"}, "parts": [
+  {"kind": "cylinder", "size": [0.9, 0.9, 0.5], "at": [0, 0, 0], "color": "#e8615a"},
+  {"kind": "beam", "from": [0, 0.9, 0], "to": [0, 2.5, 0], "width": 0.1, "color": "#222833"}
+ ]}
+], "camera": {"move": "static", "yaw": 10, "pitch": 12}}},
+{"id": "w-sink", "say": "नीचे से सहारा हटता है, तो दीवार अपने ही भारी वज़न से धीरे-धीरे धँसने लगती है। कोई हथौड़ा नहीं।", "visual": {"type": "3d", "place": "studio", "headline": "Apne *wazan* se", "things": [
+ {"kind": "box", "size": [3.5, 4, 3], "at": [-4.2, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [3.5, 4, 3], "at": [4.2, 0, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [0.8, 4, 3], "at": [-2, 3.5, 0], "color": "#c9ced6", "move": {"to": [-2, 0.2, 0], "cue": "वज़न", "cue2": "लगती"}},
+ {"kind": "box", "size": [0.8, 4, 3], "at": [2, 3.5, 0], "color": "#c9ced6", "move": {"to": [2, 0.2, 0], "cue": "वज़न", "cue2": "लगती"}},
+ {"kind": "arrow", "dir": "down", "at": [0, 6, 0], "s": 1.6, "color": "#ffc93c", "cue": "वज़न"}
+], "camera": {"move": "push", "yaw": 8, "pitch": 9}}},
+{"id": "w-add", "say": "जैसे ही ऊपर का हिस्सा पानी के पास पहुँचता है, उस पर दीवार का अगला टुकड़ा चढ़ा देते हैं। फिर खुदाई, फिर धँसाव।", "visual": {"type": "3d", "place": "studio", "things": [
+ {"kind": "box", "size": [12, 1, 6], "at": [0, 0, 0], "color": "#d9a860"},
+ {"kind": "cylinder", "size": [2.5, 2, 2.5], "at": [0, 1, 0], "color": "#c9ced6"},
+ {"kind": "cylinder", "size": [2.5, 2, 2.5], "at": [0, 8, 0], "color": "#aab3c0", "label": "Agla tukda", "move": {"to": [0, 3, 0], "cue": "अगला", "cue2": "चढ़ा"}},
+ {"kind": "cylinder", "size": [2.5, 2, 2.5], "at": [0, 11, 0], "color": "#c9ced6", "cue": "फिर खुदाई", "move": {"to": [0, 5, 0], "cue": "फिर खुदाई", "cue2": "धँसाव"}}
+], "camera": {"move": "pull", "yaw": 30, "pitch": 16}}},
+{"id": "w-plug", "say": "मज़बूत परत मिल गई, तो तली में कंक्रीट का मोटा ढक्कन भर दिया जाता है। इसे बॉटम प्लग कहते हैं।", "visual": {"type": "3d", "place": "studio", "headline": "Bottom plug", "things": [
+ {"kind": "box", "size": [12, 1.5, 4], "at": [0, 0, 0], "color": "#59616e", "label": "Mazboot parat", "cue": "परत"},
+ {"kind": "box", "size": [0.8, 6, 3], "at": [-2.4, 1.5, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [0.8, 6, 3], "at": [2.4, 1.5, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [4, 1.6, 2.9], "at": [0, 9, 0], "color": "#8d929c", "move": {"to": [0, 1.5, 0], "cue": "ढक्कन", "cue2": "जाता"}}
+], "camera": {"move": "push", "yaw": 14, "pitch": 11}}},
+{"id": "w-stack", "say": "ऊपर रेत या पानी का भराव, फिर एक ढक्कन और, और उसी के सिर पर खड़ा होता है वह खंभा जो आपको दिखता है।", "visual": {"type": "steps", "title": "Neeche se upar", "items": [{"text": "Cutting edge", "icon": "🔪"}, {"text": "Kuan dhansao", "icon": "🕳️"}, {"text": "Bottom plug", "icon": "🧱"}, {"text": "Bharav aur dhakkan", "icon": "🪣", "cue": "भराव"}, {"text": "Khamba", "icon": "🏛️", "cue": "खंभा"}], "check": true}},
+{"id": "bogi-photo", "say": "असम का बोगीबील पुल याद रखिए। ब्रह्मपुत्र पर लगभग पाँच किलोमीटर लंबा, रेल और सड़क दोनों वाला।", "visual": {"type": "photo", "search": ["Bogibeel bridge", "Bogibeel Bridge Brahmaputra Assam"], "caption": "Bogibeel, Assam"}},
+{"id": "bogi-wells", "say": "इसके नीचे ऐसे बयालीस कुएँ हैं। हर एक का आकार अंग्रेज़ी के दो डी अक्षर जोड़ने जैसा।", "visual": {"type": "number", "value": 42, "label": "double-D kuen", "from": 0}},
+{"id": "bogi-deep", "say": "मुख्य नींव अट्ठावन मीटर से भी गहरी है। अंदाज़न उन्नीस मंज़िल की इमारत, पूरी की पूरी ज़मीन के अंदर।", "visual": {"type": "3d", "place": "studio", "headline": "58.6 metre", "things": [
+ {"kind": "box", "size": [3, 19, 3], "at": [-4, 0, 0], "color": "#c9ced6", "label": "Neev", "cue": "नींव"},
+ {"kind": "building", "at": [4, 0, 0], "s": 1.2, "label": "~19 manzil", "cue": "उन्नीस"}
+], "camera": {"move": "rise", "yaw": 16, "pitch": 6}}},
+{"id": "bogi-flood", "say": "और काम के लिए पूरा साल भी नहीं मिलता था। बारिश और बार-बार की बाढ़ निर्माण का समय छीन लेती थी।", "visual": {"type": "3d", "place": "sea", "time": "storm", "things": [
+ {"kind": "cylinder", "size": [2, 3, 2], "at": [0, 0, 0], "color": "#c9ced6", "move": {"to": [0, -2.2, 0], "cue": "बाढ़", "cue2": "छीन"}},
+ {"kind": "crate", "at": [-6, 0, 2], "s": 2, "move": {"to": [8, 0, 2], "cue": "बारिश", "cue2": "लेती"}},
+ {"kind": "worker", "at": [0, 3, 0], "s": 1.3}
+], "camera": {"move": "push", "yaw": 28, "pitch": 18}}},
+
+{"id": "t-intro", "chapter": "जब कुआँ टेढ़ा हो जाए", "say": "सुनने में आसान लगता है, खोदो और धँसाओ। पर यहाँ इंजीनियर की रातों की नींद उड़ती है।", "visual": {"type": "headline", "text": "Agar *tedha* ho gaya?", "sub": "asli sirdard"}},
+{"id": "t-tilt", "say": "रेत कहीं ढीली, कहीं सख़्त। एक तरफ़ जल्दी धँसी, तो पूरा कुआँ झुक जाता है, या अपनी जगह से खिसक जाता है।", "visual": {"type": "3d", "place": "studio", "headline": "Tilt aur shift", "things": [
+ {"kind": "box", "size": [6, 2, 4], "at": [-3, 0, 0], "color": "#e3b778", "label": "Dheeli", "cue": "ढीली"},
+ {"kind": "box", "size": [6, 2, 4], "at": [3, 0, 0], "color": "#8a6a48", "label": "Sakht", "cue": "सख़्त"},
+ {"kind": "cylinder", "size": [2, 6, 2], "at": [0, 2, 0], "color": "#c9ced6", "move": {"turn": 14, "axis": "z", "cue": "धँसी", "cue2": "झुक"}}
+], "camera": {"move": "static", "yaw": 4, "pitch": 10}}},
+{"id": "t-narmada", "say": "गुजरात में बुलेट ट्रेन के नर्मदा पुल पर यही बड़ी चुनौती थी। ज्वार, तेज़ बहाव और नीचे की मिट्टी, तीनों परेशान करते थे।", "visual": {"type": "icons", "title": "Narmada par teen dushman", "items": [{"icon": "🌊", "text": "Jwar", "cue": "ज्वार"}, {"icon": "💨", "text": "Tez bahav", "cue": "बहाव"}, {"icon": "🟤", "text": "Mitti", "cue": "मिट्टी"}]}},
+{"id": "t-deep", "say": "वहाँ का सबसे गहरा कुआँ सतहत्तर मीटर का बताया गया है। कुछ कुएँ तो कुतुब मीनार की ऊँचाई से भी लंबे हैं।", "visual": {"type": "3d", "place": "studio", "headline": "77.11 metre", "things": [
+ {"kind": "cylinder", "size": [1.6, 15.4, 1.6], "at": [-3.5, 0, 0], "color": "#c9ced6", "label": "Narmada kuan", "cue": "गहरा"},
+ {"kind": "tower", "at": [3.5, 0, 0], "label": "Qutub Minar", "cue": "कुतुब"}
+], "camera": {"move": "rise", "yaw": 10, "pitch": 6}}},
+{"id": "t-fix", "say": "इलाज है उसे सीधा उतारना। नर्मदा पर जैक डाउन तरीका अपनाया गया, यानी जैक से ज़ोर लगाकर कुएँ को नीचे धकेलना।", "visual": {"type": "3d", "place": "studio", "things": [
+ {"kind": "box", "size": [12, 2, 4], "at": [0, 0, 0], "color": "#d9a860"},
+ {"kind": "cylinder", "size": [2, 6, 2], "at": [0, 2, 0], "rot": [0, 0, 14], "color": "#c9ced6", "move": {"turn": -14, "axis": "z", "cue": "ज़ोर", "cue2": "धकेलना"}},
+ {"kind": "arrow", "dir": "down", "at": [1.6, 9, 0], "s": 1.6, "color": "#ffc93c", "label": "Jack", "cue": "जैक से"}
+], "camera": {"move": "push", "yaw": 4, "pitch": 10}}},
+{"id": "how-night", "say": "कोलकाता में हावड़ा पुल की नींव धँसाते वक़्त, एक रात अंदर से कीचड़ निकाला जा रहा था।", "visual": {"type": "3d", "place": "city", "time": "night", "headline": "Howrah, ek raat", "things": [
+ {"kind": "water", "size": [30, 14], "at": [0, 0.1, 0]},
+ {"kind": "box", "size": [8, 3, 5], "at": [0, 0, 0], "color": "#8a94a6"},
+ {"kind": "worker", "at": [-2, 3, 0], "s": 1.3},
+ {"kind": "worker", "at": [2, 3, 0], "s": 1.3},
+ {"kind": "lamp", "at": [6, 0, 2]}
+], "camera": {"move": "push", "yaw": 24, "pitch": 16}}},
+{"id": "how-drop", "say": "अचानक नीचे की ज़मीन ने जवाब दे दिया। पूरा ढाँचा एक झटके में लगभग साठ सेंटीमीटर नीचे जा गिरा।", "visual": {"type": "3d", "place": "studio", "headline": "*Dhadaam!*", "things": [
+ {"kind": "box", "size": [12, 1.5, 4], "at": [0, -2, 0], "color": "#8a6a48"},
+ {"kind": "box", "size": [6, 5, 3], "at": [0, 1.5, 0], "color": "#8a94a6", "move": {"to": [0, -0.5, 0], "cue": "झटके", "cue2": "गिरा"}},
+ {"kind": "smoke", "at": [-3.6, 0, 1], "cue": "गिरा"},
+ {"kind": "smoke", "at": [3.6, 0, 1], "cue": "गिरा"}
+], "camera": {"move": "static", "yaw": 12, "pitch": 9}}},
+{"id": "how-quake", "say": "ज़मीन इतनी हिली कि किदरपुर में लगे भूकंप नापने वाले यंत्र ने इसे भूकंप दर्ज कर लिया।", "visual": {"type": "line", "title": "Seismograph (chitr)", "points": [{"x": "1", "y": 1}, {"x": "2", "y": 2}, {"x": "3", "y": 1}, {"x": "4", "y": 9}, {"x": "5", "y": 0}, {"x": "6", "y": 7}, {"x": "7", "y": 2}, {"x": "8", "y": 1}]}},
+{"id": "how-finds", "say": "और उसी नदी की तली से खुदाई में लंगर, तोप के गोले और ईस्ट इंडिया कंपनी के ज़माने के सिक्के तक निकले।", "visual": {"type": "3d", "place": "studio", "headline": "Nadi ka *khazana*", "things": [
+ {"kind": "coin", "at": [-4, 0, 0], "s": 4, "cue": "सिक्के"},
+ {"kind": "sphere", "size": [1.1], "at": [0, 0, 0], "color": "#3b414d", "cue": "गोले"},
+ {"kind": "group", "at": [4, 0, 0], "cue": "लंगर", "parts": [
+  {"kind": "beam", "from": [0, 0.3, 0], "to": [0, 3.4, 0], "width": 0.35, "color": "#59616e"},
+  {"kind": "beam", "from": [-1.3, 1.3, 0], "to": [0, 0.3, 0], "width": 0.35, "color": "#59616e"},
+  {"kind": "beam", "from": [1.3, 1.3, 0], "to": [0, 0.3, 0], "width": 0.35, "color": "#59616e"},
+  {"kind": "ring", "size": [0.4, 0.12], "at": [0, 3.3, 0], "color": "#59616e"}
+ ]}
+], "camera": {"move": "orbit", "yaw": 0, "pitch": 14}}},
+{"id": "how-photo", "say": "आज उसी पुल से रोज़ भीड़ गुज़रती है, और नीचे की वह रात किसी को दिखाई नहीं देती।", "visual": {"type": "photo", "search": ["Howrah Bridge Kolkata", "Howrah Bridge"], "caption": "Howrah Bridge"}},
+
+{"id": "p-problem", "chapter": "नदी के नीचे काम करते आदमी", "say": "पर अगर तल में बड़े पत्थर हों, या रेत बहकर बार-बार कुएँ में भर जाए, तो ऊपर लटकी बाल्टी कुछ नहीं कर पाती।", "visual": {"type": "3d", "place": "studio", "things": [
+ {"kind": "box", "size": [0.8, 6, 3], "at": [-3, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [0.8, 6, 3], "at": [3, 0, 0], "color": "#c9ced6"},
+ {"kind": "rock", "at": [-0.8, 0, 0], "s": 1.8, "label": "Patthar", "cue": "पत्थर"},
+ {"kind": "box", "size": [5, 1.6, 2.8], "at": [0, -1.6, -0.3], "color": "#e3b778", "move": {"to": [0, 0, -0.3], "cue": "रेत", "cue2": "भर"}},
+ {"kind": "cylinder", "size": [0.9, 0.9, 0.5], "at": [1, 4, 0], "color": "#e8615a", "move": {"rock": 14, "cue": "लटकी"}}
+], "camera": {"move": "push", "yaw": 16, "pitch": 14}}},
+{"id": "p-humans", "say": "तब एक ही रास्ता बचता था। किसी इंसान को नदी के नीचे भेजो, जो अपने हाथों से खोदे।", "visual": {"type": "headline", "text": "Aadmi ko *neeche* bhejo", "sub": "nadi ke andar"}},
+{"id": "p-glass", "say": "एक खाली गिलास उल्टा करके पानी में दबाइए। अंदर फँसी हवा पानी को ऊपर चढ़ने से रोकती है।", "visual": {"type": "3d", "place": "room", "headline": "Ulta gilaas", "things": [
+ {"kind": "box", "size": [8, 2.6, 4], "at": [0, 0, 0], "color": "#2aa7c9"},
+ {"kind": "group", "at": [0, 6, 2.2], "move": {"to": [0, 0.6, 2.2], "cue": "दबाइए", "cue2": "हवा"}, "parts": [
+  {"kind": "box", "size": [0.15, 3.4, 0.6], "at": [-1.2, 0, 0], "color": "#e9ecef"},
+  {"kind": "box", "size": [0.15, 3.4, 0.6], "at": [1.2, 0, 0], "color": "#e9ecef"},
+  {"kind": "box", "size": [2.55, 0.15, 0.6], "at": [0, 3.4, 0], "color": "#e9ecef"}
+ ]}
+], "camera": {"move": "push", "yaw": 8, "pitch": 10}}},
+{"id": "p-box", "say": "अब गिलास को कमरे से भी बड़ा कर दीजिए, और ऊपर से पंप से हवा ठूँसते रहिए। यह है न्यूमेटिक कैसन।", "visual": {"type": "3d", "place": "studio", "headline": "Pneumatic caisson", "things": [
+ {"kind": "box", "size": [14, 7, 0.3], "at": [0, 0, -3], "color": "#1f7fb4"},
+ {"kind": "box", "size": [14, 1, 4], "at": [0, -1, 0], "color": "#d9a860"},
+ {"kind": "box", "size": [0.4, 3, 3], "at": [-3.5, 0, 0], "color": "#8a94a6"},
+ {"kind": "box", "size": [0.4, 3, 3], "at": [3.5, 0, 0], "color": "#8a94a6"},
+ {"kind": "box", "size": [7.4, 0.8, 3], "at": [0, 3, 0], "color": "#8a94a6"},
+ {"kind": "cylinder", "size": [0.6, 4.5, 0.6], "at": [0, 3.8, 0], "color": "#c9ced6", "label": "Hawa", "cue": "हवा"},
+ {"kind": "worker", "at": [-1.5, 0, 0], "s": 1.3},
+ {"kind": "worker", "at": [1.5, 0, 0], "s": 1.3}
+], "camera": {"move": "push", "yaw": 10, "pitch": 10}}},
+{"id": "p-work", "say": "बिना पेंदे का बंद डिब्बा। अंदर मज़दूर सूखी तली पर फावड़ा चलाते, और डिब्बा धीरे-धीरे नीचे बैठता जाता।", "visual": {"type": "3d", "place": "underground", "things": [
+ {"kind": "box", "size": [0.4, 3.4, 3], "at": [-3.6, 1.6, 0], "color": "#8a94a6", "move": {"to": [-3.6, 0, 0], "cue": "धीरे-धीरे", "cue2": "जाता"}},
+ {"kind": "box", "size": [0.4, 3.4, 3], "at": [3.6, 1.6, 0], "color": "#8a94a6", "move": {"to": [3.6, 0, 0], "cue": "धीरे-धीरे", "cue2": "जाता"}},
+ {"kind": "box", "size": [7.6, 0.8, 3], "at": [0, 5, 0], "color": "#8a94a6", "move": {"to": [0, 3.4, 0], "cue": "धीरे-धीरे", "cue2": "जाता"}},
+ {"kind": "worker", "at": [-1.8, 0, 0], "s": 1.3, "move": {"rock": 8, "axis": "x", "cue": "फावड़ा"}},
+ {"kind": "worker", "at": [1.8, 0, 0], "s": 1.3, "move": {"rock": 8, "axis": "x", "cue": "फावड़ा"}},
+ {"kind": "lamp", "at": [0, 0, -1], "s": 0.6}
+], "camera": {"move": "static", "yaw": 12, "pitch": 6}}},
+{"id": "p-photo", "say": "अमेरिका का ब्रुकलिन ब्रिज इसी तरह बना था। इन मज़दूरों को वहाँ सैंडहॉग कहा जाता था।", "visual": {"type": "photo", "search": ["Brooklyn Bridge construction caisson", "Brooklyn Bridge 1870s construction"], "caption": "Brooklyn Bridge"}},
+{"id": "p-bends", "say": "पर एक अजीब बीमारी शुरू हुई। नीचे सब ठीक, और बाहर आते ही जोड़ों में भयंकर दर्द, कभी लकवा।", "visual": {"type": "3d", "place": "city", "time": "sunset", "things": [
+ {"kind": "cylinder", "size": [1.2, 3, 1.2], "at": [-3, 0, 0], "color": "#8a94a6", "label": "Neeche se upar", "cue": "बाहर"},
+ {"kind": "worker", "at": [-1, 0, 1], "s": 1.5, "cue": "बाहर", "move": {"to": [2.5, 0, 1], "cue": "बाहर", "cue2": "दर्द"}},
+ {"kind": "ring", "size": [1, 0.15], "at": [2.5, 0.9, 1], "color": "#ff4d4d", "cue": "दर्द"}
+], "camera": {"move": "push", "yaw": 16, "pitch": 12}}},
+{"id": "p-soda", "say": "वजह सोडे की बोतल जैसी है। दबाव में गैस ख़ून में घुल जाती है। दबाव एकदम हटा, तो बुलबुले बन जाते हैं।", "visual": {"type": "compare", "title": "Soda bottle jaisa", "left": {"title": "Dabaav mein", "points": ["Gas ghuli", "Sab shaant"], "cue": "घुल"}, "right": {"title": "Achanak bahar", "points": ["Bulbule", "Jodon mein dard"], "cue": "बुलबुले"}, "verdict": "Dheere upar aana zaroori", "cue": "हटा"}},
+{"id": "p-numbers", "say": "प्रोजेक्ट के डॉक्टर ने एक सौ दस मामलों का इलाज किया। तीन मज़दूरों की जान चली गई।", "visual": {"type": "number", "value": 110, "label": "bimari ke maamle", "from": 0}},
+{"id": "p-roebling", "say": "मुख्य इंजीनियर वॉशिंगटन रोबलिंग भी इसका शिकार बने और अपाहिज हो गए। वे अपने कमरे से दूरबीन लगाकर काम देखते रहे।", "visual": {"type": "photo", "search": ["Washington Roebling portrait", "Washington A. Roebling"], "caption": "Washington Roebling", "fit": "contain"}},
+{"id": "p-emily", "say": "उनकी पत्नी एमिली उनके निर्देश साइट तक पहुँचातीं, और धीरे-धीरे इंजीनियर का बहुत सारा काम ख़ुद सँभालने लगीं।", "visual": {"type": "flow", "title": "Kamre se site tak", "nodes": [{"icon": "🔭", "text": "Washington"}, {"icon": "👩", "text": "Emily", "cue": "एमिली"}, {"icon": "🏗️", "text": "Site", "cue": "साइट"}]}},
+{"id": "br-deeper", "say": "ब्रुकलिन ब्रिज के मैनहैटन वाले कैसन में खुदाई साढ़े अठहत्तर फ़ुट तक पहुँची, पर पक्की चट्टान अब भी दूर थी।", "visual": {"type": "number", "value": 78.5, "suffix": " ft", "label": "paani ke neeche", "from": 0}},
+{"id": "br-rock", "say": "चट्टान लगभग तीस फ़ुट और नीचे थी। और हर एक फ़ुट के साथ मज़दूरों पर बीमारी का ख़तरा बढ़ रहा था।", "visual": {"type": "3d", "place": "studio", "headline": "30 ft aur?", "things": [
+ {"kind": "box", "size": [14, 1.2, 4], "at": [0, 0, 0], "color": "#59616e", "label": "Chattaan", "cue": "चट्टान"},
+ {"kind": "box", "size": [14, 3, 3.6], "at": [0, 1.2, -0.3], "color": "#e3b778"},
+ {"kind": "box", "size": [6, 2, 3], "at": [0, 4.2, 0], "color": "#8a94a6", "label": "Caisson"},
+ {"kind": "beam", "from": [5, 1.2, 2], "to": [5, 4.2, 2], "width": 0.2, "color": "#ffc93c"},
+ {"kind": "worker", "at": [0, 6.2, 0], "s": 1.3, "cue": "मज़दूरों"}
+], "camera": {"move": "push", "yaw": 10, "pitch": 9}}},
+{"id": "br-q", "say": "अब आप इंजीनियर हैं। क्या करेंगे?", "pause": 2.0, "visual": {"type": "question", "text": "Chattaan door hai. Ab?", "options": ["Khodte raho", "Yahin ruk jao", "Pul cancel"], "answer": 1}},
+{"id": "br-stop", "say": "रोबलिंग ने खुदाई वहीं रोक दी। उनकी जाँच के हिसाब से वह रेतीली परत काफ़ी पक्की थी।", "visual": {"type": "3d", "place": "studio", "headline": "*STOP*", "things": [
+ {"kind": "box", "size": [14, 1.2, 4], "at": [0, 0, 0], "color": "#59616e"},
+ {"kind": "box", "size": [14, 3, 4], "at": [0, 1.2, 0], "color": "#e3b778", "label": "Pakki ret", "cue": "पक्की"},
+ {"kind": "box", "size": [6, 2, 3], "at": [0, 6, 0], "color": "#8a94a6", "move": {"to": [0, 4.2, 0], "cue": "खुदाई", "cue2": "रोक"}},
+ {"kind": "box", "size": [3, 6, 2.2], "at": [0, 16, 0], "color": "#a9774f", "move": {"to": [0, 6.2, 0], "cue": "हिसाब", "cue2": "पक्की"}}
+], "camera": {"move": "pull", "yaw": 18, "pitch": 9}}},
+{"id": "br-stands", "say": "फिर कैसन को कंक्रीट से भर दिया गया। वही टावर आज भी रेत पर खड़ा है, शुरुआत वाला वही पुल।", "visual": {"type": "photo", "search": ["Brooklyn Bridge Manhattan tower", "Brooklyn Bridge from Manhattan"], "caption": "Ret par khada tower"}},
+
+{"id": "s-how", "chapter": "असली दुश्मन", "say": "रेत अगर अपनी जगह दबी रहे, तो बहुत भारी वज़न सह सकती है। दिक्कत तब है, जब वह वहाँ रहे ही नहीं।", "visual": {"type": "compare", "title": "Ret kab theek?", "left": {"title": "Dabi hui ret", "points": ["Wazan sambhalti", "Tikaau"], "cue": "दबी"}, "right": {"title": "Behti ret", "points": ["Sahara gayab"], "cue": "रहे ही नहीं"}}},
+{"id": "s-vortex", "say": "खंभे से टकराकर पानी नीचे की ओर मुड़ता है, भँवर बनाता है, और उसकी जड़ के पास से रेत खोदकर ले जाता है।", "visual": {"type": "3d", "place": "studio", "headline": "*Scour*", "things": [
+ {"kind": "box", "size": [3.5, 2, 4], "at": [-3.2, 0, 0], "color": "#e3b778"},
+ {"kind": "box", "size": [3.5, 2, 4], "at": [3.2, 0, 0], "color": "#e3b778"},
+ {"kind": "cylinder", "size": [1.2, 7, 1.2], "at": [0, 0, 0], "color": "#c9ced6"},
+ {"kind": "sphere", "size": [0.22], "at": [0, 0.8, 0], "color": "#e3b778", "count": 30, "layout": "ring", "radius": 1.8, "move": {"spin": 0.6, "cue": "भँवर"}},
+ {"kind": "arrow", "dir": "down", "at": [-2, 3.5, 1], "color": "#4cc9f0", "cue": "मुड़ता"}
+], "camera": {"move": "orbit", "yaw": 0, "pitch": 24}}},
+{"id": "s-hole", "say": "इसे स्कॉर कहते हैं। बाढ़ में बहाव तेज़, तो गड्ढा भी गहरा, और यह सब पानी के नीचे, आँखों से छुपा।", "visual": {"type": "3d", "place": "sea", "time": "storm", "things": [
+ {"kind": "cylinder", "size": [1.4, 6, 1.4], "at": [0, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [16, 0.6, 3], "at": [0, 6, 0], "color": "#c8553d"},
+ {"kind": "tree", "at": [-10, 0, 3], "rot": [0, 0, 80], "move": {"to": [8, 0, 3], "cue": "बाढ़", "cue2": "गहरा"}}
+], "camera": {"move": "push", "yaw": 26, "pitch": 16}}},
+{"id": "s-us", "say": "अमेरिका में सड़क के पुल गिरने की सबसे आम वजह यही स्कॉर मानी जाती है, भारी ट्रक नहीं।", "visual": {"type": "headline", "text": "Sabse aam wajah: *scour*", "sub": "USA ke highway pul"}},
+{"id": "s-scho", "say": "उन्नीस सौ सत्तासी में न्यूयॉर्क का स्कोहेरी क्रीक पुल वसंत की बाढ़ में गिरा। दस लोग मारे गए।", "visual": {"type": "3d", "place": "mountains", "time": "storm", "headline": "1987", "things": [
+ {"kind": "water", "size": [34, 14], "at": [0, 0.3, 0]},
+ {"kind": "box", "size": [1.4, 4, 3], "at": [-7, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [1.4, 4, 3], "at": [0, 0, 0], "color": "#c9ced6", "move": {"turn": 35, "axis": "z", "cue": "गिरा"}},
+ {"kind": "box", "size": [1.4, 4, 3], "at": [7, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [7, 0.6, 3], "at": [-3.5, 4, 0], "color": "#59616e", "move": {"to": [-3.5, 0.2, 0], "cue": "गिरा"}},
+ {"kind": "box", "size": [7, 0.6, 3], "at": [3.5, 4, 0], "color": "#59616e", "move": {"to": [3.5, 0.2, 0], "cue": "गिरा"}}
+], "camera": {"move": "static", "yaw": 18, "pitch": 16}}},
+{"id": "s-why", "say": "जाँच में निकला कि तीसरे खंभे के नीचे से मिट्टी बह चुकी थी। बचाव के पत्थर और निगरानी, दोनों कम पड़े।", "visual": {"type": "myth", "mythLabel": "Upar se", "factLabel": "Asal mein", "myth": "Pul theek dikhta tha?", "fact": "Neeche se *khokhla*", "cue": "मिट्टी"}},
+{"id": "s-stones", "say": "इसीलिए कुआँ स्कॉर की पहुँच से गहरा ले जाते हैं, खंभे के चारों ओर भारी पत्थर बिछाते हैं, और नियम से जाँच करते हैं।", "visual": {"type": "3d", "place": "studio", "headline": "Teen *kavach*", "things": [
+ {"kind": "box", "size": [14, 1, 6], "at": [0, 0, 0], "color": "#e3b778"},
+ {"kind": "cylinder", "size": [1.3, 7, 1.3], "at": [0, 1, 0], "color": "#c9ced6", "label": "Gehri neev", "cue": "गहरा"},
+ {"kind": "rock", "at": [0, 1, 0], "s": 0.8, "count": 22, "layout": "ring", "radius": 2.4, "over": 2.5, "cue": "पत्थर"},
+ {"kind": "worker", "at": [4.5, 1, 1], "s": 1.3, "cue": "जाँच"}
+], "camera": {"move": "orbit", "yaw": 24, "pitch": 26}}},
+{"id": "s-shape", "say": "अब आपके देखने की चीज़। बहाव की तरफ़ कई खंभों का मुँह नुकीला होता है, नाव की नाक जैसा।", "visual": {"type": "3d", "place": "sea", "headline": "*Cutwater*", "things": [
+ {"kind": "box", "size": [5, 4, 2.8], "at": [0, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [1.98, 4, 1.98], "at": [-2.5, 0, 0], "ry": 45, "color": "#c9ced6", "label": "Nukeela munh", "cue": "नुकीला"},
+ {"kind": "box", "size": [14, 0.7, 3.4], "at": [0, 4, 0], "color": "#c8553d"},
+ {"kind": "sphere", "size": [0.3], "at": [-9, 0.3, 0], "color": "#ffffff", "move": {"to": [-3.5, 0.3, 2.5], "cue": "बहाव", "cue2": "नाक"}}
+], "camera": {"move": "crane", "yaw": -25, "pitch": 30}}},
+{"id": "s-cut", "say": "इसे कटवॉटर कहते हैं। यह आते हुए पानी को चीरकर दोनों तरफ़ बाँट देता है, जैसे नाव पानी काटती है।", "visual": {"type": "photo", "search": ["bridge pier cutwater stone", "cutwater bridge pier river"], "caption": "Cutwater"}},
+{"id": "s-recap", "say": "तो पूरी कहानी: घेरा बनाकर पानी हटाओ, पाइप से कंक्रीट भरो, कुआँ धँसाओ, या हवा के डिब्बे में आदमी उतारो।", "visual": {"type": "table", "title": "Chaar tareeke", "columns": ["Tareeka", "Kaam"], "rows": [["Cofferdam", "paani hatao"], ["Tremie", "andar concrete"], ["Well", "kuan dhansao"], ["Caisson", "hawa wala kamra"]]}},
+{"id": "s-answer", "say": "और रेत पर खड़ा पुल इसलिए टिकता है कि उसके नीचे की रेत दबी और सुरक्षित रहे। नदी उसे चुरा न पाए।", "visual": {"type": "3d", "place": "sea", "time": "sunset", "headline": "Ret bachao, *pul* bachao", "things": [
+ {"kind": "box", "size": [3, 6, 2.4], "at": [0, 0, 0], "color": "#a9774f"},
+ {"kind": "box", "size": [18, 0.6, 3], "at": [0, 6, 0], "color": "#59616e"},
+ {"kind": "rock", "at": [0, 0, 0], "s": 0.9, "count": 16, "layout": "ring", "radius": 2.6},
+ {"kind": "car", "at": [-9, 6.6, 0], "ry": 90, "move": {"to": [9, 6.6, 0]}}
+], "camera": {"move": "orbit", "yaw": 28, "pitch": 14}}},
+{"id": "s-train", "say": "अगली बार ट्रेन पुल पर धड़धड़ाए, तो खिड़की से खंभे देखिएगा। जो दिखता है, कहानी उससे बहुत नीचे तक जाती है।", "visual": {"type": "3d", "place": "village", "time": "sunset", "things": [
+ {"kind": "water", "size": [34, 14], "at": [0, 0.2, 0]},
+ {"kind": "cylinder", "size": [0.9, 4, 0.9], "at": [-8, 0, 0], "color": "#c9ced6"},
+ {"kind": "cylinder", "size": [0.9, 4, 0.9], "at": [0, 0, 0], "color": "#c9ced6"},
+ {"kind": "cylinder", "size": [0.9, 4, 0.9], "at": [8, 0, 0], "color": "#c9ced6"},
+ {"kind": "box", "size": [24, 0.6, 2.4], "at": [0, 4, 0], "color": "#59616e"},
+ {"kind": "engine", "at": [-11, 4.6, 0], "ry": 90, "move": {"to": [6, 4.6, 0]}},
+ {"kind": "coach", "at": [-18, 4.6, 0], "ry": 90, "move": {"to": [-1, 4.6, 0]}}
+], "camera": {"move": "pan", "yaw": 20, "pitch": 10}}},
+{"id": "end", "say": "और अगर ऊँची इमारत में लिफ़्ट की रस्सी टूट जाए, तो क्या होगा? यह अगले वीडियो में।", "visual": {"type": "end", "text": "Lift ki rassi toot jaye to?", "next": "Agla video"}}
+]
+}
