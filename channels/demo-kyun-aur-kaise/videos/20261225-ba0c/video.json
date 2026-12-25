@@ -1,379 +1,4262 @@
 {
-"lang": "hi", "minutes": 9, "mood": "curious",
-"topic": "Railway track par patthar kyun hote hain: ek patthar ki poori zindagi",
-"idea": "Railway track par patthar kyun hote hain?",
-"titles": ["रेल की पटरी पर पत्थर क्यों? वजह सिर्फ़ एक नहीं", "पटरी के नीचे दस मीटर तक धँसे पत्थर: आख़िर क्यों?", "अगर पटरी से सारे पत्थर हटा दें तो क्या होगा?"],
-"bestTitle": 0,
-"titleWhy": "It uses the exact words people search, and 'not just one reason' opens a gap. The only posted video has no views or click rate yet, so there is no data to go by.",
-"description": "रेलवे ट्रैक पर पत्थर क्यों होते हैं? ये नुकीले पत्थर (ballast) सिर्फ़ भराव नहीं हैं। इनके बिना पटरी अपनी जगह पर टिक नहीं सकती।\n\nइस वीडियो में एक पत्थर की पूरी ज़िंदगी के साथ समझिए: सिक्के जितनी जगह से शुरू हुआ वज़न ज़मीन तक कैसे फैलता है, गोल कंकड़ क्यों नहीं चलते, गर्मी में पटरी को कौन पकड़ता है, पानी और घास का क्या होता है, घिसे हुए पत्थरों को मशीनें कैसे ठीक करती हैं, और कुछ लाइनों पर पत्थर बिल्कुल क्यों नहीं होते।\n\nआपने सफ़र में पटरी के पास और क्या अजीब चीज़ देखी है? कमेंट में बताइए।",
-"tags": ["railway track par patthar kyun hote hain", "train track stones", "track ballast hindi", "ballast kya hai", "railway engineering hindi", "ballastless track", "tamping machine", "rail buckling", "indian railways", "science in hindi", "civil engineering hindi", "Chat Moss railway", "kyun aur kaise"],
-"thumbs": [
- {"text": "ये *बेकार* नहीं", "layout": "left", "color": "#ffc93c", "scene": {"place": "field", "time": "sunset", "things": [
-  {"kind": "rock", "s": 1.8, "at": [0, 1.4, 1.2], "color": "#a89f91"},
-  {"kind": "box", "size": [12, 0.3, 0.25], "at": [0, 0.3, -1.6], "color": "#c9ccd2"},
-  {"kind": "box", "size": [0.7, 0.3, 6], "at": [-3.2, 0, 0], "color": "#8d8a83"},
-  {"kind": "box", "size": [0.7, 0.3, 6], "at": [3.2, 0, 0], "color": "#8d8a83"}
- ], "camera": {"yaw": 25, "pitch": 14, "zoom": 1.15}}},
- {"text": "पटरी *मुड़ गई*", "tag": "गर्मी", "layout": "top", "color": "#ff7a45", "scene": {"place": "desert", "time": "day", "things": [
-  {"kind": "beam", "from": [-7, 0.4, 0.7], "to": [-2, 0.4, 0.7], "width": 0.16, "color": "#5d626c"},
-  {"kind": "beam", "from": [-2, 0.4, 0.7], "to": [0, 0.4, 2.2], "width": 0.16, "color": "#d3522e"},
-  {"kind": "beam", "from": [0, 0.4, 2.2], "to": [2, 0.4, 0.7], "width": 0.16, "color": "#d3522e"},
-  {"kind": "beam", "from": [2, 0.4, 0.7], "to": [7, 0.4, 0.7], "width": 0.16, "color": "#5d626c"},
-  {"kind": "beam", "from": [-7, 0.4, -0.8], "to": [-2, 0.4, -0.8], "width": 0.16, "color": "#5d626c"},
-  {"kind": "beam", "from": [-2, 0.4, -0.8], "to": [0, 0.4, 0.7], "width": 0.16, "color": "#d3522e"},
-  {"kind": "beam", "from": [0, 0.4, 0.7], "to": [2, 0.4, -0.8], "width": 0.16, "color": "#d3522e"},
-  {"kind": "beam", "from": [2, 0.4, -0.8], "to": [7, 0.4, -0.8], "width": 0.16, "color": "#5d626c"},
-  {"kind": "box", "size": [0.4, 0.2, 3], "count": 13, "layout": "row", "gap": 2.6, "at": [0, 0.05, 0], "color": "#7a5a3a"}
- ], "camera": {"yaw": 65, "pitch": 30, "zoom": 1.2}}},
- {"text": "*10 मीटर* नीचे", "layout": "right", "color": "#4cc9f0", "scene": {"place": "underground", "time": "day", "things": [
-  {"kind": "rock", "count": 260, "layout": "stack", "cols": 5, "s": 0.4, "at": [0, 0, 0], "color": "#a89f91"},
-  {"kind": "box", "size": [6, 0.3, 0.2], "at": [0, 8.2, 0.9], "color": "#c9ccd2"},
-  {"kind": "box", "size": [6, 0.3, 0.2], "at": [0, 8.2, -0.9], "color": "#c9ccd2"}
- ], "camera": {"yaw": 30, "pitch": 6, "zoom": 1.1}}}
-],
-"bestThumb": 0,
-"sources": [
- {"id": "s1", "title": "Track ballast (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Track_ballast"},
- {"id": "s2", "title": "Why rails buckle in Britain (Network Rail)", "url": "https://www.networkrail.co.uk/stories/why-rails-buckle-in-britain/"},
- {"id": "s3", "title": "Tamping machine (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Tamping_machine"},
- {"id": "s4", "title": "Ballast cleaner (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ballast_cleaner"},
- {"id": "s5", "title": "Ballastless track (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Ballastless_track"},
- {"id": "s6", "title": "Chat Moss (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Chat_Moss"},
- {"id": "s7", "title": "Thermal expansion (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Thermal_expansion"},
- {"id": "s8", "title": "Contact patch (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Contact_patch"},
- {"id": "s9", "title": "Track, rail transport (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Track_(rail_transport)"},
- {"id": "s10", "title": "Rail stressing (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Rail_stressing"}
-],
-"claims": [
- {"text": "Over a swamp the ballast is likely to sink continuously", "source": "s1", "find": "Where the track is laid over a swamp the ballast is likely to sink continuously"},
- {"text": "In the US rails are stressed to between 35 and 43 °C", "source": "s10", "find": "35 to 43"},
- {"text": "Chat Moss was a challenge to the engineers in 1826", "source": "s6", "find": "Liverpool and Manchester Railway in 1826"},
- {"text": "At Hexham, Australia, about 10 m of ballast appears to have sunk under the tracks after 150 years of topping up", "source": "s1", "find": "After 150 years of topping up at Hexham, Australia, there appears to be 10 m"},
- {"text": "Good ballast is crushed stone", "source": "s1", "find": "Good quality track ballast is made of crushed stone"},
- {"text": "The word ballast comes from stones used to steady ships", "source": "s1", "find": "nautical term for the stones used to stabilize a ship"},
- {"text": "A railway wheel's contact patch is about the size of a dime, 252 square mm", "source": "s8", "find": "about the size of a dime"},
- {"text": "Sleepers pass loads from the rails to the ballast and ground", "source": "s9", "find": "to transfer loads from the rails to the track ballast and the ground beneath"},
- {"text": "Too little ballast overloads the soil underneath", "source": "s1", "find": "An insufficient depth of ballast causes overloading of the underlying soil"},
- {"text": "Chat Moss peat is 7 to 9 m deep", "source": "s6", "find": "The depth of peat ranges from 24 to 30 feet"},
- {"text": "Dumped spoil flowed away in the bog", "source": "s6", "find": "the liquidity of the bog allowed the spoil to flow away"},
- {"text": "The line was floated on heather and branches topped with tar and rubble stone", "source": "s6", "find": "bound heather and branches topped with tar and covered with rubble stone"},
- {"text": "The first train crossed Chat Moss in 1830 and the line is still used", "source": "s6", "find": "The first train ran through Chat Moss in 1830, and the line is still in use today"},
- {"text": "Sharp edges make the stones interlock", "source": "s1", "find": "The sharp edges help the particles interlock with each other"},
- {"text": "Ballast restrains sideways movement of the track", "source": "s1", "find": "to stabilize and restrain lateral movement of the track"},
- {"text": "Steel expands 11 to 13 millionths of its length per degree", "source": "s7", "find": "11.0 to 13.0"},
- {"text": "Heat expansion of long rails drives rail buckling", "source": "s7", "find": "Thermal expansion of long continuous sections of rail tracks is the driving force for rail buckling"},
- {"text": "Welded track has few joints, is strong and rides smoothly", "source": "s9", "find": "this form of track is very strong, provides a smooth ride, and requires less maintenance"},
- {"text": "The mass of sleepers and ballast contains rail forces and prevents buckling", "source": "s2", "find": "The mass of the sleepers and ballast are designed to contain these forces and prevent the track from buckling"},
- {"text": "Britain's rails have a stress-free temperature of 27 degrees", "source": "s2", "find": "Our rails have a stress-free temperature of 27 degrees"},
- {"text": "Trains slow down in heat to reduce forces on the track", "source": "s2", "find": "slow down to reduce the additional forces they apply to the railway"},
- {"text": "Ballast lets water drain freely", "source": "s9", "find": "while allowing free drainage"},
- {"text": "Ballast keeps down vegetation", "source": "s1", "find": "keep down vegetation"},
- {"text": "Ballast is never laid less than 150 mm thick", "source": "s1", "find": "never be laid down less than 150 mm"},
- {"text": "High-speed lines may need ballast up to half a metre thick", "source": "s1", "find": "may require ballast up to 0.5 metres"},
- {"text": "Ballast wears, loses its sharp edges and becomes round", "source": "s4", "find": "loses its angularity, becoming rounded"},
- {"text": "Fine dust and water stick together like a lump of concrete", "source": "s4", "find": "these fines stick together, making the ballast like a lump of concrete"},
- {"text": "Before machines, track was packed by hand with beaters", "source": "s3", "find": "manual labour with the help of beaters"},
- {"text": "A tamper lifts sleepers and rails and packs ballast underneath", "source": "s3", "find": "lifts each sleeper and the rails up, and packs ballast underneath"},
- {"text": "Vibrating tines in effect liquefy the ballast", "source": "s3", "find": "in effect liquefy the ballast"},
- {"text": "A cutter bar digs out ballast beneath the sleepers", "source": "s4", "find": "A cutter bar runs beneath sleeper level"},
- {"text": "Good stones are returned to the track with fresh ballast", "source": "s4", "find": "returned to the track along with fresh ballast"},
- {"text": "Speed limits are often reduced after fresh ballast is laid", "source": "s1", "find": "Speed limits are often reduced for a period of time"},
- {"text": "Ballastless track is considered standard for high-speed and heavy-haul lines", "source": "s5", "find": "considered the standard for high-speed and heavy-haul railway lines"},
- {"text": "Ballastless track can last up to 100 years", "source": "s5", "find": "up to 100 years"},
- {"text": "It needs no tamping", "source": "s5", "find": "tamping is not necessary due to the absence of ballast"},
- {"text": "It removes flying-ballast damage", "source": "s5", "find": "elimination of flying-ballast damage"},
- {"text": "Delhi-Meerut RRTS uses a ballastless system", "source": "s5", "find": "Delhi-Meerut RRTS"},
- {"text": "Deutsche Bahn: in many cases 28 percent costlier to build", "source": "s5", "find": "28 percent higher"},
- {"text": "Network Rail: slab track costs about four times as much to install", "source": "s2", "find": "approximately four times as much to install"},
- {"text": "Ballastless track is noisier", "source": "s5", "find": "higher noise"},
- {"text": "Damaged slabs mean longer and costlier repairs", "source": "s5", "find": "longer and more expensive repairs"}
-],
-"clips": [
- {"from": "coin", "to": "spread-soil", "title": "पूरी ट्रेन, सिक्के जितनी जगह पर", "caption": "पहिये का वज़न ज़मीन तक कैसे पहुँचता है?"},
- {"from": "shape-q", "to": "side-hold", "title": "पटरी पर गोल कंकड़ क्यों नहीं?", "caption": "नुकीले पत्थरों का राज़"},
- {"from": "welded", "to": "heat-hold", "title": "गर्मी में पटरी मुड़ क्यों सकती है?", "caption": "और उसे कौन पकड़े रखता है?"}
-],
-"scenes": [
-{"id": "open", "chapter": "दस मीटर पत्थर", "say": "एक जगह पटरी के नीचे दस मीटर तक पत्थर धँसे पड़े हैं। डेढ़ सौ साल से ऊपर से और डाले जाते रहे।", "visual": {"type": "3d", "place": "underground", "headline": "150 साल से धँसते पत्थर", "things": [
- {"kind": "rock", "count": 300, "layout": "stack", "cols": 5, "s": 0.4, "over": 4, "at": [0, 0, 0], "color": "#a89f91"},
- {"kind": "box", "size": [6, 0.25, 0.15], "at": [0, 9.3, 0.8], "color": "#c9ccd2"},
- {"kind": "box", "size": [6, 0.25, 0.15], "at": [0, 9.3, -0.8], "color": "#c9ccd2"}
-], "camera": {"move": "rise", "yaw": 28, "pitch": 8}}},
-{"id": "depth", "say": "यह जगह है ऑस्ट्रेलिया का हेक्सम, और दस मीटर एक अंदाज़ा है। यानी लगभग तीन मंज़िल की इमारत जितना।", "visual": {"type": "number", "value": 10, "suffix": " m", "label": "दबे हुए पत्थर (अंदाज़ा)", "over": 1.5}},
-{"id": "you", "say": "यही पत्थर आप हर सफ़र में खिड़की से देखते हैं। तो आख़िर इतनी महँगी पटरी के नीचे ये रोड़े क्यों?", "visual": {"type": "3d", "place": "field", "time": "morning", "things": [
- {"kind": "rock", "count": 600, "layout": "grid", "cols": 56, "gap": 0.6, "s": 0.18, "at": [0, 0.08, 0], "color": "#8a8378"},
- {"kind": "box", "size": [0.28, 0.16, 2.4], "count": 21, "layout": "row", "gap": 2.3, "at": [0, 0.14, 0], "color": "#9d9a93"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, 0.75], "color": "#6b707a"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, -0.75], "color": "#6b707a"},
- {"kind": "coach", "at": [-9, 0.44, 0], "ry": 90, "move": {"to": [9, 0.44, 0], "linear": true}}
-], "camera": {"move": "static", "yaw": 30, "pitch": 16, "zoom": 1.2}}},
-{"id": "one-stone", "say": "जवाब के लिए हम एक पत्थर की पूरी ज़िंदगी देखेंगे। भर्ती से लेकर रिटायरमेंट तक।", "visual": {"type": "3d", "place": "studio", "caption": "हमारा पत्थर", "things": [
- {"kind": "rock", "s": 1.6, "at": [0, 1.2, 0], "color": "#b3a794", "move": {"spin": 0.12}}
-], "camera": {"move": "push", "yaw": 15, "pitch": 16}}},
-{"id": "five-jobs", "say": "इस ज़िंदगी में वह चुपचाप पाँच काम करता है। और आख़िरी हिस्से में पता चलेगा कि कुछ पटरियाँ उसे निकाल भी चुकी हैं।", "visual": {"type": "icons", "title": "एक पत्थर, 5 काम", "items": [
- {"icon": "⚖️", "text": "वज़न"}, {"icon": "🔒", "text": "पकड़"}, {"icon": "🌡️", "text": "गर्मी"}, {"icon": "💧", "text": "पानी"}, {"icon": "🌿", "text": "घास"}]}},
-{"id": "name", "say": "इसका असली नाम है बैलास्ट। यह शब्द जहाज़ों से आया है, जहाँ जहाज़ को संभालने के लिए पत्थर भरे जाते थे।", "visual": {"type": "3d", "place": "sea", "time": "sunset", "headline": "BALLAST", "things": [
- {"kind": "ship", "at": [0, 0, 0], "ry": 90, "move": {"rock": 4, "axis": "x", "speed": 1.5}},
- {"kind": "rock", "count": 30, "layout": "row", "gap": 0.7, "s": 0.4, "at": [0, 0.4, 6], "cue": "पत्थर", "color": "#a89f91"}
-], "camera": {"move": "orbit", "yaw": 20, "pitch": 14}}},
-{"id": "crushed", "say": "और यह नदी का कोई भी कंकड़ नहीं होता। अच्छा बैलास्ट चट्टान को तोड़कर बनाया जाता है।", "visual": {"type": "photo", "search": ["railway track ballast crushed stone close up", "track ballast"], "caption": "तोड़ी हुई चट्टान"}},
-{"id": "recruit", "say": "हमारे पत्थर की भर्ती यहीं से होती है। बड़ी चट्टान टूटी, और वह तीखे कोनों के साथ ड्यूटी पर निकल पड़ा।", "visual": {"type": "3d", "place": "mountains", "time": "morning", "headline": "भर्ती का दिन", "things": [
- {"kind": "rock", "s": 3, "at": [-3, 1.6, 0], "color": "#8d857a", "until": 0},
- {"kind": "rock", "count": 60, "layout": "scatter", "spread": 8, "s": 0.4, "at": [-3, 0.3, 0], "over": 2.5, "color": "#8a8378"},
- {"kind": "rock", "s": 0.9, "seed": 6, "at": [-3, 1, 0], "color": "#ffc93c", "label": "हमारा पत्थर", "move": {"to": [3, 0.8, 2], "arc": 2, "cue": "ड्यूटी"}},
- {"kind": "truck", "at": [6, 0, 0], "ry": -30}
-], "camera": {"move": "push", "yaw": 18, "pitch": 16}}},
-
-{"id": "coin", "chapter": "सिक्के जितनी जगह", "say": "पहला काम समझने के लिए पहिये के नीचे झाँकिए। लोहे का पहिया पटरी को सिर्फ़ एक छोटे सिक्के जितनी जगह पर छूता है।", "visual": {"type": "3d", "place": "studio", "things": [
- {"kind": "box", "size": [8, 0.5, 0.6], "at": [0, 0, 0], "color": "#6b707a"},
- {"kind": "wheel", "s": 1.6, "at": [-2, 2.45, 0], "color": "#c9ccd2", "move": {"to": [0, 2.45, 0], "cue2": "छूता"}},
- {"kind": "coin", "s": 0.5, "at": [0, 0.52, 0.1], "cue": "सिक्के", "label": "इतनी जगह"}
-], "camera": {"move": "push", "yaw": 12, "pitch": 18, "zoom": 1.1}}},
-{"id": "area", "say": "करीब ढाई सौ वर्ग मिलीमीटर। भारी डिब्बे का बोझ इतने से धब्बों से होकर नीचे उतरता है।", "visual": {"type": "number", "value": 252, "suffix": " mm²", "label": "एक पहिये का संपर्क", "over": 1}},
-{"id": "soil-problem", "say": "अगर यह बोझ सीधे मिट्टी पर पड़े, तो पटरी कीचड़ में वैसे ही धँसेगी जैसे गीली ज़मीन में साइकिल का स्टैंड।", "visual": {"type": "3d", "place": "village", "time": "storm", "headline": "सीधे मिट्टी पर?", "things": [
- {"kind": "box", "size": [10, 0.5, 4], "at": [0, -0.3, 0], "color": "#7a5a3a"},
- {"kind": "box", "size": [10, 0.2, 0.15], "at": [0, 0.3, 0.75], "color": "#c9ccd2", "move": {"to": [0, -0.15, 0.75], "cue": "धँसेगी"}},
- {"kind": "box", "size": [10, 0.2, 0.15], "at": [0, 0.3, -0.75], "color": "#c9ccd2", "move": {"to": [0, -0.05, -0.75], "cue": "धँसेगी"}},
- {"kind": "coach", "at": [0, 0.45, 0], "ry": 90, "move": {"to": [0, -0.05, 0], "cue": "धँसेगी"}}
-], "camera": {"move": "push", "yaw": 40, "pitch": 10}}},
-{"id": "chain", "say": "इसलिए वज़न को सीढ़ी दर सीढ़ी फैलाया जाता है। पहिया, पटरी, स्लीपर, पत्थर और आख़िर में मिट्टी।", "visual": {"type": "flow", "title": "वज़न का सफ़र", "nodes": [
- {"icon": "⚙️", "text": "पहिया", "cue": "पहिया"}, {"icon": "🛤️", "text": "पटरी", "cue": "पटरी"}, {"icon": "🪵", "text": "स्लीपर", "cue": "स्लीपर"}, {"icon": "🪨", "text": "पत्थर", "cue": "पत्थर"}, {"icon": "🟫", "text": "मिट्टी", "cue": "मिट्टी"}]}},
-{"id": "spread-sleeper", "say": "स्लीपर यानी पटरी के नीचे आड़े पड़े मोटे पट्टे। ये बोझ को पटरी से लेकर पत्थरों को सौंपते हैं।", "visual": {"type": "3d", "place": "studio", "things": [
- {"kind": "box", "size": [0.6, 0.3, 4], "at": [0, 1.4, 0], "color": "#9d9a93", "label": "स्लीपर", "cue": "स्लीपर"},
- {"kind": "box", "size": [5, 0.25, 0.2], "at": [0, 1.7, 1], "color": "#c9ccd2", "label": "पटरी"},
- {"kind": "box", "size": [5, 0.25, 0.2], "at": [0, 1.7, -1], "color": "#c9ccd2"},
- {"kind": "rock", "count": 200, "layout": "grid", "cols": 10, "gap": 0.6, "s": 0.22, "at": [0, 0.4, 0], "color": "#8a8378", "label": "पत्थर", "cue": "पत्थरों"}
-], "camera": {"move": "orbit", "yaw": 40, "pitch": 18}}},
-{"id": "spread-soil", "say": "पत्थरों की मोटी परत उस बोझ को और चौड़े हिस्से में बाँट देती है। मिट्टी तक पहुँचते-पहुँचते चोट हल्की पड़ चुकी होती है।", "visual": {"type": "3d", "place": "studio", "headline": "बोझ फैलता है", "things": [
- {"kind": "box", "size": [8, 0.3, 4], "at": [0, -0.3, 0], "color": "#7a5a3a", "label": "मिट्टी", "cue": "मिट्टी"},
- {"kind": "box", "size": [1, 0.3, 1], "at": [0, 2.7, 0], "color": "#9d9a93"},
- {"kind": "arrow", "dir": "down", "s": 0.8, "at": [0, 5.2, 0]},
- {"kind": "beam", "from": [0, 2.6, 0], "to": [-2.8, 0.1, 0], "width": 0.08, "color": "#ffc93c"},
- {"kind": "beam", "from": [0, 2.6, 0], "to": [0, 0.1, 0], "width": 0.08, "color": "#ffc93c"},
- {"kind": "beam", "from": [0, 2.6, 0], "to": [2.8, 0.1, 0], "width": 0.08, "color": "#ffc93c"},
- {"kind": "rock", "count": 60, "layout": "scatter", "spread": 9, "s": 0.3, "at": [0, 1.2, -1.2], "color": "#8a8378"}
-], "camera": {"move": "pull", "yaw": 0, "pitch": 8}}},
-{"id": "thin", "say": "और यह परत पतली रह जाए, तो नीचे की मिट्टी पर हद से ज़्यादा बोझ पड़ता है। पटरी की नींव ही कमज़ोर।", "visual": {"type": "compare", "title": "परत की मोटाई", "left": {"title": "पतली परत", "points": ["मिट्टी पर ज़्यादा बोझ"]}, "right": {"title": "मोटी परत", "points": ["बोझ फैला हुआ"]}}},
-{"id": "moss", "say": "पर अगर नीचे ज़मीन ही पक्की न हो तो? इंग्लैंड में चैट मॉस नाम का दलदल था, जिसमें सात से नौ मीटर तक सड़ी वनस्पति भरी थी।", "visual": {"type": "photo", "search": ["Chat Moss railway", "peat bog England"], "caption": "Chat Moss, इंग्लैंड"}},
-{"id": "moss-fail", "say": "इंजीनियर जॉर्ज स्टीफ़ेन्सन ने पहले सोचा कि मलबा भरते जाओ, कभी तो तली मिलेगी। पर मलबा बहकर इधर-उधर निकल जाता था।", "visual": {"type": "3d", "place": "field", "time": "storm", "things": [
- {"kind": "water", "size": [30, 20], "at": [0, 0, 0], "color": "#5b5a3a"},
- {"kind": "rock", "count": 80, "layout": "scatter", "spread": 7, "s": 0.4, "over": 2.5, "at": [0, 0.6, 0], "color": "#8a8378", "move": {"to": [0, -0.8, 0], "cue": "बहकर"}},
- {"kind": "worker", "at": [-5, 0.1, 2]}
-], "camera": {"move": "push", "yaw": 25, "pitch": 24}}},
-{"id": "moss-float", "say": "तो उसने पटरी को तैरा दिया। झाड़ियों और टहनियों के गट्ठर बिछाए, ऊपर तारकोल और फिर पत्थर।", "visual": {"type": "3d", "place": "studio", "headline": "तैरती पटरी", "things": [
- {"kind": "water", "size": [16, 10], "at": [0, 0, 0], "color": "#5b5a3a"},
- {"kind": "box", "size": [9, 0.4, 3.4], "at": [0, 0.2, 0], "color": "#6f7d3a", "cue": "गट्ठर", "label": "टहनियाँ"},
- {"kind": "box", "size": [9, 0.12, 3.2], "at": [0, 0.6, 0], "color": "#222222", "cue": "तारकोल", "label": "तारकोल"},
- {"kind": "rock", "count": 160, "layout": "grid", "cols": 32, "gap": 0.6, "s": 0.2, "at": [0, 0.85, 0], "cue": "पत्थर", "color": "#a89f91"},
- {"kind": "box", "size": [9, 0.15, 0.12], "at": [0, 1.1, 0.7], "color": "#c9ccd2"},
- {"kind": "box", "size": [9, 0.15, 0.12], "at": [0, 1.1, -0.7], "color": "#c9ccd2"}
-], "camera": {"move": "orbit", "yaw": 35, "pitch": 22}}},
-{"id": "moss-win", "say": "अठारह सौ तीस में पहली ट्रेन उस दलदल से गुज़री। वह लाइन आज भी चल रही है।", "visual": {"type": "timeline", "title": "Chat Moss", "items": [
- {"when": "1826", "text": "दलदल बनी चुनौती"}, {"when": "1830", "text": "पहली ट्रेन", "cue": "पहली ट्रेन"}, {"when": "आज", "text": "लाइन चालू", "cue": "आज भी"}]}},
-{"id": "hexham-why", "say": "अब हेक्सम का राज़ भी खुलता है। दलदली ज़मीन पर पत्थर लगातार धँसते हैं, और पटरी को बराबर रखने के लिए नए डालने पड़ते हैं।", "visual": {"type": "3d", "place": "field", "time": "sunset", "headline": "हेक्सम का राज़", "things": [
- {"kind": "water", "size": [30, 20], "at": [0, 0, 0], "color": "#5b5a3a"},
- {"kind": "rock", "count": 120, "layout": "grid", "cols": 24, "gap": 0.6, "s": 0.25, "at": [0, 0.4, 0], "color": "#7a7268", "move": {"to": [0, -0.3, 0], "cue": "धँसते", "cue2": "बराबर"}},
- {"kind": "rock", "count": 120, "layout": "grid", "cols": 24, "gap": 0.6, "s": 0.25, "seed": 9, "at": [0, 5, 0], "color": "#c4b59c", "move": {"to": [0, 0.5, 0], "cue": "बराबर"}},
- {"kind": "box", "size": [10, 0.15, 0.12], "at": [0, 0.9, 0.5], "color": "#c9ccd2"},
- {"kind": "box", "size": [10, 0.15, 0.12], "at": [0, 0.9, -0.5], "color": "#c9ccd2"}
-], "camera": {"move": "push", "yaw": 30, "pitch": 16}}},
-
-{"id": "shape-q", "chapter": "गोल क्यों नहीं", "say": "अब एक सवाल। पटरी के नीचे चिकने गोल कंकड़ डालें या टेढ़े-मेढ़े नुकीले पत्थर? कौन बेहतर टिकेगा?", "pause": 0.8, "visual": {"type": "question", "text": "पटरी के लिए कौन से पत्थर?", "options": ["चिकने गोल", "नुकीले टेढ़े"], "answer": 1, "cue": "कौन बेहतर टिकेगा"}},
-{"id": "round", "say": "गोल कंकड़ कंचों की तरह हैं। ऊपर से दबाओ, तो एक-दूसरे पर लुढ़ककर किनारे भाग जाते हैं।", "visual": {"type": "3d", "place": "studio", "headline": "गोल: फिसलते हैं", "things": [
- {"kind": "sphere", "size": [0.35], "count": 40, "layout": "scatter", "spread": 2.4, "at": [-0.2, 0, 0], "color": "#c9bfae", "move": {"to": [-3.5, 0, 0], "cue": "लुढ़ककर"}},
- {"kind": "sphere", "size": [0.35], "count": 40, "layout": "scatter", "spread": 2.4, "seed": 9, "at": [0.2, 0, 0], "color": "#b9ae9c", "move": {"to": [3.5, 0, 0], "cue": "लुढ़ककर"}},
- {"kind": "box", "size": [2.4, 0.8, 2.4], "at": [0, 3, 0], "color": "#4a4e59", "move": {"to": [0, 0.5, 0], "cue": "दबाओ", "cue2": "भाग"}}
-], "camera": {"move": "static", "yaw": 10, "pitch": 20}}},
-{"id": "sharp", "say": "नुकीले पत्थरों के कोने एक-दूसरे में फँस जाते हैं। दबाव पड़े तो वे और कसकर अटकते हैं।", "visual": {"type": "3d", "place": "studio", "headline": "नुकीले: फँसते हैं", "things": [
- {"kind": "rock", "count": 110, "layout": "stack", "cols": 6, "s": 0.4, "at": [0, 0.2, 0], "color": "#a89f91"},
- {"kind": "box", "size": [2.4, 0.8, 2.4], "at": [0, 4.6, 0], "color": "#4a4e59", "move": {"to": [0, 2.2, 0], "cue": "दबाव", "cue2": "अटकते"}}
-], "camera": {"move": "push", "yaw": 35, "pitch": 18}}},
-{"id": "ship-compare", "say": "इसी को इंटरलॉक होना कहते हैं। हज़ारों ढीले टुकड़े, बिना किसी सीमेंट के, एक मज़बूत बिस्तर बन जाते हैं।", "visual": {"type": "compare", "title": "Interlock", "left": {"title": "गोल कंकड़", "points": ["लुढ़कते हैं", "फैल जाते हैं"]}, "right": {"title": "नुकीले पत्थर", "points": ["अटकते हैं", "टिके रहते हैं"], "cue": "हज़ारों"}, "verdict": "बिना सीमेंट की पकड़", "cue": "मज़बूत बिस्तर"}},
-{"id": "side-hold", "say": "यह है दूसरा काम। पत्थर स्लीपर को चारों तरफ़ से जकड़ते हैं, ताकि ट्रेन के धक्कों से पटरी दाएँ-बाएँ न खिसके।", "visual": {"type": "3d", "place": "field", "time": "day", "things": [
- {"kind": "rock", "count": 600, "layout": "grid", "cols": 56, "gap": 0.6, "s": 0.18, "at": [0, 0.08, 0], "color": "#8a8378"},
- {"kind": "box", "size": [0.28, 0.16, 2.4], "count": 21, "layout": "row", "gap": 2.3, "at": [0, 0.14, 0], "color": "#9d9a93"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, 0.75], "color": "#d9dde4"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, -0.75], "color": "#d9dde4"},
- {"kind": "arrow", "dir": "in", "color": "#ff6b4a", "at": [0, 0.5, -3.2], "cue": "धक्कों", "label": "धक्का"},
- {"kind": "arrow", "dir": "out", "color": "#ffc93c", "at": [0, 0.5, 3.2], "cue": "धक्कों"}
-], "camera": {"move": "crane", "yaw": 55, "pitch": 34, "zoom": 1.3}}},
-{"id": "not-glued", "say": "और कमाल यह है कि ढीले होने की वजह से इन्हें बाद में हिलाया, भरा और सीधा किया जा सकता है। यह बात याद रखिए।", "visual": {"type": "headline", "text": "ढीले हैं, इसीलिए *काम* के", "sub": "इस पर लौटेंगे", "bg": "grid"}},
-{"id": "tease-heat", "say": "लेकिन पटरी पर एक ऐसी ताक़त भी लगती है जिसमें कोई ट्रेन शामिल ही नहीं। वह आसमान से आती है।", "visual": {"type": "3d", "place": "desert", "time": "day", "things": [
- {"kind": "sun", "s": 2, "at": [0, 5, -4], "move": {"bob": 0.2}},
- {"kind": "box", "size": [14, 0.2, 0.15], "at": [0, 0.3, 0.75], "color": "#6b707a"},
- {"kind": "box", "size": [14, 0.2, 0.15], "at": [0, 0.3, -0.75], "color": "#6b707a"},
- {"kind": "box", "size": [0.3, 0.2, 2.4], "count": 19, "layout": "row", "gap": 2.4, "at": [0, 0.1, 0], "color": "#7a5a3a"}
-], "camera": {"move": "rise", "yaw": 15, "pitch": 6}}},
-
-{"id": "heat-start", "chapter": "गर्मी का हमला", "say": "गर्मी में लोहा फैलता है। एक किलोमीटर स्टील को चालीस डिग्री और गर्म करो, तो वह करीब आधा मीटर लंबा होना चाहेगा।", "visual": {"type": "equation", "title": "1 km स्टील, +40°C", "parts": [{"value": "1000 m", "label": "लंबाई"}, {"value": "40°", "label": "गर्मी", "op": "×", "cue": "चालीस"}, {"value": "0.000012", "label": "स्टील का फैलाव", "op": "×"}], "result": "≈ आधा मीटर", "cue": "आधा मीटर"}},
-{"id": "gaps", "say": "पुरानी पटरियों में जोड़ों पर थोड़ी खाली जगह छोड़ी जाती थी, ताकि लोहा उसमें फैल सके।", "visual": {"type": "3d", "place": "studio", "headline": "जोड़ में जगह", "things": [
- {"kind": "box", "size": [4, 0.6, 0.5], "at": [-2.5, 0, 0], "color": "#8a8f98", "move": {"to": [-2.1, 0, 0], "cue": "फैल"}},
- {"kind": "box", "size": [4, 0.6, 0.5], "at": [2.5, 0, 0], "color": "#8a8f98", "move": {"to": [2.1, 0, 0], "cue": "फैल"}},
- {"kind": "arrow", "dir": "down", "at": [0, 3.4, 0], "cue": "खाली"}
-], "camera": {"move": "push", "yaw": 5, "pitch": 24}}},
-{"id": "welded", "say": "आज कई लाइनों पर पटरियाँ जोड़कर लंबी कर दी जाती हैं। जोड़ कम, तो सफ़र मुलायम और मरम्मत कम।", "visual": {"type": "photo", "search": ["continuous welded rail track", "rail welding track"], "caption": "Welded rail"}},
-{"id": "force", "say": "पर अब फैलने की जगह नहीं बची। तो लोहा अपने ही अंदर ज़ोर जमा करता है, दबे हुए स्प्रिंग की तरह।", "visual": {"type": "3d", "place": "desert", "time": "sunset", "headline": "अंदर जमा ज़ोर", "things": [
- {"kind": "box", "size": [10, 0.4, 0.3], "at": [0, 0.6, 0], "color": "#d3522e"},
- {"kind": "box", "size": [1, 1.8, 1], "at": [-5.6, 0, 0], "color": "#4a4e59"},
- {"kind": "box", "size": [1, 1.8, 1], "at": [5.6, 0, 0], "color": "#4a4e59"},
- {"kind": "arrow", "dir": "right", "s": 0.8, "at": [-4.5, 2, 0], "cue": "ज़ोर"},
- {"kind": "arrow", "dir": "left", "s": 0.8, "at": [4.5, 2, 0], "cue": "ज़ोर"}
-], "camera": {"move": "push", "yaw": 0, "pitch": 14}}},
-{"id": "buckle", "say": "ज़ोर हद से बढ़े, तो पटरी अचानक बगल में टेढ़ी हो जाती है। इसे बकलिंग या सन किंक कहते हैं।", "visual": {"type": "3d", "place": "desert", "time": "day", "headline": "Sun Kink", "things": [
- {"kind": "box", "size": [5, 0.2, 0.2], "at": [-4.5, 0.3, 0], "color": "#5d626c"},
- {"kind": "box", "size": [5, 0.2, 0.2], "at": [4.5, 0.3, 0], "color": "#5d626c"},
- {"kind": "beam", "from": [-2, 0.4, 0], "to": [0, 0.4, 0], "width": 0.1, "color": "#d3522e", "move": {"to": [0, 0, 1.2], "cue": "अचानक", "cue2": "टेढ़ी"}},
- {"kind": "beam", "from": [0, 0.4, 0], "to": [2, 0.4, 0], "width": 0.1, "color": "#d3522e", "move": {"to": [0, 0, 1.2], "cue": "अचानक", "cue2": "टेढ़ी"}},
- {"kind": "box", "size": [0.3, 0.2, 2.2], "count": 17, "layout": "row", "gap": 2.6, "at": [0, 0.05, 0], "color": "#7a5a3a"}
-], "camera": {"move": "crane", "yaw": 50, "pitch": 35, "zoom": 1.2}}},
-{"id": "buckle-photo", "say": "मुड़ी हुई पटरी पर ट्रेन का पहिया अपना रास्ता खो सकता है। यानी पटरी से उतरने का ख़तरा।", "visual": {"type": "photo", "search": ["rail buckling sun kink track", "buckled railway track"], "caption": "बकल हुई पटरी"}},
-{"id": "heat-hold", "say": "यहीं हमारा पत्थर तीसरा काम करता है। स्लीपर और पत्थरों का भारी बोझ मिलकर उस ज़ोर को दबाए रखता है।", "visual": {"type": "3d", "place": "field", "time": "day", "headline": "पत्थर पकड़े रखते हैं", "things": [
- {"kind": "rock", "count": 600, "layout": "grid", "cols": 56, "gap": 0.6, "s": 0.18, "over": 2.5, "at": [0, 0.08, 0], "color": "#8a8378"},
- {"kind": "box", "size": [0.28, 0.16, 2.4], "count": 21, "layout": "row", "gap": 2.3, "at": [0, 0.14, 0], "color": "#9d9a93"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, 0.75], "color": "#d3522e"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, -0.75], "color": "#d3522e"},
- {"kind": "sun", "s": 1.2, "at": [4, 3, -4]}
-], "camera": {"move": "pull", "yaw": 68, "pitch": 26, "zoom": 1.3}}},
-{"id": "neutral", "say": "एक चाल और है। पटरी को कसते समय एक आराम वाला तापमान चुना जाता है, जिस पर लोहे में कोई खिंचाव या दबाव न हो।", "visual": {"type": "table", "title": "पटरी के अंदर क्या होता है", "columns": ["तापमान", "लोहे में"], "rows": [["आराम से ठंडा", "खिंचाव"], ["आराम वाला", "कोई ज़ोर नहीं"], ["आराम से गर्म", "दबाव"]]}},
-{"id": "britain", "say": "ब्रिटेन में यह सत्ताईस डिग्री है, वहाँ की गर्मियों का औसत। अमेरिका में पैंतीस से तैंतालीस डिग्री तक रखा जाता है।", "visual": {"type": "number", "value": 27, "suffix": "°C", "label": "ब्रिटेन का आराम तापमान", "over": 1}},
-{"id": "slow", "say": "फिर भी बहुत तपती दोपहर में वहाँ ट्रेनें जान-बूझकर धीमी की जाती हैं, ताकि पटरी पर और ज़ोर न पड़े।", "visual": {"type": "3d", "place": "field", "time": "sunset", "things": [
- {"kind": "box", "size": [24, 0.2, 0.15], "at": [0, 0.2, 0.75], "color": "#6b707a"},
- {"kind": "box", "size": [24, 0.2, 0.15], "at": [0, 0.2, -0.75], "color": "#6b707a"},
- {"kind": "box", "size": [24, 0.2, 2.8], "at": [0, 0, 0], "color": "#8a8378"},
- {"kind": "engine", "at": [-8, 0.4, 0], "ry": 90, "move": {"to": [2, 0.4, 0], "cue": "धीमी"}},
- {"kind": "sun", "s": 1.6, "at": [6, 6, -6]}
-], "camera": {"move": "pan", "yaw": 25, "pitch": 10}}},
-
-{"id": "rain", "chapter": "पानी और घास", "say": "गर्मी संभल गई। अब आसमान से दूसरा हमला होता है: बारिश। और पानी मिट्टी को हलवा बना सकता है।", "visual": {"type": "3d", "place": "village", "time": "storm", "headline": "अब बारिश", "things": [
- {"kind": "sphere", "size": [0.06], "count": 300, "layout": "scatter", "spread": 7, "at": [0, 5, 0], "color": "#9ad4f7", "move": {"to": [0, 0, 0]}},
- {"kind": "box", "size": [10, 0.4, 4], "at": [0, -0.2, 0], "color": "#6b4f34"},
- {"kind": "box", "size": [10, 0.2, 0.15], "at": [0, 0.5, 0.75], "color": "#c9ccd2"},
- {"kind": "box", "size": [10, 0.2, 0.15], "at": [0, 0.5, -0.75], "color": "#c9ccd2"}
-], "camera": {"move": "push", "yaw": 30, "pitch": 14}}},
-{"id": "drain", "say": "पत्थरों के बीच खाली जगहें हैं। पानी उनमें से सीधा नीचे और किनारे बह जाता है, पटरी के पास रुकता नहीं। यह चौथा काम।", "visual": {"type": "3d", "place": "studio", "headline": "पानी निकल गया", "things": [
- {"kind": "rock", "count": 90, "layout": "stack", "cols": 6, "s": 0.4, "at": [0, 0.8, 0], "color": "#a89f91"},
- {"kind": "sphere", "size": [0.12], "count": 60, "layout": "scatter", "spread": 2, "at": [0, 4.5, 0], "color": "#4cc9f0", "move": {"to": [0, 0, 0], "cue": "सीधा", "cue2": "बह"}},
- {"kind": "box", "size": [6, 0.2, 4], "at": [0, -0.2, 0], "color": "#7a5a3a"},
- {"kind": "arrow", "dir": "right", "color": "#4cc9f0", "at": [2.2, 0.3, 1.5], "cue": "किनारे"}
-], "camera": {"move": "orbit", "yaw": 25, "pitch": 14}}},
-{"id": "weeds", "say": "पाँचवाँ काम छोटा लगता है, पर है ज़रूरी। पत्थरों की परत में घास-पौधों का जमना मुश्किल होता है।", "visual": {"type": "3d", "place": "field", "time": "morning", "headline": "घास को रोक", "things": [
- {"kind": "rock", "count": 250, "layout": "grid", "cols": 25, "gap": 0.6, "s": 0.2, "at": [-2.5, 0.1, 0], "color": "#8a8378", "label": "पत्थर"},
- {"kind": "cone", "size": [0.15, 0.8], "count": 140, "layout": "scatter", "spread": 2.2, "at": [4, 0, 0], "color": "#4f9d54", "over": 3, "label": "खुली मिट्टी"}
-], "camera": {"move": "push", "yaw": 10, "pitch": 30}}},
-{"id": "jobs-recap", "say": "तो गिनिए। वज़न फैलाना, पटरी को पकड़ना, गर्मी का ज़ोर सहना, पानी निकालना और घास रोकना।", "visual": {"type": "steps", "title": "पत्थर के 5 काम", "check": true, "items": [
- {"icon": "⚖️", "text": "वज़न फैलाना", "cue": "वज़न"}, {"icon": "🔒", "text": "पकड़ना", "cue": "पकड़ना"}, {"icon": "🌡️", "text": "गर्मी सहना", "cue": "गर्मी"}, {"icon": "💧", "text": "पानी निकालना", "cue": "पानी"}, {"icon": "🌿", "text": "घास रोकना", "cue": "घास"}]}},
-{"id": "thick", "say": "इसीलिए परत पतली नहीं रख सकते। कम से कम पंद्रह सेंटीमीटर, और तेज़ रफ़्तार लाइनों पर आधे मीटर तक।", "visual": {"type": "bars", "title": "पत्थर की परत", "unit": "cm", "items": [{"label": "कम से कम", "value": 15, "cue": "पंद्रह"}, {"label": "हाई स्पीड (तक)", "value": 50, "hi": true, "cue": "आधे मीटर"}]}},
-{"id": "tired", "say": "यानी हमारा पत्थर बड़ा काम का है। लेकिन हर कर्मचारी की तरह वह भी थकता है। और थका पत्थर ख़तरनाक होता है।", "visual": {"type": "3d", "place": "studio", "things": [
- {"kind": "rock", "s": 1.6, "at": [-2, 1.2, 0], "color": "#b3a794", "label": "नया"},
- {"kind": "sphere", "size": [1.1], "at": [2.4, 0, 0], "color": "#7d7468", "label": "थका हुआ", "cue": "थकता"}
-], "camera": {"move": "push", "yaw": 5, "pitch": 14}}},
-
-{"id": "wear", "chapter": "पत्थर भी बूढ़ा होता है", "say": "हर ट्रेन के साथ पत्थर आपस में रगड़ते हैं। धीरे-धीरे उनके नुकीले कोने घिस जाते हैं और वे गोल होने लगते हैं।", "visual": {"type": "3d", "place": "studio", "headline": "कोने घिसते हैं", "things": [
- {"kind": "rock", "s": 1.2, "at": [-1.4, 1, 0], "color": "#a89f91", "move": {"rock": 14, "speed": 7, "cue": "रगड़ते"}},
- {"kind": "rock", "seed": 8, "s": 1.2, "at": [1.1, 1, 0], "color": "#8a8378", "move": {"rock": -14, "speed": 7, "cue": "रगड़ते"}},
- {"kind": "sphere", "size": [0.08], "count": 120, "layout": "scatter", "spread": 1.8, "at": [0, 0, 0], "color": "#d9c9a8", "cue": "घिस", "over": 2.5}
-], "camera": {"move": "push", "yaw": 15, "pitch": 18}}},
-{"id": "lump", "say": "घिसकर बना बारीक चूरा पानी से मिलता है और चिपककर कंक्रीट के ढेले जैसा बन जाता है।", "visual": {"type": "flow", "title": "नाली कैसे बंद होती है", "nodes": [{"icon": "🌫️", "text": "चूरा", "cue": "चूरा"}, {"icon": "💧", "text": "पानी", "cue": "पानी"}, {"icon": "🧱", "text": "ढेला", "cue": "ढेले"}]}},
-{"id": "bad", "say": "अब न पकड़ पहले जैसी, न पानी का रास्ता। पटरी के कुछ हिस्से बैठने लगते हैं।", "visual": {"type": "3d", "place": "field", "time": "storm", "headline": "पटरी बैठने लगी", "things": [
- {"kind": "box", "size": [5, 0.2, 0.2], "at": [-5, 0.8, 0], "color": "#c9ccd2"},
- {"kind": "beam", "from": [-2.5, 0.9, 0], "to": [0, 0.9, 0], "width": 0.1, "color": "#c9ccd2", "move": {"to": [0, -0.4, 0], "cue": "बैठने"}},
- {"kind": "beam", "from": [0, 0.9, 0], "to": [2.5, 0.9, 0], "width": 0.1, "color": "#c9ccd2", "move": {"to": [0, -0.4, 0], "cue": "बैठने"}},
- {"kind": "box", "size": [5, 0.2, 0.2], "at": [5, 0.8, 0], "color": "#c9ccd2"},
- {"kind": "box", "size": [15, 0.8, 3], "at": [0, -0.6, 0], "color": "#6b5f4f"},
- {"kind": "water", "size": [4, 3], "at": [0, 0.25, 0], "color": "#5b7a8a"}
-], "camera": {"move": "push", "yaw": 12, "pitch": 14}}},
-{"id": "tamp-q", "say": "तो बैठी हुई पटरी को ऊपर कैसे लाएँगे? पूरी पटरी उखाड़कर, या बिना कुछ खोले?", "pause": 0.8, "visual": {"type": "question", "text": "बैठी पटरी कैसे उठे?", "options": ["पूरी उखाड़ो", "बिना खोले"], "answer": 1, "cue": "बिना कुछ खोले"}},
-{"id": "beaters", "say": "पहले यह काम मज़दूर हाथ के औज़ारों से करते थे, स्लीपर के नीचे पत्थर ठोक-ठोककर।", "visual": {"type": "3d", "place": "village", "time": "day", "things": [
- {"kind": "worker", "at": [-1.5, 0, 2], "ry": 180, "move": {"rock": 16, "axis": "x", "speed": 5, "cue": "ठोक"}},
- {"kind": "worker", "at": [1.5, 0, -2], "move": {"rock": -16, "axis": "x", "speed": 5, "cue": "ठोक"}},
- {"kind": "box", "size": [0.5, 0.25, 2.6], "at": [0, 0.15, 0], "color": "#7a5a3a"},
- {"kind": "box", "size": [8, 0.15, 0.12], "at": [0, 0.4, 0.75], "color": "#6b707a"},
- {"kind": "box", "size": [8, 0.15, 0.12], "at": [0, 0.4, -0.75], "color": "#6b707a"},
- {"kind": "rock", "count": 250, "layout": "grid", "cols": 40, "gap": 0.6, "s": 0.18, "at": [0, 0.08, 0], "color": "#8a8378"}
-], "camera": {"move": "orbit", "yaw": 40, "pitch": 18}}},
-{"id": "tamper", "say": "आज यह काम टैम्पिंग मशीन करती है। वह स्लीपर और पटरी को पकड़कर सही ऊँचाई तक उठाती है।", "visual": {"type": "photo", "search": ["tamping machine railway track", "ballast tamper"], "caption": "Tamping machine"}},
-{"id": "tines", "say": "फिर लोहे की काँपती उँगलियाँ पत्थरों में घुसती हैं। कंपन इतना तेज़ कि पत्थर कुछ पल के लिए पानी की तरह बर्ताव करते हैं।", "visual": {"type": "3d", "place": "studio", "headline": "पत्थर बने पानी", "things": [
- {"kind": "rock", "count": 100, "layout": "stack", "cols": 7, "s": 0.35, "at": [0, 0.2, 0], "color": "#8a8378", "move": {"sway": 0.08, "speed": 30, "cue": "कंपन"}},
- {"kind": "box", "size": [3, 0.5, 1], "at": [0, 2.4, 0], "color": "#9d9a93", "label": "स्लीपर"},
- {"kind": "box", "size": [0.25, 3, 0.25], "at": [-1.8, 4.5, 0], "color": "#f2b632", "move": {"to": [-1.3, 0.4, 0], "cue": "घुसती"}},
- {"kind": "box", "size": [0.25, 3, 0.25], "at": [1.8, 4.5, 0], "color": "#f2b632", "move": {"to": [1.3, 0.4, 0], "cue": "घुसती"}}
-], "camera": {"move": "push", "yaw": 18, "pitch": 16}}},
-{"id": "packed", "say": "उँगलियाँ नीचे से भिंचती हैं, पत्थर स्लीपर के नीचे ठस जाते हैं। पटरी ऊपर, और एक भी बोल्ट खोले बिना।", "visual": {"type": "3d", "place": "studio", "things": [
- {"kind": "rock", "count": 70, "layout": "stack", "cols": 6, "s": 0.35, "at": [0, 0.1, 0], "color": "#8a8378"},
- {"kind": "box", "size": [3, 0.5, 1], "at": [0, 1.4, 0], "color": "#9d9a93", "move": {"to": [0, 2.3, 0], "cue": "पटरी ऊपर"}},
- {"kind": "box", "size": [0.25, 2.6, 0.25], "at": [-1.8, 0.3, 0], "color": "#f2b632", "move": {"to": [-0.8, 0.3, 0], "cue": "भिंचती"}},
- {"kind": "box", "size": [0.25, 2.6, 0.25], "at": [1.8, 0.3, 0], "color": "#f2b632", "move": {"to": [0.8, 0.3, 0], "cue": "भिंचती"}}
-], "camera": {"move": "static", "yaw": 0, "pitch": 12}}},
-{"id": "cleaner-intro", "say": "पर अगर पत्थरों के बीच चूरा ही भर गया हो, तो उठाना काफ़ी नहीं। अब उन्हें नहलाने का नहीं, छानने का वक़्त है।", "visual": {"type": "headline", "text": "अब *छलनी* की बारी", "sub": "Ballast cleaner", "bg": "rays"}},
-{"id": "cutter", "say": "एक मशीन स्लीपर के नीचे पट्टी चलाकर सारे पत्थर खोद निकालती है, पटरी अपनी जगह पर ही रहती है।", "visual": {"type": "photo", "search": ["ballast cleaner machine railway", "ballast cleaning machine"], "caption": "Ballast cleaner"}},
-{"id": "sieve", "say": "पत्थर हिलती हुई जाली पर गिरते हैं। चूरा और छोटे टुकड़े नीचे निकल जाते हैं। यही उनका रिटायरमेंट है।", "visual": {"type": "3d", "place": "factory", "headline": "छलनी", "things": [
- {"kind": "box", "size": [5, 0.15, 2.4], "at": [0, 2.6, 0], "color": "#4a4e59", "move": {"sway": 0.25, "swayAxis": "x", "speed": 14}},
- {"kind": "rock", "count": 40, "layout": "scatter", "spread": 4, "s": 0.4, "at": [0, 3.1, 0], "color": "#a89f91", "over": 2},
- {"kind": "sphere", "size": [0.08], "count": 150, "layout": "scatter", "spread": 2, "at": [0, 2.4, 0], "color": "#d9c9a8", "move": {"to": [0, 0, 0], "cue": "चूरा"}}
-], "camera": {"move": "push", "yaw": 25, "pitch": 18}}},
-{"id": "return", "say": "जो पत्थर अब भी बड़े और काम के हैं, वे नए पत्थरों के साथ वापस पटरी पर लौट आते हैं।", "visual": {"type": "3d", "place": "field", "time": "morning", "things": [
- {"kind": "rock", "count": 600, "layout": "grid", "cols": 56, "gap": 0.6, "s": 0.18, "over": 3, "at": [0, 0.08, 0], "color": "#a89f91"},
- {"kind": "box", "size": [0.28, 0.16, 2.4], "count": 21, "layout": "row", "gap": 2.3, "at": [0, 0.14, 0], "color": "#9d9a93"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, 0.75], "color": "#6b707a"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, -0.75], "color": "#6b707a"}
-], "camera": {"move": "orbit", "yaw": -35, "pitch": 30, "zoom": 1.2}}},
-{"id": "retire", "say": "और हमारा पत्थर? किसी दिन वह भी इतना घिसेगा कि जाली से निकल जाएगा। तब उसकी ड्यूटी कोई नया नुकीला पत्थर सँभालेगा।", "visual": {"type": "3d", "place": "studio", "headline": "रिटायरमेंट", "things": [
- {"kind": "box", "size": [4, 0.12, 0.3], "at": [0, 2, 0.6], "color": "#4a4e59"},
- {"kind": "box", "size": [4, 0.12, 0.3], "at": [0, 2, -0.6], "color": "#4a4e59"},
- {"kind": "sphere", "size": [0.4], "at": [0, 2.2, 0], "color": "#ffc93c", "label": "हमारा पत्थर", "move": {"to": [0, 0, 0], "cue": "निकल"}},
- {"kind": "rock", "s": 0.9, "seed": 12, "at": [-5, 2.8, 0], "color": "#c4b59c", "label": "नया", "cue": "नया", "move": {"to": [0, 2.8, 0], "cue": "नया"}}
-], "camera": {"move": "static", "yaw": 20, "pitch": 18}}},
-{"id": "slow-after","say": "ताज़े पत्थर अभी पूरी तरह बैठे नहीं होते। इसलिए ऐसे हिस्से पर कुछ समय अक्सर ट्रेन धीमी चलाई जाती है।", "visual": {"type": "3d", "place": "field", "time": "day", "things": [
- {"kind": "box", "size": [24, 0.2, 2.8], "at": [0, 0, 0], "color": "#a89f91"},
- {"kind": "box", "size": [24, 0.2, 0.15], "at": [0, 0.2, 0.75], "color": "#6b707a"},
- {"kind": "box", "size": [24, 0.2, 0.15], "at": [0, 0.2, -0.75], "color": "#6b707a"},
- {"kind": "coach", "at": [8, 0.4, 0], "ry": 90, "move": {"to": [2, 0.4, 0], "linear": true}},
- {"kind": "sign", "at": [-4, 0, 2.6], "label": "धीरे", "cue": "धीमी"}
-], "camera": {"move": "push", "yaw": -25, "pitch": 12}}},
-
-{"id": "why-keep", "chapter": "पत्थर हटा क्यों न दें", "say": "इतनी घिसाई, इतनी मशीनें, इतनी मरम्मत। तो पत्थर हटाकर सीधे कंक्रीट क्यों न बिछा दें?", "pause": 0.7, "visual": {"type": "headline", "text": "पत्थर *हटा* दें?", "sub": "कंक्रीट डाल दें?", "bg": "waves"}},
-{"id": "slab", "say": "ऐसा होता है। इसे बैलास्टलेस ट्रैक कहते हैं, जिसमें पटरी कंक्रीट की सिल्लियों पर कसी जाती है।", "visual": {"type": "photo", "search": ["ballastless slab track", "slab track railway"], "caption": "बिना पत्थर की पटरी"}},
-{"id": "slab-3d", "say": "यहाँ पत्थर खिसकते नहीं, टैम्पिंग की ज़रूरत नहीं, और इसकी उम्र सौ साल तक बताई जाती है।", "visual": {"type": "3d", "place": "city", "time": "day", "headline": "बिना पत्थर", "things": [
- {"kind": "box", "size": [16, 0.5, 3], "at": [0, 0, 0], "color": "#d5d2c9", "label": "कंक्रीट"},
- {"kind": "box", "size": [0.4, 0.12, 0.4], "count": 20, "layout": "row", "gap": 2, "at": [0, 0.5, 0.75], "color": "#3a3d46"},
- {"kind": "box", "size": [0.4, 0.12, 0.4], "count": 20, "layout": "row", "gap": 2, "at": [0, 0.5, -0.75], "color": "#3a3d46"},
- {"kind": "box", "size": [16, 0.15, 0.1], "at": [0, 0.62, 0.75], "color": "#6b707a"},
- {"kind": "box", "size": [16, 0.15, 0.1], "at": [0, 0.62, -0.75], "color": "#6b707a"},
- {"kind": "coach", "at": [-10, 0.77, 0], "ry": 90, "move": {"to": [10, 0.77, 0], "linear": true}}
-], "camera": {"move": "static", "yaw": 35, "pitch": 18, "zoom": 1.2}}},
-{"id": "flying", "say": "तेज़ रफ़्तार पर एक और फ़ायदा है। पत्थर उछलकर ट्रेन या ढाँचे को चोट पहुँचा सकते हैं। पत्थर ही नहीं, तो वह नुक़सान भी नहीं।", "visual": {"type": "3d", "place": "field", "time": "sunset", "headline": "उड़ते पत्थर", "things": [
- {"kind": "coach", "at": [-10, 1.1, 0], "ry": 90, "move": {"to": [8, 1.1, 0], "linear": true}},
- {"kind": "rock", "count": 200, "layout": "grid", "cols": 40, "gap": 0.6, "s": 0.18, "at": [0, 0.08, 0], "color": "#8a8378"},
- {"kind": "rock", "s": 0.3, "at": [-1, 0.2, 1.4], "color": "#ffc93c", "move": {"to": [3, 0.4, 3], "arc": 2.5, "cue": "उछलकर"}},
- {"kind": "rock", "s": 0.25, "seed": 5, "at": [1, 0.2, 1.3], "color": "#ffc93c", "move": {"to": [5, 0.3, 2.5], "arc": 1.8, "cue": "उछलकर"}}
-], "camera": {"move": "static", "yaw": 15, "pitch": 12, "zoom": 1.2}}},
-{"id": "rrts", "say": "भारत में भी दिल्ली-मेरठ की तेज़ क्षेत्रीय रेल में बिना पत्थर वाली पटरी का एक सिस्टम इस्तेमाल हुआ है।", "visual": {"type": "photo", "search": ["Delhi Meerut RRTS train", "Namo Bharat train"], "caption": "दिल्ली–मेरठ RRTS"}},
-{"id": "cost-q", "say": "तो हर जगह यही क्यों नहीं? अंदाज़ा लगाइए, सबसे बड़ी रुकावट क्या होगी?", "pause": 0.8, "visual": {"type": "question", "text": "हर जगह कंक्रीट क्यों नहीं?", "options": ["शुरुआती ख़र्च", "कंक्रीट कमज़ोर है", "ट्रेन फिसलती है"], "answer": 0, "cue": "सबसे बड़ी रुकावट"}},
-{"id": "cost-de", "say": "बनाने का ख़र्च। जर्मनी की रेलवे के एक अनुमान में कई मामलों में अट्ठाईस प्रतिशत ज़्यादा।", "visual": {"type": "number", "value": 28, "prefix": "+", "suffix": "%", "label": "महँगा (जर्मन अनुमान)", "over": 1}},
-{"id": "cost-uk", "say": "ब्रिटेन की नेटवर्क रेल तो इसे लगभग चार गुना महँगा बताती है। यानी फ़र्क़ जगह और काम के हिसाब से बहुत बदलता है।", "visual": {"type": "bars", "title": "लगाने का ख़र्च (UK)", "unit": "गुना", "items": [{"label": "पत्थर वाली", "value": 1}, {"label": "कंक्रीट वाली", "value": 4, "hi": true, "cue": "चार गुना"}]}},
-{"id": "repair", "say": "ऊपर से शोर आम तौर पर ज़्यादा। और अगर कंक्रीट की सिल्ली टूट जाए, तो मरम्मत लंबी और महँगी।", "visual": {"type": "3d", "place": "city", "time": "night", "things": [
- {"kind": "box", "size": [3.8, 0.5, 3], "at": [-4, 0, 0], "color": "#d5d2c9"},
- {"kind": "box", "size": [3.8, 0.5, 3], "at": [0, 0, 0], "color": "#d5d2c9", "move": {"to": [0, -0.3, 0], "cue": "टूट"}},
- {"kind": "box", "size": [3.8, 0.5, 3], "at": [4, 0, 0], "color": "#d5d2c9"},
- {"kind": "beam", "from": [-1, 0.55, 1.5], "to": [0.6, 0.55, -1.5], "width": 0.08, "color": "#d3222e", "cue": "टूट"},
- {"kind": "worker", "at": [1, 0.5, 2.4], "cue": "मरम्मत"}
-], "camera": {"move": "push", "yaw": 25, "pitch": 30}}},
-{"id": "verdict", "say": "इसलिए तेज़ और भारी लाइनों पर कंक्रीट को मानक माना जाने लगा है, पर दुनिया की ढेरों पटरियाँ अब भी पत्थरों पर भरोसा करती हैं।", "visual": {"type": "compare", "title": "कौन कहाँ बेहतर?", "left": {"title": "पत्थर", "points": ["बनाने में सस्ता", "आसानी से ठीक", "बार-बार देखभाल"]}, "right": {"title": "कंक्रीट", "points": ["कम देखभाल", "लंबी उम्र", "शुरू में महँगा"]}, "verdict": "काम के हिसाब से चुनाव", "cue": "भरोसा"}},
-
-{"id": "answer", "chapter": "असली जवाब", "say": "तो पटरी पर पत्थर क्यों? क्योंकि एक सस्ता, ढीला ढेर एक साथ वज़न, पकड़, गर्मी, पानी और घास संभाल लेता है।", "visual": {"type": "icons", "title": "इसलिए पत्थर", "items": [
- {"icon": "⚖️", "text": "वज़न", "cue": "वज़न"}, {"icon": "🔒", "text": "पकड़", "cue": "पकड़"}, {"icon": "🌡️", "text": "गर्मी", "cue": "गर्मी"}, {"icon": "💧", "text": "पानी", "cue": "पानी"}, {"icon": "🌿", "text": "घास", "cue": "घास"}]}},
-{"id": "loose", "say": "और याद है वह बात? ढीला होना उसकी कमज़ोरी नहीं, खूबी है। जब चाहो हिलाओ, ठूँसो, छानो, फिर से बिछाओ।", "visual": {"type": "3d", "place": "field", "time": "sunset", "headline": "ढीला ही मज़बूत", "things": [
- {"kind": "rock", "count": 600, "layout": "grid", "cols": 56, "gap": 0.6, "s": 0.18, "at": [0, 0.08, 0], "color": "#a89f91"},
- {"kind": "box", "size": [0.28, 0.16, 2.4], "count": 21, "layout": "row", "gap": 2.3, "at": [0, 0.14, 0], "color": "#9d9a93"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, 0.75], "color": "#c9ccd2"},
- {"kind": "box", "size": [14, 0.14, 0.1], "at": [0, 0.3, -0.75], "color": "#c9ccd2"},
- {"kind": "engine", "at": [-10, 0.44, 0], "ry": 90, "move": {"to": [7, 0.44, 0], "linear": true}}
-], "camera": {"move": "crane", "yaw": 40, "pitch": 14, "zoom": 1.2}}},
-{"id": "safety", "say": "अगली बार खिड़की से देखिए तो याद रखिए, वह रोड़ों का ढेर पटरी की नींव है। उसे छेड़ना या पटरी पर रखना बेहद ख़तरनाक है।", "visual": {"type": "3d", "place": "village", "time": "morning", "things": [
- {"kind": "rock", "s": 1, "at": [0, 0.7, 0], "color": "#b3a794", "label": "नींव"},
- {"kind": "rock", "count": 300, "layout": "scatter", "spread": 14, "s": 0.2, "at": [0, 0.08, 0], "color": "#8a8378"},
- {"kind": "person", "at": [-3, 0, 1], "ry": 60}
-], "camera": {"move": "pull", "yaw": 20, "pitch": 18}}},
-{"id": "end", "say": "अब अगला सवाल सोचिए। ट्रेन में कोई स्टीयरिंग नहीं होता, फिर पहिये मोड़ पर अपने आप कैसे मुड़ जाते हैं?", "visual": {"type": "end", "text": "बिना स्टीयरिंग ट्रेन कैसे मुड़ती है?", "next": "अगला सवाल"}}
-]
+ "lang": "hi",
+ "minutes": 9,
+ "mood": "curious",
+ "topic": "Railway track par patthar kyun hote hain: ek patthar ki poori zindagi",
+ "idea": "Railway track par patthar kyun hote hain?",
+ "titles": [
+  "रेल की पटरी पर पत्थर क्यों? वजह सिर्फ़ एक नहीं",
+  "पटरी के नीचे दस मीटर तक धँसे पत्थर: आख़िर क्यों?",
+  "अगर पटरी से सारे पत्थर हटा दें तो क्या होगा?"
+ ],
+ "bestTitle": 0,
+ "titleWhy": "It uses the exact words people search, and 'not just one reason' opens a gap. The only posted video has no views or click rate yet, so there is no data to go by.",
+ "description": "रेलवे ट्रैक पर पत्थर क्यों होते हैं? ये नुकीले पत्थर (ballast) सिर्फ़ भराव नहीं हैं। इनके बिना पटरी अपनी जगह पर टिक नहीं सकती।\n\nइस वीडियो में एक पत्थर की पूरी ज़िंदगी के साथ समझिए: सिक्के जितनी जगह से शुरू हुआ वज़न ज़मीन तक कैसे फैलता है, गोल कंकड़ क्यों नहीं चलते, गर्मी में पटरी को कौन पकड़ता है, पानी और घास का क्या होता है, घिसे हुए पत्थरों को मशीनें कैसे ठीक करती हैं, और कुछ लाइनों पर पत्थर बिल्कुल क्यों नहीं होते।\n\nआपने सफ़र में पटरी के पास और क्या अजीब चीज़ देखी है? कमेंट में बताइए।",
+ "tags": [
+  "railway track par patthar kyun hote hain",
+  "train track stones",
+  "track ballast hindi",
+  "ballast kya hai",
+  "railway engineering hindi",
+  "ballastless track",
+  "tamping machine",
+  "rail buckling",
+  "indian railways",
+  "science in hindi",
+  "civil engineering hindi",
+  "Chat Moss railway",
+  "kyun aur kaise"
+ ],
+ "thumbs": [
+  {
+   "text": "ये *बेकार* नहीं",
+   "layout": "left",
+   "color": "#ffc93c",
+   "scene": {
+    "place": "field",
+    "time": "sunset",
+    "things": [
+     {
+      "kind": "rock",
+      "s": 1.8,
+      "at": [
+       0,
+       1.4,
+       1.2
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       12,
+       0.3,
+       0.25
+      ],
+      "at": [
+       0,
+       0.3,
+       -1.6
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       0.3,
+       6
+      ],
+      "at": [
+       -3.2,
+       0,
+       0
+      ],
+      "color": "#8d8a83"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.7,
+       0.3,
+       6
+      ],
+      "at": [
+       3.2,
+       0,
+       0
+      ],
+      "color": "#8d8a83"
+     }
+    ],
+    "camera": {
+     "yaw": 25,
+     "pitch": 14,
+     "zoom": 1.15
+    }
+   }
+  },
+  {
+   "text": "पटरी *मुड़ गई*",
+   "tag": "गर्मी",
+   "layout": "top",
+   "color": "#ff7a45",
+   "scene": {
+    "place": "desert",
+    "time": "day",
+    "things": [
+     {
+      "kind": "beam",
+      "from": [
+       -7,
+       0.4,
+       0.7
+      ],
+      "to": [
+       -2,
+       0.4,
+       0.7
+      ],
+      "width": 0.16,
+      "color": "#5d626c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       -2,
+       0.4,
+       0.7
+      ],
+      "to": [
+       0,
+       0.4,
+       2.2
+      ],
+      "width": 0.16,
+      "color": "#d3522e"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       0.4,
+       2.2
+      ],
+      "to": [
+       2,
+       0.4,
+       0.7
+      ],
+      "width": 0.16,
+      "color": "#d3522e"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       2,
+       0.4,
+       0.7
+      ],
+      "to": [
+       7,
+       0.4,
+       0.7
+      ],
+      "width": 0.16,
+      "color": "#5d626c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       -7,
+       0.4,
+       -0.8
+      ],
+      "to": [
+       -2,
+       0.4,
+       -0.8
+      ],
+      "width": 0.16,
+      "color": "#5d626c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       -2,
+       0.4,
+       -0.8
+      ],
+      "to": [
+       0,
+       0.4,
+       0.7
+      ],
+      "width": 0.16,
+      "color": "#d3522e"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       0.4,
+       0.7
+      ],
+      "to": [
+       2,
+       0.4,
+       -0.8
+      ],
+      "width": 0.16,
+      "color": "#d3522e"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       2,
+       0.4,
+       -0.8
+      ],
+      "to": [
+       7,
+       0.4,
+       -0.8
+      ],
+      "width": 0.16,
+      "color": "#5d626c"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.4,
+       0.2,
+       3
+      ],
+      "count": 13,
+      "layout": "row",
+      "gap": 2.6,
+      "at": [
+       0,
+       0.05,
+       0
+      ],
+      "color": "#7a5a3a"
+     }
+    ],
+    "camera": {
+     "yaw": 65,
+     "pitch": 30,
+     "zoom": 1.2
+    }
+   }
+  },
+  {
+   "text": "*10 मीटर* नीचे",
+   "layout": "right",
+   "color": "#4cc9f0",
+   "scene": {
+    "place": "underground",
+    "time": "day",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 260,
+      "layout": "stack",
+      "cols": 5,
+      "s": 0.4,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.3,
+       0.2
+      ],
+      "at": [
+       0,
+       8.2,
+       0.9
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.3,
+       0.2
+      ],
+      "at": [
+       0,
+       8.2,
+       -0.9
+      ],
+      "color": "#c9ccd2"
+     }
+    ],
+    "camera": {
+     "yaw": 30,
+     "pitch": 6,
+     "zoom": 1.1
+    }
+   }
+  }
+ ],
+ "bestThumb": 0,
+ "sources": [
+  {
+   "id": "s1",
+   "title": "Track ballast (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Track_ballast"
+  },
+  {
+   "id": "s2",
+   "title": "Why rails buckle in Britain (Network Rail)",
+   "url": "https://www.networkrail.co.uk/stories/why-rails-buckle-in-britain/"
+  },
+  {
+   "id": "s3",
+   "title": "Tamping machine (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tamping_machine"
+  },
+  {
+   "id": "s4",
+   "title": "Ballast cleaner (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ballast_cleaner"
+  },
+  {
+   "id": "s5",
+   "title": "Ballastless track (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ballastless_track"
+  },
+  {
+   "id": "s6",
+   "title": "Chat Moss (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chat_Moss"
+  },
+  {
+   "id": "s7",
+   "title": "Thermal expansion (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Thermal_expansion"
+  },
+  {
+   "id": "s8",
+   "title": "Contact patch (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Contact_patch"
+  },
+  {
+   "id": "s9",
+   "title": "Track, rail transport (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Track_(rail_transport)"
+  },
+  {
+   "id": "s10",
+   "title": "Rail stressing (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Rail_stressing"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Over a swamp the ballast is likely to sink continuously",
+   "source": "s1",
+   "find": "Where the track is laid over a swamp the ballast is likely to sink continuously"
+  },
+  {
+   "text": "In the US rails are stressed to between 35 and 43 °C",
+   "source": "s10",
+   "find": "35 to 43"
+  },
+  {
+   "text": "Chat Moss was a challenge to the engineers in 1826",
+   "source": "s6",
+   "find": "Liverpool and Manchester Railway in 1826"
+  },
+  {
+   "text": "At Hexham, Australia, about 10 m of ballast appears to have sunk under the tracks after 150 years of topping up",
+   "source": "s1",
+   "find": "After 150 years of topping up at Hexham, Australia, there appears to be 10 m"
+  },
+  {
+   "text": "Good ballast is crushed stone",
+   "source": "s1",
+   "find": "Good quality track ballast is made of crushed stone"
+  },
+  {
+   "text": "The word ballast comes from stones used to steady ships",
+   "source": "s1",
+   "find": "nautical term for the stones used to stabilize a ship"
+  },
+  {
+   "text": "A railway wheel's contact patch is about the size of a dime, 252 square mm",
+   "source": "s8",
+   "find": "about the size of a dime"
+  },
+  {
+   "text": "Sleepers pass loads from the rails to the ballast and ground",
+   "source": "s9",
+   "find": "to transfer loads from the rails to the track ballast and the ground beneath"
+  },
+  {
+   "text": "Too little ballast overloads the soil underneath",
+   "source": "s1",
+   "find": "An insufficient depth of ballast causes overloading of the underlying soil"
+  },
+  {
+   "text": "Chat Moss peat is 7 to 9 m deep",
+   "source": "s6",
+   "find": "The depth of peat ranges from 24 to 30 feet"
+  },
+  {
+   "text": "Dumped spoil flowed away in the bog",
+   "source": "s6",
+   "find": "the liquidity of the bog allowed the spoil to flow away"
+  },
+  {
+   "text": "The line was floated on heather and branches topped with tar and rubble stone",
+   "source": "s6",
+   "find": "bound heather and branches topped with tar and covered with rubble stone"
+  },
+  {
+   "text": "The first train crossed Chat Moss in 1830 and the line is still used",
+   "source": "s6",
+   "find": "The first train ran through Chat Moss in 1830, and the line is still in use today"
+  },
+  {
+   "text": "Sharp edges make the stones interlock",
+   "source": "s1",
+   "find": "The sharp edges help the particles interlock with each other"
+  },
+  {
+   "text": "Ballast restrains sideways movement of the track",
+   "source": "s1",
+   "find": "to stabilize and restrain lateral movement of the track"
+  },
+  {
+   "text": "Steel expands 11 to 13 millionths of its length per degree",
+   "source": "s7",
+   "find": "11.0 to 13.0"
+  },
+  {
+   "text": "Heat expansion of long rails drives rail buckling",
+   "source": "s7",
+   "find": "Thermal expansion of long continuous sections of rail tracks is the driving force for rail buckling"
+  },
+  {
+   "text": "Welded track has few joints, is strong and rides smoothly",
+   "source": "s9",
+   "find": "this form of track is very strong, provides a smooth ride, and requires less maintenance"
+  },
+  {
+   "text": "The mass of sleepers and ballast contains rail forces and prevents buckling",
+   "source": "s2",
+   "find": "The mass of the sleepers and ballast are designed to contain these forces and prevent the track from buckling"
+  },
+  {
+   "text": "Britain's rails have a stress-free temperature of 27 degrees",
+   "source": "s2",
+   "find": "Our rails have a stress-free temperature of 27 degrees"
+  },
+  {
+   "text": "Trains slow down in heat to reduce forces on the track",
+   "source": "s2",
+   "find": "slow down to reduce the additional forces they apply to the railway"
+  },
+  {
+   "text": "Ballast lets water drain freely",
+   "source": "s9",
+   "find": "while allowing free drainage"
+  },
+  {
+   "text": "Ballast keeps down vegetation",
+   "source": "s1",
+   "find": "keep down vegetation"
+  },
+  {
+   "text": "Ballast is never laid less than 150 mm thick",
+   "source": "s1",
+   "find": "never be laid down less than 150 mm"
+  },
+  {
+   "text": "High-speed lines may need ballast up to half a metre thick",
+   "source": "s1",
+   "find": "may require ballast up to 0.5 metres"
+  },
+  {
+   "text": "Ballast wears, loses its sharp edges and becomes round",
+   "source": "s4",
+   "find": "loses its angularity, becoming rounded"
+  },
+  {
+   "text": "Fine dust and water stick together like a lump of concrete",
+   "source": "s4",
+   "find": "these fines stick together, making the ballast like a lump of concrete"
+  },
+  {
+   "text": "Before machines, track was packed by hand with beaters",
+   "source": "s3",
+   "find": "manual labour with the help of beaters"
+  },
+  {
+   "text": "A tamper lifts sleepers and rails and packs ballast underneath",
+   "source": "s3",
+   "find": "lifts each sleeper and the rails up, and packs ballast underneath"
+  },
+  {
+   "text": "Vibrating tines in effect liquefy the ballast",
+   "source": "s3",
+   "find": "in effect liquefy the ballast"
+  },
+  {
+   "text": "A cutter bar digs out ballast beneath the sleepers",
+   "source": "s4",
+   "find": "A cutter bar runs beneath sleeper level"
+  },
+  {
+   "text": "Good stones are returned to the track with fresh ballast",
+   "source": "s4",
+   "find": "returned to the track along with fresh ballast"
+  },
+  {
+   "text": "Speed limits are often reduced after fresh ballast is laid",
+   "source": "s1",
+   "find": "Speed limits are often reduced for a period of time"
+  },
+  {
+   "text": "Ballastless track is considered standard for high-speed and heavy-haul lines",
+   "source": "s5",
+   "find": "considered the standard for high-speed and heavy-haul railway lines"
+  },
+  {
+   "text": "Ballastless track can last up to 100 years",
+   "source": "s5",
+   "find": "up to 100 years"
+  },
+  {
+   "text": "It needs no tamping",
+   "source": "s5",
+   "find": "tamping is not necessary due to the absence of ballast"
+  },
+  {
+   "text": "It removes flying-ballast damage",
+   "source": "s5",
+   "find": "elimination of flying-ballast damage"
+  },
+  {
+   "text": "Delhi-Meerut RRTS uses a ballastless system",
+   "source": "s5",
+   "find": "Delhi-Meerut RRTS"
+  },
+  {
+   "text": "Deutsche Bahn: in many cases 28 percent costlier to build",
+   "source": "s5",
+   "find": "28 percent higher"
+  },
+  {
+   "text": "Network Rail: slab track costs about four times as much to install",
+   "source": "s2",
+   "find": "approximately four times as much to install"
+  },
+  {
+   "text": "Ballastless track is noisier",
+   "source": "s5",
+   "find": "higher noise"
+  },
+  {
+   "text": "Damaged slabs mean longer and costlier repairs",
+   "source": "s5",
+   "find": "longer and more expensive repairs"
+  }
+ ],
+ "clips": [
+  {
+   "from": "coin",
+   "to": "spread-soil",
+   "title": "पूरी ट्रेन, सिक्के जितनी जगह पर",
+   "caption": "पहिये का वज़न ज़मीन तक कैसे पहुँचता है?"
+  },
+  {
+   "from": "shape-q",
+   "to": "side-hold",
+   "title": "पटरी पर गोल कंकड़ क्यों नहीं?",
+   "caption": "नुकीले पत्थरों का राज़"
+  },
+  {
+   "from": "welded",
+   "to": "heat-hold",
+   "title": "गर्मी में पटरी मुड़ क्यों सकती है?",
+   "caption": "और उसे कौन पकड़े रखता है?"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "open",
+   "chapter": "दस मीटर पत्थर",
+   "say": "एक जगह पटरी के नीचे दस मीटर तक पत्थर धँसे पड़े हैं। डेढ़ सौ साल से ऊपर से और डाले जाते रहे।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "150 साल से धँसते पत्थर",
+    "things": [
+     { "kind": "box", "size": [2.2, 9.3, 2], "at": [-2.6, 0, -0.3], "color": "#6b5442" },
+     { "kind": "box", "size": [2.2, 9.3, 2], "at": [2.6, 0, -0.3], "color": "#6b5442" },
+     {
+      "kind": "rock",
+      "count": 300,
+      "layout": "stack",
+      "cols": 5,
+      "s": 0.4,
+      "over": 4,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.25,
+       0.15
+      ],
+      "at": [
+       0,
+       9.3,
+       0.8
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.25,
+       0.15
+      ],
+      "at": [
+       0,
+       9.3,
+       -0.8
+      ],
+      "color": "#c9ccd2"
+     }
+    ],
+    "camera": {
+     "move": "rise",
+     "yaw": 28,
+     "pitch": 8
+    }
+   }
+  },
+  {
+   "id": "depth",
+   "say": "यह जगह है ऑस्ट्रेलिया का हेक्सम, और दस मीटर एक अंदाज़ा है। यानी लगभग तीन मंज़िल की इमारत जितना।",
+   "visual": {
+    "type": "number",
+    "value": 10,
+    "suffix": " m",
+    "label": "दबे हुए पत्थर (अंदाज़ा)"
+   }
+  },
+  {
+   "id": "you",
+   "say": "यही पत्थर आप हर सफ़र में खिड़की से देखते हैं। तो आख़िर इतनी महँगी पटरी के नीचे ये रोड़े क्यों?",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "morning",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 600,
+      "layout": "grid",
+      "cols": 56,
+      "gap": 0.6,
+      "s": 0.18,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#8a8378"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.28,
+       0.16,
+       2.4
+      ],
+      "count": 21,
+      "layout": "row",
+      "gap": 2.3,
+      "at": [
+       0,
+       0.14,
+       0
+      ],
+      "color": "#9d9a93"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       -0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "coach",
+      "at": [
+       -7,
+       0.44,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        2,
+        0.44,
+        0
+       ],
+       "linear": true
+      }
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 30,
+     "pitch": 16,
+     "zoom": 1.2
+    }
+   }
+  },
+  {
+   "id": "one-stone",
+   "say": "जवाब के लिए हम एक पत्थर की पूरी ज़िंदगी देखेंगे। भर्ती से लेकर रिटायरमेंट तक।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "caption": "हमारा पत्थर",
+    "things": [
+     {
+      "kind": "rock",
+      "s": 1.6,
+      "at": [
+       0,
+       1.2,
+       0
+      ],
+      "color": "#b3a794",
+      "move": {
+       "spin": 0.12
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 15,
+     "pitch": 16
+    }
+   }
+  },
+  {
+   "id": "five-jobs",
+   "say": "इस ज़िंदगी में वह चुपचाप पाँच काम करता है। और आख़िरी हिस्से में पता चलेगा कि कुछ पटरियाँ उसे निकाल भी चुकी हैं।",
+   "visual": {
+    "type": "icons",
+    "title": "एक पत्थर, 5 काम",
+    "items": [
+     {
+      "icon": "⚖️",
+      "text": "वज़न"
+     },
+     {
+      "icon": "🔒",
+      "text": "पकड़"
+     },
+     {
+      "icon": "🌡️",
+      "text": "गर्मी"
+     },
+     {
+      "icon": "💧",
+      "text": "पानी"
+     },
+     {
+      "icon": "🌿",
+      "text": "घास"
+     }
+    ]
+   }
+  },
+  {
+   "id": "name",
+   "say": "इसका असली नाम है बैलास्ट। यह शब्द जहाज़ों से आया है, जहाँ जहाज़ को संभालने के लिए पत्थर भरे जाते थे।",
+   "visual": {
+    "type": "3d",
+    "place": "sea",
+    "time": "sunset",
+    "headline": "BALLAST",
+    "things": [
+     {
+      "kind": "ship",
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "rock": 4,
+       "axis": "x",
+       "speed": 1.5
+      }
+     },
+     {
+      "kind": "rock",
+      "count": 30,
+      "layout": "row",
+      "gap": 0.7,
+      "s": 0.4,
+      "at": [
+       0,
+       0.4,
+       6
+      ],
+      "cue": "पत्थर",
+      "color": "#a89f91"
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 20,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "crushed",
+   "say": "और यह नदी का कोई भी कंकड़ नहीं होता। अच्छा बैलास्ट चट्टान को तोड़कर बनाया जाता है।",
+   "visual": {
+    "type": "photo",
+    "search": [
+     "railway track ballast crushed stone close up",
+     "track ballast"
+    ],
+    "caption": "तोड़ी हुई चट्टान",
+    "src": "v/20261225-ba0c/crushed.jpg",
+    "credit": "Photo: Vestman · CC BY 2.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "recruit",
+   "say": "हमारे पत्थर की भर्ती यहीं से होती है। बड़ी चट्टान टूटी, और वह तीखे कोनों के साथ ड्यूटी पर निकल पड़ा।",
+   "visual": {
+    "type": "3d",
+    "place": "mountains",
+    "time": "morning",
+    "headline": "भर्ती का दिन",
+    "things": [
+     {
+      "kind": "rock",
+      "s": 3,
+      "at": [
+       -3,
+       1.6,
+       0
+      ],
+      "color": "#8d857a",
+      "until": 0
+     },
+     {
+      "kind": "rock",
+      "count": 60,
+      "layout": "scatter",
+      "spread": 8,
+      "s": 0.4,
+      "at": [
+       -3,
+       0.3,
+       0
+      ],
+      "over": 2.5,
+      "color": "#8a8378"
+     },
+     {
+      "kind": "rock",
+      "s": 0.9,
+      "seed": 6,
+      "at": [
+       -3,
+       1,
+       0
+      ],
+      "color": "#ffc93c",
+      "label": "हमारा पत्थर",
+      "move": {
+       "to": [
+        3,
+        0.8,
+        2
+       ],
+       "arc": 2,
+       "cue": "ड्यूटी"
+      }
+     },
+     {
+      "kind": "truck",
+      "at": [
+       6,
+       0,
+       0
+      ],
+      "ry": -30
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 18,
+     "pitch": 16
+    }
+   }
+  },
+  {
+   "id": "coin",
+   "chapter": "सिक्के जितनी जगह",
+   "say": "पहला काम समझने के लिए पहिये के नीचे झाँकिए। लोहे का पहिया पटरी को सिर्फ़ एक छोटे सिक्के जितनी जगह पर छूता है।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.5,
+       0.6
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "wheel",
+      "s": 1.6,
+      "at": [
+       -2,
+       2.45,
+       0
+      ],
+      "color": "#c9ccd2",
+      "move": {
+       "to": [
+        0,
+        2.45,
+        0
+       ],
+       "cue2": "छूता"
+      }
+     },
+     {
+      "kind": "coin",
+      "s": 1.6,
+      "at": [
+       2.4,
+       0,
+       1.6
+      ],
+      "cue": "सिक्के",
+      "label": "इतनी जगह"
+     },
+     { "kind": "sphere", "size": [0.16], "at": [0, 0.42, 0.34], "color": "#ff6b4a", "cue": "सिक्के" }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 12,
+     "pitch": 18,
+     "zoom": 1.1
+    }
+   }
+  },
+  {
+   "id": "area",
+   "say": "करीब ढाई सौ वर्ग मिलीमीटर। भारी डिब्बे का बोझ इतने से धब्बों से होकर नीचे उतरता है।",
+   "visual": {
+    "type": "number",
+    "value": 252,
+    "suffix": " mm²",
+    "label": "एक पहिये का संपर्क"
+   }
+  },
+  {
+   "id": "soil-problem",
+   "say": "अगर यह बोझ सीधे मिट्टी पर पड़े, तो पटरी कीचड़ में वैसे ही धँसेगी जैसे गीली ज़मीन में साइकिल का स्टैंड।",
+   "visual": {
+    "type": "3d",
+    "place": "village",
+    "time": "storm",
+    "headline": "सीधे मिट्टी पर?",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.5,
+       4
+      ],
+      "at": [
+       0,
+       -0.3,
+       0
+      ],
+      "color": "#7a5a3a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.3,
+       0.75
+      ],
+      "color": "#c9ccd2",
+      "move": {
+       "to": [
+        0,
+        -0.15,
+        0.75
+       ],
+       "cue": "धँसेगी"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.3,
+       -0.75
+      ],
+      "color": "#c9ccd2",
+      "move": {
+       "to": [
+        0,
+        -0.05,
+        -0.75
+       ],
+       "cue": "धँसेगी"
+      }
+     },
+     {
+      "kind": "coach",
+      "at": [
+       0,
+       0.45,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        0,
+        -0.05,
+        0
+       ],
+       "cue": "धँसेगी"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 40,
+     "pitch": 10
+    }
+   }
+  },
+  {
+   "id": "chain",
+   "say": "इसलिए वज़न को सीढ़ी दर सीढ़ी फैलाया जाता है। पहिया, पटरी, स्लीपर, पत्थर और आख़िर में मिट्टी।",
+   "visual": {
+    "type": "flow",
+    "title": "वज़न का सफ़र",
+    "nodes": [
+     {
+      "icon": "⚙️",
+      "text": "पहिया",
+      "cue": "पहिया"
+     },
+     {
+      "icon": "🛤️",
+      "text": "पटरी",
+      "cue": "पटरी"
+     },
+     {
+      "icon": "🪵",
+      "text": "स्लीपर",
+      "cue": "स्लीपर"
+     },
+     {
+      "icon": "🪨",
+      "text": "पत्थर",
+      "cue": "पत्थर"
+     },
+     {
+      "icon": "🟫",
+      "text": "मिट्टी",
+      "cue": "मिट्टी"
+     }
+    ]
+   }
+  },
+  {
+   "id": "spread-sleeper",
+   "say": "स्लीपर यानी पटरी के नीचे आड़े पड़े मोटे पट्टे। ये बोझ को पटरी से लेकर पत्थरों को सौंपते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       0.6,
+       0.3,
+       4
+      ],
+      "at": [
+       0,
+       1.4,
+       0
+      ],
+      "color": "#9d9a93",
+      "label": "स्लीपर",
+      "cue": "स्लीपर"
+     },
+     {
+      "kind": "box",
+      "size": [
+       5,
+       0.25,
+       0.2
+      ],
+      "at": [
+       0,
+       1.7,
+       1
+      ],
+      "color": "#c9ccd2",
+      "label": "पटरी"
+     },
+     {
+      "kind": "box",
+      "size": [
+       5,
+       0.25,
+       0.2
+      ],
+      "at": [
+       0,
+       1.7,
+       -1
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "rock",
+      "count": 200,
+      "layout": "grid",
+      "cols": 10,
+      "gap": 0.6,
+      "s": 0.22,
+      "at": [
+       0,
+       0.4,
+       0
+      ],
+      "color": "#8a8378",
+      "label": "पत्थर",
+      "cue": "ये बोझ",
+      "over": 1
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 40,
+     "pitch": 18
+    }
+   }
+  },
+  {
+   "id": "spread-soil",
+   "say": "पत्थरों की मोटी परत उस बोझ को और चौड़े हिस्से में बाँट देती है। मिट्टी तक पहुँचते-पहुँचते चोट हल्की पड़ चुकी होती है।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "बोझ फैलता है",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.3,
+       4
+      ],
+      "at": [
+       0,
+       -0.3,
+       0
+      ],
+      "color": "#7a5a3a",
+      "label": "मिट्टी",
+      "cue": "मिट्टी"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1,
+       0.3,
+       1
+      ],
+      "at": [
+       0,
+       2.7,
+       0
+      ],
+      "color": "#9d9a93"
+     },
+     {
+      "kind": "arrow",
+      "dir": "down",
+      "s": 0.8,
+      "at": [
+       0,
+       5.2,
+       0
+      ]
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       2.6,
+       0
+      ],
+      "to": [
+       -2.8,
+       0.1,
+       0
+      ],
+      "width": 0.08,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       2.6,
+       0
+      ],
+      "to": [
+       0,
+       0.1,
+       0
+      ],
+      "width": 0.08,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       2.6,
+       0
+      ],
+      "to": [
+       2.8,
+       0.1,
+       0
+      ],
+      "width": 0.08,
+      "color": "#ffc93c"
+     },
+     {
+      "kind": "rock",
+      "count": 60,
+      "layout": "scatter",
+      "spread": 9,
+      "s": 0.3,
+      "at": [
+       0,
+       1.2,
+       -1.2
+      ],
+      "color": "#8a8378"
+     }
+    ],
+    "camera": {
+     "move": "pull",
+     "yaw": 0,
+     "pitch": 8
+    }
+   }
+  },
+  {
+   "id": "thin",
+   "say": "और यह परत पतली रह जाए, तो नीचे की मिट्टी पर हद से ज़्यादा बोझ पड़ता है। पटरी की नींव ही कमज़ोर।",
+   "visual": {
+    "type": "compare",
+    "title": "परत की मोटाई",
+    "left": {
+     "title": "पतली परत",
+     "points": [
+      "मिट्टी पर ज़्यादा बोझ"
+     ]
+    },
+    "right": {
+     "title": "मोटी परत",
+     "points": [
+      "बोझ फैला हुआ"
+     ]
+    }
+   }
+  },
+  {
+   "id": "moss",
+   "say": "पर अगर नीचे ज़मीन ही पक्की न हो तो? इंग्लैंड में चैट मॉस नाम का दलदल था, जिसमें सात से नौ मीटर तक सड़ी वनस्पति भरी थी।",
+   "visual": {
+    "type": "headline",
+    "text": "Chat Moss, इंग्लैंड"
+   }
+  },
+  {
+   "id": "moss-fail",
+   "say": "इंजीनियर जॉर्ज स्टीफ़ेन्सन ने पहले सोचा कि मलबा भरते जाओ, कभी तो तली मिलेगी। पर मलबा बहकर इधर-उधर निकल जाता था।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "storm",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       30,
+       20
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#5b5a3a"
+     },
+     {
+      "kind": "rock",
+      "count": 80,
+      "layout": "scatter",
+      "spread": 7,
+      "s": 0.4,
+      "over": 2.5,
+      "at": [
+       0,
+       0.6,
+       0
+      ],
+      "color": "#8a8378",
+      "move": {
+       "to": [
+        0,
+        -0.8,
+        0
+       ],
+       "cue": "बहकर"
+      }
+     },
+     {
+      "kind": "worker",
+      "at": [
+       -5,
+       0.1,
+       2
+      ]
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 25,
+     "pitch": 24
+    }
+   }
+  },
+  {
+   "id": "moss-float",
+   "say": "तो उसने पटरी को तैरा दिया। झाड़ियों और टहनियों के गट्ठर बिछाए, ऊपर तारकोल और फिर पत्थर।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "तैरती पटरी",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       16,
+       10
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#5b5a3a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       9,
+       0.4,
+       3.4
+      ],
+      "at": [
+       0,
+       0.2,
+       0
+      ],
+      "color": "#6f7d3a",
+      "cue": "गट्ठर",
+      "label": "टहनियाँ"
+     },
+     {
+      "kind": "box",
+      "size": [
+       9,
+       0.12,
+       3.2
+      ],
+      "at": [
+       0,
+       0.6,
+       0
+      ],
+      "color": "#222222",
+      "cue": "तारकोल",
+      "label": "तारकोल"
+     },
+     {
+      "kind": "rock",
+      "count": 160,
+      "layout": "grid",
+      "cols": 32,
+      "gap": 0.6,
+      "s": 0.2,
+      "at": [
+       0,
+       0.85,
+       0
+      ],
+      "cue": "पत्थर",
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       9,
+       0.15,
+       0.12
+      ],
+      "at": [
+       0,
+       1.1,
+       0.7
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       9,
+       0.15,
+       0.12
+      ],
+      "at": [
+       0,
+       1.1,
+       -0.7
+      ],
+      "color": "#c9ccd2"
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 35,
+     "pitch": 22
+    }
+   }
+  },
+  {
+   "id": "moss-win",
+   "say": "अठारह सौ तीस में पहली ट्रेन उस दलदल से गुज़री। वह लाइन आज भी चल रही है।",
+   "visual": {
+    "type": "timeline",
+    "title": "Chat Moss",
+    "items": [
+     {
+      "when": "1826",
+      "text": "दलदल बनी चुनौती"
+     },
+     {
+      "when": "1830",
+      "text": "पहली ट्रेन",
+      "cue": "पहली ट्रेन"
+     },
+     {
+      "when": "आज",
+      "text": "लाइन चालू",
+      "cue": "आज भी"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hexham-why",
+   "say": "अब हेक्सम का राज़ भी खुलता है। दलदली ज़मीन पर पत्थर लगातार धँसते हैं, और पटरी को बराबर रखने के लिए नए डालने पड़ते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "sunset",
+    "headline": "हेक्सम का राज़",
+    "things": [
+     {
+      "kind": "water",
+      "size": [
+       30,
+       20
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#5b5a3a"
+     },
+     {
+      "kind": "rock",
+      "count": 120,
+      "layout": "grid",
+      "cols": 24,
+      "gap": 0.6,
+      "s": 0.25,
+      "at": [
+       0,
+       0.4,
+       0
+      ],
+      "color": "#7a7268",
+      "move": {
+       "to": [
+        0,
+        -0.3,
+        0
+       ],
+       "cue": "धँसते",
+       "cue2": "बराबर"
+      }
+     },
+     {
+      "kind": "rock",
+      "count": 120,
+      "layout": "grid",
+      "cols": 24,
+      "gap": 0.6,
+      "s": 0.25,
+      "seed": 9,
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#c4b59c",
+      "move": {
+       "to": [
+        0,
+        0.5,
+        0
+       ],
+       "cue": "बराबर"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.15,
+       0.12
+      ],
+      "at": [
+       0,
+       0.9,
+       0.5
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.15,
+       0.12
+      ],
+      "at": [
+       0,
+       0.9,
+       -0.5
+      ],
+      "color": "#c9ccd2"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 30,
+     "pitch": 16
+    }
+   }
+  },
+  {
+   "id": "shape-q",
+   "chapter": "गोल क्यों नहीं",
+   "say": "अब एक सवाल। पटरी के नीचे चिकने गोल कंकड़ डालें या टेढ़े-मेढ़े नुकीले पत्थर? कौन बेहतर टिकेगा?",
+   "pause": 0.8,
+   "visual": {
+    "type": "question",
+    "text": "पटरी के लिए कौन से पत्थर?",
+    "options": [
+     "चिकने गोल",
+     "नुकीले टेढ़े"
+    ],
+    "answer": 1,
+    "cue": "कौन बेहतर टिकेगा"
+   }
+  },
+  {
+   "id": "round",
+   "say": "गोल कंकड़ कंचों की तरह हैं। ऊपर से दबाओ, तो एक-दूसरे पर लुढ़ककर किनारे भाग जाते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "गोल: फिसलते हैं",
+    "things": [
+     {
+      "kind": "sphere",
+      "size": [
+       0.35
+      ],
+      "count": 40,
+      "layout": "scatter",
+      "spread": 2.4,
+      "at": [
+       -0.2,
+       0,
+       0
+      ],
+      "color": "#c9bfae",
+      "move": {
+       "to": [
+        -3.5,
+        0,
+        0
+       ],
+       "cue": "लुढ़ककर"
+      }
+     },
+     {
+      "kind": "sphere",
+      "size": [
+       0.35
+      ],
+      "count": 40,
+      "layout": "scatter",
+      "spread": 2.4,
+      "seed": 9,
+      "at": [
+       0.2,
+       0,
+       0
+      ],
+      "color": "#b9ae9c",
+      "move": {
+       "to": [
+        3.5,
+        0,
+        0
+       ],
+       "cue": "लुढ़ककर"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       2.4,
+       0.8,
+       2.4
+      ],
+      "at": [
+       0,
+       3,
+       0
+      ],
+      "color": "#4a4e59",
+      "move": {
+       "to": [
+        0,
+        0.5,
+        0
+       ],
+       "cue": "दबाओ",
+       "cue2": "भाग"
+      }
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 10,
+     "pitch": 20
+    }
+   }
+  },
+  {
+   "id": "sharp",
+   "say": "नुकीले पत्थरों के कोने एक-दूसरे में फँस जाते हैं। दबाव पड़े तो वे और कसकर अटकते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "नुकीले: फँसते हैं",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 110,
+      "layout": "stack",
+      "cols": 6,
+      "s": 0.4,
+      "at": [
+       0,
+       0.2,
+       0
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       2.4,
+       0.8,
+       2.4
+      ],
+      "at": [
+       0,
+       4.6,
+       0
+      ],
+      "color": "#4a4e59",
+      "move": {
+       "to": [
+        0,
+        2.2,
+        0
+       ],
+       "cue": "दबाव",
+       "cue2": "अटकते"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 35,
+     "pitch": 18
+    }
+   }
+  },
+  {
+   "id": "ship-compare",
+   "say": "इसी को इंटरलॉक होना कहते हैं। हज़ारों ढीले टुकड़े, बिना किसी सीमेंट के, एक मज़बूत बिस्तर बन जाते हैं।",
+   "visual": {
+    "type": "compare",
+    "title": "Interlock",
+    "left": {
+     "title": "गोल कंकड़",
+     "points": [
+      "लुढ़कते हैं",
+      "फैल जाते हैं"
+     ]
+    },
+    "right": {
+     "title": "नुकीले पत्थर",
+     "points": [
+      "अटकते हैं",
+      "टिके रहते हैं"
+     ],
+     "cue": "हज़ारों"
+    },
+    "verdict": "बिना सीमेंट की पकड़",
+    "cue": "मज़बूत बिस्तर"
+   }
+  },
+  {
+   "id": "side-hold",
+   "say": "यह है दूसरा काम। पत्थर स्लीपर को चारों तरफ़ से जकड़ते हैं, ताकि ट्रेन के धक्कों से पटरी दाएँ-बाएँ न खिसके।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "day",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 600,
+      "layout": "grid",
+      "cols": 56,
+      "gap": 0.6,
+      "s": 0.18,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#8a8378"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.28,
+       0.16,
+       2.4
+      ],
+      "count": 21,
+      "layout": "row",
+      "gap": 2.3,
+      "at": [
+       0,
+       0.14,
+       0
+      ],
+      "color": "#9d9a93"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       0.75
+      ],
+      "color": "#d9dde4"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       -0.75
+      ],
+      "color": "#d9dde4"
+     },
+     {
+      "kind": "arrow",
+      "dir": "in",
+      "color": "#ff6b4a",
+      "at": [
+       0,
+       0.5,
+       -3.2
+      ],
+      "cue": "धक्कों",
+      "label": "धक्का"
+     },
+     {
+      "kind": "arrow",
+      "dir": "out",
+      "color": "#ffc93c",
+      "at": [
+       0,
+       0.5,
+       3.2
+      ],
+      "cue": "धक्कों"
+     }
+    ],
+    "camera": {
+     "move": "crane",
+     "yaw": 55,
+     "pitch": 34,
+     "zoom": 1.3
+    }
+   }
+  },
+  {
+   "id": "not-glued",
+   "say": "और कमाल यह है कि ढीले होने की वजह से इन्हें बाद में हिलाया, भरा और सीधा किया जा सकता है। यह बात याद रखिए।",
+   "visual": {
+    "type": "headline",
+    "text": "ढीले हैं, इसीलिए *काम* के",
+    "sub": "इस पर लौटेंगे",
+    "bg": "grid"
+   }
+  },
+  {
+   "id": "tease-heat",
+   "say": "लेकिन पटरी पर एक ऐसी ताक़त भी लगती है जिसमें कोई ट्रेन शामिल ही नहीं। वह आसमान से आती है।",
+   "visual": {
+    "type": "3d",
+    "place": "desert",
+    "time": "day",
+    "things": [
+     {
+      "kind": "sun",
+      "s": 1.4,
+      "at": [
+       0,
+       2.4,
+       -3
+      ],
+      "move": {
+       "bob": 0.2
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.3,
+       0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.3,
+       -0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.3,
+       0.2,
+       2.4
+      ],
+      "count": 19,
+      "layout": "row",
+      "gap": 2.4,
+      "at": [
+       0,
+       0.1,
+       0
+      ],
+      "color": "#7a5a3a"
+     }
+    ],
+    "camera": {
+     "move": "rise",
+     "yaw": 40,
+     "pitch": 18,
+     "zoom": 1.1
+    }
+   }
+  },
+  {
+   "id": "heat-start",
+   "chapter": "गर्मी का हमला",
+   "say": "गर्मी में लोहा फैलता है। एक किलोमीटर स्टील को चालीस डिग्री और गर्म करो, तो वह करीब आधा मीटर लंबा होना चाहेगा।",
+   "visual": {
+    "type": "equation",
+    "title": "1 km स्टील, +40°C",
+    "parts": [
+     {
+      "value": "1000 m",
+      "label": "लंबाई"
+     },
+     {
+      "value": "40°",
+      "label": "गर्मी",
+      "op": "×",
+      "cue": "चालीस"
+     },
+     {
+      "value": "0.000012",
+      "label": "स्टील का फैलाव",
+      "op": "×"
+     }
+    ],
+    "result": "≈ आधा मीटर",
+    "cue": "आधा मीटर"
+   }
+  },
+  {
+   "id": "gaps",
+   "say": "पुरानी पटरियों में जोड़ों पर थोड़ी खाली जगह छोड़ी जाती थी, ताकि लोहा उसमें फैल सके।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "जोड़ में जगह",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       4,
+       0.6,
+       0.5
+      ],
+      "at": [
+       -2.5,
+       0,
+       0
+      ],
+      "color": "#8a8f98",
+      "move": {
+       "to": [
+        -2.1,
+        0,
+        0
+       ],
+       "cue": "फैल"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       4,
+       0.6,
+       0.5
+      ],
+      "at": [
+       2.5,
+       0,
+       0
+      ],
+      "color": "#8a8f98",
+      "move": {
+       "to": [
+        2.1,
+        0,
+        0
+       ],
+       "cue": "फैल"
+      }
+     },
+     {
+      "kind": "arrow",
+      "dir": "down",
+      "at": [
+       0,
+       3.4,
+       0
+      ],
+      "cue": "खाली"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 5,
+     "pitch": 24
+    }
+   }
+  },
+  {
+   "id": "welded",
+   "say": "आज कई लाइनों पर पटरियाँ जोड़कर लंबी कर दी जाती हैं। जोड़ कम, तो सफ़र मुलायम और मरम्मत कम।",
+   "visual": {
+    "type": "headline",
+    "text": "Welded rail"
+   }
+  },
+  {
+   "id": "force",
+   "say": "पर अब फैलने की जगह नहीं बची। तो लोहा अपने ही अंदर ज़ोर जमा करता है, दबे हुए स्प्रिंग की तरह।",
+   "visual": {
+    "type": "3d",
+    "place": "desert",
+    "time": "sunset",
+    "headline": "अंदर जमा ज़ोर",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.4,
+       0.3
+      ],
+      "at": [
+       0,
+       0.6,
+       0
+      ],
+      "color": "#d3522e"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1,
+       1.8,
+       1
+      ],
+      "at": [
+       -5.6,
+       0,
+       0
+      ],
+      "color": "#4a4e59"
+     },
+     {
+      "kind": "box",
+      "size": [
+       1,
+       1.8,
+       1
+      ],
+      "at": [
+       5.6,
+       0,
+       0
+      ],
+      "color": "#4a4e59"
+     },
+     {
+      "kind": "arrow",
+      "dir": "right",
+      "s": 0.8,
+      "at": [
+       -4.5,
+       2,
+       0
+      ],
+      "cue": "ज़ोर"
+     },
+     {
+      "kind": "arrow",
+      "dir": "left",
+      "s": 0.8,
+      "at": [
+       4.5,
+       2,
+       0
+      ],
+      "cue": "ज़ोर"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 0,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "buckle",
+   "say": "ज़ोर हद से बढ़े, तो पटरी अचानक बगल में टेढ़ी हो जाती है। इसे बकलिंग या सन किंक कहते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "desert",
+    "time": "day",
+    "headline": "Sun Kink",
+    "things": [
+     { "kind": "beam", "from": [-7, 0.4, 0.75], "to": [-2, 0.4, 0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "beam", "from": [2, 0.4, 0.75], "to": [7, 0.4, 0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "beam", "from": [-2, 0.4, 0.75], "to": [2, 0.4, 0.75], "width": 0.12, "color": "#d3522e", "untilCue": "अचानक" },
+     { "kind": "beam", "from": [-2, 0.4, 0.75], "to": [0, 0.4, 2.35], "width": 0.12, "color": "#d3522e", "cue": "अचानक" },
+     { "kind": "beam", "from": [0, 0.4, 2.35], "to": [2, 0.4, 0.75], "width": 0.12, "color": "#d3522e", "cue": "अचानक" },
+     { "kind": "beam", "from": [-7, 0.4, -0.75], "to": [-2, 0.4, -0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "beam", "from": [2, 0.4, -0.75], "to": [7, 0.4, -0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "beam", "from": [-2, 0.4, -0.75], "to": [2, 0.4, -0.75], "width": 0.12, "color": "#d3522e", "untilCue": "अचानक" },
+     { "kind": "beam", "from": [-2, 0.4, -0.75], "to": [0, 0.4, 0.85], "width": 0.12, "color": "#d3522e", "cue": "अचानक" },
+     { "kind": "beam", "from": [0, 0.4, 0.85], "to": [2, 0.4, -0.75], "width": 0.12, "color": "#d3522e", "cue": "अचानक" },
+     {
+      "kind": "box",
+      "size": [
+       0.3,
+       0.2,
+       2.2
+      ],
+      "count": 17,
+      "layout": "row",
+      "gap": 2.6,
+      "at": [
+       0,
+       0.05,
+       0
+      ],
+      "color": "#7a5a3a"
+     }
+    ],
+    "camera": {
+     "move": "crane",
+     "yaw": 50,
+     "pitch": 35,
+     "zoom": 1.2
+    }
+   }
+  },
+  {
+   "id": "buckle-photo",
+   "say": "मुड़ी हुई पटरी पर ट्रेन का पहिया अपना रास्ता खो सकता है। यानी पटरी से उतरने का ख़तरा।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "day",
+    "headline": "पटरी से उतरने का ख़तरा",
+    "things": [
+     { "kind": "beam", "from": [-9, 0.4, 0.75], "to": [0, 0.4, 0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "beam", "from": [0, 0.4, 0.75], "to": [2, 0.4, 2.35], "width": 0.12, "color": "#d3522e" },
+     { "kind": "beam", "from": [2, 0.4, 2.35], "to": [4, 0.4, 0.75], "width": 0.12, "color": "#d3522e" },
+     { "kind": "beam", "from": [4, 0.4, 0.75], "to": [8, 0.4, 0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "beam", "from": [-9, 0.4, -0.75], "to": [0, 0.4, -0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "beam", "from": [0, 0.4, -0.75], "to": [2, 0.4, 0.85], "width": 0.12, "color": "#d3522e" },
+     { "kind": "beam", "from": [2, 0.4, 0.85], "to": [4, 0.4, -0.75], "width": 0.12, "color": "#d3522e" },
+     { "kind": "beam", "from": [4, 0.4, -0.75], "to": [8, 0.4, -0.75], "width": 0.12, "color": "#5d626c" },
+     { "kind": "box", "size": [0.35, 0.2, 2.4], "count": 6, "layout": "row", "gap": 4, "at": [-4, 0.1, 0], "color": "#7a5a3a" },
+     { "kind": "engine", "at": [-9, 0.45, 0], "ry": 90, "move": { "to": [-3.5, 0.45, 0] } }
+    ],
+    "camera": { "move": "push", "yaw": 50, "pitch": 30, "zoom": 1.1 }
+   }
+  },
+  {
+   "id": "heat-hold",
+   "say": "यहीं हमारा पत्थर तीसरा काम करता है। स्लीपर और पत्थरों का भारी बोझ मिलकर उस ज़ोर को दबाए रखता है।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "day",
+    "headline": "पत्थर पकड़े रखते हैं",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 600,
+      "layout": "grid",
+      "cols": 56,
+      "gap": 0.6,
+      "s": 0.18,
+      "over": 2.5,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#8a8378"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.28,
+       0.16,
+       2.4
+      ],
+      "count": 21,
+      "layout": "row",
+      "gap": 2.3,
+      "at": [
+       0,
+       0.14,
+       0
+      ],
+      "color": "#9d9a93"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       0.75
+      ],
+      "color": "#d3522e"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       -0.75
+      ],
+      "color": "#d3522e"
+     },
+     {
+      "kind": "sun",
+      "s": 1.2,
+      "at": [
+       4,
+       3,
+       -4
+      ]
+     }
+    ],
+    "camera": {
+     "move": "pull",
+     "yaw": 68,
+     "pitch": 26,
+     "zoom": 1.3
+    }
+   }
+  },
+  {
+   "id": "neutral",
+   "say": "एक चाल और है। पटरी को कसते समय एक आराम वाला तापमान चुना जाता है, जिस पर लोहे में कोई खिंचाव या दबाव न हो।",
+   "visual": {
+    "type": "table",
+    "title": "पटरी के अंदर क्या होता है",
+    "columns": [
+     "तापमान",
+     "लोहे में"
+    ],
+    "rows": [
+     [
+      "आराम से ठंडा",
+      "खिंचाव"
+     ],
+     [
+      "आराम वाला",
+      "कोई ज़ोर नहीं"
+     ],
+     [
+      "आराम से गर्म",
+      "दबाव"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "britain",
+   "say": "ब्रिटेन में यह सत्ताईस डिग्री है, वहाँ की गर्मियों का औसत। अमेरिका में पैंतीस से तैंतालीस डिग्री तक रखा जाता है।",
+   "visual": {
+    "type": "number",
+    "value": 27,
+    "suffix": "°C",
+    "label": "ब्रिटेन का आराम तापमान"
+   }
+  },
+  {
+   "id": "slow",
+   "say": "फिर भी बहुत तपती दोपहर में वहाँ ट्रेनें जान-बूझकर धीमी की जाती हैं, ताकि पटरी पर और ज़ोर न पड़े।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "sunset",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       24,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.2,
+       0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       24,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.2,
+       -0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       24,
+       0.2,
+       2.8
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#8a8378"
+     },
+     {
+      "kind": "engine",
+      "at": [
+       -8,
+       0.4,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        2,
+        0.4,
+        0
+       ],
+       "cue": "धीमी"
+      }
+     },
+     {
+      "kind": "sun",
+      "s": 1.6,
+      "at": [
+       6,
+       6,
+       -6
+      ]
+     }
+    ],
+    "camera": {
+     "move": "pan",
+     "yaw": 25,
+     "pitch": 10
+    }
+   }
+  },
+  {
+   "id": "rain",
+   "chapter": "पानी और घास",
+   "say": "गर्मी संभल गई। अब आसमान से दूसरा हमला होता है: बारिश। और पानी मिट्टी को हलवा बना सकता है।",
+   "visual": {
+    "type": "3d",
+    "place": "village",
+    "time": "storm",
+    "headline": "अब बारिश",
+    "things": [
+     {
+      "kind": "sphere",
+      "size": [
+       0.06
+      ],
+      "count": 300,
+      "layout": "scatter",
+      "spread": 7,
+      "at": [
+       0,
+       5,
+       0
+      ],
+      "color": "#9ad4f7",
+      "move": {
+       "to": [
+        0,
+        0,
+        0
+       ]
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.4,
+       4
+      ],
+      "at": [
+       0,
+       -0.2,
+       0
+      ],
+      "color": "#6b4f34"
+     },
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.5,
+       0.75
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       10,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.5,
+       -0.75
+      ],
+      "color": "#c9ccd2"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 30,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "drain",
+   "say": "पत्थरों के बीच खाली जगहें हैं। पानी उनमें से सीधा नीचे और किनारे बह जाता है, पटरी के पास रुकता नहीं। यह चौथा काम।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "पानी निकल गया",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 90,
+      "layout": "stack",
+      "cols": 6,
+      "s": 0.4,
+      "at": [
+       0,
+       0.8,
+       0
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "sphere",
+      "size": [
+       0.12
+      ],
+      "count": 60,
+      "layout": "scatter",
+      "spread": 2,
+      "at": [
+       0,
+       4.5,
+       0
+      ],
+      "color": "#4cc9f0",
+      "move": {
+       "to": [
+        0,
+        0,
+        0
+       ],
+       "cue": "सीधा",
+       "cue2": "बह"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       6,
+       0.2,
+       4
+      ],
+      "at": [
+       0,
+       -0.2,
+       0
+      ],
+      "color": "#7a5a3a"
+     },
+     {
+      "kind": "arrow",
+      "dir": "right",
+      "color": "#4cc9f0",
+      "at": [
+       2.2,
+       0.3,
+       1.5
+      ],
+      "cue": "किनारे"
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 25,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "weeds",
+   "say": "पाँचवाँ काम छोटा लगता है, पर है ज़रूरी। पत्थरों की परत में घास-पौधों का जमना मुश्किल होता है।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "morning",
+    "headline": "घास को रोक",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 250,
+      "layout": "grid",
+      "cols": 25,
+      "gap": 0.6,
+      "s": 0.2,
+      "at": [
+       -2.5,
+       0.1,
+       0
+      ],
+      "color": "#8a8378",
+      "label": "पत्थर"
+     },
+     {
+      "kind": "cone",
+      "size": [
+       0.15,
+       0.8
+      ],
+      "count": 140,
+      "layout": "scatter",
+      "spread": 2.2,
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "color": "#4f9d54",
+      "over": 3,
+      "label": "खुली मिट्टी"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 10,
+     "pitch": 30
+    }
+   }
+  },
+  {
+   "id": "jobs-recap",
+   "say": "तो गिनिए। वज़न फैलाना, पटरी को पकड़ना, गर्मी का ज़ोर सहना, पानी निकालना और घास रोकना।",
+   "visual": {
+    "type": "steps",
+    "title": "पत्थर के 5 काम",
+    "check": true,
+    "items": [
+     {
+      "icon": "⚖️",
+      "text": "वज़न फैलाना",
+      "cue": "वज़न"
+     },
+     {
+      "icon": "🔒",
+      "text": "पकड़ना",
+      "cue": "पकड़ना"
+     },
+     {
+      "icon": "🌡️",
+      "text": "गर्मी सहना",
+      "cue": "गर्मी"
+     },
+     {
+      "icon": "💧",
+      "text": "पानी निकालना",
+      "cue": "पानी"
+     },
+     {
+      "icon": "🌿",
+      "text": "घास रोकना",
+      "cue": "घास"
+     }
+    ]
+   }
+  },
+  {
+   "id": "thick",
+   "say": "इसीलिए परत पतली नहीं रख सकते। कम से कम पंद्रह सेंटीमीटर, और तेज़ रफ़्तार लाइनों पर आधे मीटर तक।",
+   "visual": {
+    "type": "bars",
+    "title": "पत्थर की परत",
+    "unit": "cm",
+    "items": [
+     {
+      "label": "कम से कम",
+      "value": 15,
+      "cue": "पंद्रह"
+     },
+     {
+      "label": "हाई स्पीड (तक)",
+      "value": 50,
+      "hi": true,
+      "cue": "आधे मीटर"
+     }
+    ]
+   }
+  },
+  {
+   "id": "tired",
+   "say": "यानी हमारा पत्थर बड़ा काम का है। लेकिन हर कर्मचारी की तरह वह भी थकता है। और थका पत्थर ख़तरनाक होता है।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "things": [
+     {
+      "kind": "rock",
+      "s": 1.6,
+      "at": [
+       -2,
+       1.2,
+       0
+      ],
+      "color": "#b3a794",
+      "label": "नया"
+     },
+     {
+      "kind": "sphere",
+      "size": [
+       1.1
+      ],
+      "at": [
+       2.4,
+       0,
+       0
+      ],
+      "color": "#7d7468",
+      "label": "थका हुआ",
+      "cue": "थकता"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 5,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "wear",
+   "chapter": "पत्थर भी बूढ़ा होता है",
+   "say": "हर ट्रेन के साथ पत्थर आपस में रगड़ते हैं। धीरे-धीरे उनके नुकीले कोने घिस जाते हैं और वे गोल होने लगते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "कोने घिसते हैं",
+    "things": [
+     {
+      "kind": "rock",
+      "s": 1.2,
+      "at": [
+       -1.4,
+       1,
+       0
+      ],
+      "color": "#a89f91",
+      "move": {
+       "rock": 14,
+       "speed": 7,
+       "cue": "रगड़ते"
+      }
+     },
+     {
+      "kind": "rock",
+      "seed": 8,
+      "s": 1.2,
+      "at": [
+       1.1,
+       1,
+       0
+      ],
+      "color": "#8a8378",
+      "move": {
+       "rock": -14,
+       "speed": 7,
+       "cue": "रगड़ते"
+      }
+     },
+     {
+      "kind": "sphere",
+      "size": [
+       0.08
+      ],
+      "count": 120,
+      "layout": "scatter",
+      "spread": 1.8,
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#d9c9a8",
+      "cue": "घिस",
+      "over": 2.5
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 15,
+     "pitch": 18
+    }
+   }
+  },
+  {
+   "id": "lump",
+   "say": "घिसकर बना बारीक चूरा पानी से मिलता है और चिपककर कंक्रीट के ढेले जैसा बन जाता है।",
+   "visual": {
+    "type": "flow",
+    "title": "नाली कैसे बंद होती है",
+    "nodes": [
+     {
+      "icon": "🌫️",
+      "text": "चूरा",
+      "cue": "चूरा"
+     },
+     {
+      "icon": "💧",
+      "text": "पानी",
+      "cue": "पानी"
+     },
+     {
+      "icon": "🧱",
+      "text": "ढेला",
+      "cue": "ढेले"
+     }
+    ]
+   }
+  },
+  {
+   "id": "bad",
+   "say": "अब न पकड़ पहले जैसी, न पानी का रास्ता। पटरी के कुछ हिस्से बैठने लगते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "storm",
+    "headline": "पटरी बैठने लगी",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       5,
+       0.2,
+       0.2
+      ],
+      "at": [
+       -5,
+       0.8,
+       0
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       -2.5,
+       0.9,
+       0
+      ],
+      "to": [
+       0,
+       0.9,
+       0
+      ],
+      "width": 0.1,
+      "color": "#c9ccd2",
+      "move": {
+       "to": [
+        0,
+        -0.4,
+        0
+       ],
+       "cue": "बैठने"
+      }
+     },
+     {
+      "kind": "beam",
+      "from": [
+       0,
+       0.9,
+       0
+      ],
+      "to": [
+       2.5,
+       0.9,
+       0
+      ],
+      "width": 0.1,
+      "color": "#c9ccd2",
+      "move": {
+       "to": [
+        0,
+        -0.4,
+        0
+       ],
+       "cue": "बैठने"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       5,
+       0.2,
+       0.2
+      ],
+      "at": [
+       5,
+       0.8,
+       0
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       15,
+       0.8,
+       3
+      ],
+      "at": [
+       0,
+       -0.6,
+       0
+      ],
+      "color": "#6b5f4f"
+     },
+     {
+      "kind": "water",
+      "size": [
+       4,
+       3
+      ],
+      "at": [
+       0,
+       0.25,
+       0
+      ],
+      "color": "#5b7a8a"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 12,
+     "pitch": 14
+    }
+   }
+  },
+  {
+   "id": "tamp-q",
+   "say": "तो बैठी हुई पटरी को ऊपर कैसे लाएँगे? पूरी पटरी उखाड़कर, या बिना कुछ खोले?",
+   "pause": 0.8,
+   "visual": {
+    "type": "question",
+    "text": "बैठी पटरी कैसे उठे?",
+    "options": [
+     "पूरी उखाड़ो",
+     "बिना खोले"
+    ],
+    "answer": 1,
+    "cue": "बिना कुछ खोले"
+   }
+  },
+  {
+   "id": "beaters",
+   "say": "पहले यह काम मज़दूर हाथ के औज़ारों से करते थे, स्लीपर के नीचे पत्थर ठोक-ठोककर।",
+   "visual": {
+    "type": "3d",
+    "place": "village",
+    "time": "day",
+    "things": [
+     {
+      "kind": "worker",
+      "at": [
+       -1.5,
+       0,
+       2
+      ],
+      "ry": 180,
+      "move": {
+       "rock": 16,
+       "axis": "x",
+       "speed": 5,
+       "cue": "ठोक"
+      }
+     },
+     {
+      "kind": "worker",
+      "at": [
+       1.5,
+       0,
+       -2
+      ],
+      "move": {
+       "rock": -16,
+       "axis": "x",
+       "speed": 5,
+       "cue": "ठोक"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.5,
+       0.25,
+       2.6
+      ],
+      "at": [
+       0,
+       0.15,
+       0
+      ],
+      "color": "#7a5a3a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.15,
+       0.12
+      ],
+      "at": [
+       0,
+       0.4,
+       0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       8,
+       0.15,
+       0.12
+      ],
+      "at": [
+       0,
+       0.4,
+       -0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "rock",
+      "count": 250,
+      "layout": "grid",
+      "cols": 40,
+      "gap": 0.6,
+      "s": 0.18,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#8a8378"
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": 40,
+     "pitch": 18
+    }
+   }
+  },
+  {
+   "id": "tamper",
+   "say": "आज यह काम टैम्पिंग मशीन करती है। वह स्लीपर और पटरी को पकड़कर सही ऊँचाई तक उठाती है।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "morning",
+    "headline": "Tamping machine",
+    "things": [
+     { "kind": "box", "size": [0.35, 0.2, 2.4], "count": 11, "layout": "row", "gap": 3, "at": [0, 0.1, 0], "color": "#7a5a3a" },
+     { "kind": "box", "size": [12, 0.16, 0.14], "at": [0, 0.3, 0.75], "color": "#c9ccd2", "move": { "to": [0, 0.9, 0.75], "cue": "उठाती" } },
+     { "kind": "box", "size": [12, 0.16, 0.14], "at": [0, 0.3, -0.75], "color": "#c9ccd2", "move": { "to": [0, 0.9, -0.75], "cue": "उठाती" } },
+     { "kind": "box", "size": [3.4, 1.4, 2.6], "at": [0, 3, 0], "color": "#f2b632", "label": "मशीन", "move": { "to": [0, 3.6, 0], "cue": "उठाती" } },
+     { "kind": "box", "size": [0.25, 2.6, 0.25], "at": [-1, 0.5, 1.1], "color": "#d99a1e", "move": { "to": [-1, 1.1, 1.1], "cue": "उठाती" } },
+     { "kind": "box", "size": [0.25, 2.6, 0.25], "at": [1, 0.5, 1.1], "color": "#d99a1e", "move": { "to": [1, 1.1, 1.1], "cue": "उठाती" } },
+     { "kind": "box", "size": [0.25, 2.6, 0.25], "at": [-1, 0.5, -1.1], "color": "#d99a1e", "move": { "to": [-1, 1.1, -1.1], "cue": "उठाती" } },
+     { "kind": "box", "size": [0.25, 2.6, 0.25], "at": [1, 0.5, -1.1], "color": "#d99a1e", "move": { "to": [1, 1.1, -1.1], "cue": "उठाती" } }
+    ],
+    "camera": { "move": "push", "yaw": 35, "pitch": 14 }
+   }
+  },
+  {
+   "id": "tines",
+   "say": "फिर लोहे की काँपती उँगलियाँ पत्थरों में घुसती हैं। कंपन इतना तेज़ कि पत्थर कुछ पल के लिए पानी की तरह बर्ताव करते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "पत्थर बने पानी",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 100,
+      "layout": "stack",
+      "cols": 7,
+      "s": 0.35,
+      "at": [
+       0,
+       0.2,
+       0
+      ],
+      "color": "#8a8378",
+      "move": {
+       "sway": 0.08,
+       "speed": 30,
+       "cue": "कंपन"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       3,
+       0.5,
+       1
+      ],
+      "at": [
+       0,
+       2.4,
+       0
+      ],
+      "color": "#9d9a93",
+      "label": "स्लीपर"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.25,
+       3,
+       0.25
+      ],
+      "at": [
+       -1.8,
+       4.5,
+       0
+      ],
+      "color": "#f2b632",
+      "move": {
+       "to": [
+        -1.3,
+        0.4,
+        0
+       ],
+       "cue": "घुसती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.25,
+       3,
+       0.25
+      ],
+      "at": [
+       1.8,
+       4.5,
+       0
+      ],
+      "color": "#f2b632",
+      "move": {
+       "to": [
+        1.3,
+        0.4,
+        0
+       ],
+       "cue": "घुसती"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 18,
+     "pitch": 16
+    }
+   }
+  },
+  {
+   "id": "packed",
+   "say": "उँगलियाँ नीचे से भिंचती हैं, पत्थर स्लीपर के नीचे ठस जाते हैं। पटरी ऊपर, और एक भी बोल्ट खोले बिना।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 70,
+      "layout": "stack",
+      "cols": 6,
+      "s": 0.35,
+      "at": [
+       0,
+       0.1,
+       0
+      ],
+      "color": "#8a8378"
+     },
+     {
+      "kind": "box",
+      "size": [
+       3,
+       0.5,
+       1
+      ],
+      "at": [
+       0,
+       1.4,
+       0
+      ],
+      "color": "#9d9a93",
+      "move": {
+       "to": [
+        0,
+        2.3,
+        0
+       ],
+       "cue": "पटरी ऊपर"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.25,
+       2.6,
+       0.25
+      ],
+      "at": [
+       -1.8,
+       0.3,
+       0
+      ],
+      "color": "#f2b632",
+      "move": {
+       "to": [
+        -0.8,
+        0.3,
+        0
+       ],
+       "cue": "भिंचती"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.25,
+       2.6,
+       0.25
+      ],
+      "at": [
+       1.8,
+       0.3,
+       0
+      ],
+      "color": "#f2b632",
+      "move": {
+       "to": [
+        0.8,
+        0.3,
+        0
+       ],
+       "cue": "भिंचती"
+      }
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 0,
+     "pitch": 12
+    }
+   }
+  },
+  {
+   "id": "cleaner-intro",
+   "say": "पर अगर पत्थरों के बीच चूरा ही भर गया हो, तो उठाना काफ़ी नहीं। अब उन्हें नहलाने का नहीं, छानने का वक़्त है।",
+   "visual": {
+    "type": "headline",
+    "text": "अब *छलनी* की बारी",
+    "sub": "Ballast cleaner",
+    "bg": "rays"
+   }
+  },
+  {
+   "id": "cutter",
+   "say": "एक मशीन स्लीपर के नीचे पट्टी चलाकर सारे पत्थर खोद निकालती है, पटरी अपनी जगह पर ही रहती है।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "day",
+    "headline": "Ballast cleaner",
+    "things": [
+     { "kind": "box", "size": [12, 0.16, 0.14], "at": [0, 1.4, 0.75], "color": "#c9ccd2" },
+     { "kind": "box", "size": [12, 0.16, 0.14], "at": [0, 1.4, -0.75], "color": "#c9ccd2" },
+     { "kind": "box", "size": [0.35, 0.2, 2.4], "count": 11, "layout": "row", "gap": 3, "at": [0, 1.2, 0], "color": "#7a5a3a" },
+     { "kind": "rock", "count": 70, "layout": "scatter", "spread": 9, "s": 0.35, "at": [0, 0.2, 0], "color": "#8a8378", "move": { "to": [0, 0.2, 3.6], "cue": "खोद" } },
+     { "kind": "box", "size": [0.4, 0.25, 4], "at": [-5, 0.3, 0], "color": "#d3222e", "label": "पट्टी", "move": { "to": [5, 0.3, 0], "cue": "पट्टी" } }
+    ],
+    "camera": { "move": "push", "yaw": 30, "pitch": 26 }
+   }
+  },
+  {
+   "id": "sieve",
+   "say": "पत्थर हिलती हुई जाली पर गिरते हैं। चूरा और छोटे टुकड़े नीचे निकल जाते हैं। यही उनका रिटायरमेंट है।",
+   "visual": {
+    "type": "3d",
+    "place": "factory",
+    "headline": "छलनी",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       5,
+       0.15,
+       2.4
+      ],
+      "at": [
+       0,
+       2.6,
+       0
+      ],
+      "color": "#4a4e59",
+      "move": {
+       "sway": 0.25,
+       "swayAxis": "x",
+       "speed": 14
+      }
+     },
+     {
+      "kind": "rock",
+      "count": 40,
+      "layout": "scatter",
+      "spread": 4,
+      "s": 0.4,
+      "at": [
+       0,
+       3.1,
+       0
+      ],
+      "color": "#a89f91",
+      "over": 2
+     },
+     {
+      "kind": "sphere",
+      "size": [
+       0.08
+      ],
+      "count": 150,
+      "layout": "scatter",
+      "spread": 2,
+      "at": [
+       0,
+       2.4,
+       0
+      ],
+      "color": "#d9c9a8",
+      "move": {
+       "to": [
+        0,
+        0,
+        0
+       ],
+       "cue": "चूरा"
+      }
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 25,
+     "pitch": 18
+    }
+   }
+  },
+  {
+   "id": "return",
+   "say": "जो पत्थर अब भी बड़े और काम के हैं, वे नए पत्थरों के साथ वापस पटरी पर लौट आते हैं।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "morning",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 600,
+      "layout": "grid",
+      "cols": 56,
+      "gap": 0.6,
+      "s": 0.18,
+      "over": 3,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.28,
+       0.16,
+       2.4
+      ],
+      "count": 21,
+      "layout": "row",
+      "gap": 2.3,
+      "at": [
+       0,
+       0.14,
+       0
+      ],
+      "color": "#9d9a93"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       -0.75
+      ],
+      "color": "#6b707a"
+     }
+    ],
+    "camera": {
+     "move": "orbit",
+     "yaw": -35,
+     "pitch": 30,
+     "zoom": 1.2
+    }
+   }
+  },
+  {
+   "id": "retire",
+   "say": "और हमारा पत्थर? किसी दिन वह भी इतना घिसेगा कि जाली से निकल जाएगा। तब उसकी ड्यूटी कोई नया नुकीला पत्थर सँभालेगा।",
+   "visual": {
+    "type": "3d",
+    "place": "studio",
+    "headline": "रिटायरमेंट",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       4,
+       0.12,
+       0.3
+      ],
+      "at": [
+       0,
+       2,
+       0.6
+      ],
+      "color": "#4a4e59"
+     },
+     {
+      "kind": "box",
+      "size": [
+       4,
+       0.12,
+       0.3
+      ],
+      "at": [
+       0,
+       2,
+       -0.6
+      ],
+      "color": "#4a4e59"
+     },
+     {
+      "kind": "sphere",
+      "size": [
+       0.4
+      ],
+      "at": [
+       0,
+       2.2,
+       0
+      ],
+      "color": "#ffc93c",
+      "label": "हमारा पत्थर",
+      "move": {
+       "to": [
+        0,
+        0,
+        0
+       ],
+       "cue": "निकल"
+      }
+     },
+     {
+      "kind": "rock",
+      "s": 0.9,
+      "seed": 12,
+      "at": [
+       -5,
+       2.8,
+       0
+      ],
+      "color": "#c4b59c",
+      "label": "नया",
+      "cue": "नया",
+      "move": {
+       "to": [
+        0,
+        2.8,
+        0
+       ],
+       "cue": "नया"
+      }
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 20,
+     "pitch": 18
+    }
+   }
+  },
+  {
+   "id": "slow-after",
+   "say": "ताज़े पत्थर अभी पूरी तरह बैठे नहीं होते। इसलिए ऐसे हिस्से पर कुछ समय अक्सर ट्रेन धीमी चलाई जाती है।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "day",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       24,
+       0.2,
+       2.8
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       24,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.2,
+       0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       24,
+       0.2,
+       0.15
+      ],
+      "at": [
+       0,
+       0.2,
+       -0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "coach",
+      "at": [
+       8,
+       0.4,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        2,
+        0.4,
+        0
+       ],
+       "linear": true
+      }
+     },
+     {
+      "kind": "sign",
+      "at": [
+       -4,
+       0,
+       2.6
+      ],
+      "label": "धीरे",
+      "cue": "धीमी"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": -25,
+     "pitch": 12
+    }
+   }
+  },
+  {
+   "id": "why-keep",
+   "chapter": "पत्थर हटा क्यों न दें",
+   "say": "इतनी घिसाई, इतनी मशीनें, इतनी मरम्मत। तो पत्थर हटाकर सीधे कंक्रीट क्यों न बिछा दें?",
+   "pause": 0.7,
+   "visual": {
+    "type": "headline",
+    "text": "पत्थर *हटा* दें?",
+    "sub": "कंक्रीट डाल दें?",
+    "bg": "waves"
+   }
+  },
+  {
+   "id": "slab",
+   "say": "ऐसा होता है। इसे बैलास्टलेस ट्रैक कहते हैं, जिसमें पटरी कंक्रीट की सिल्लियों पर कसी जाती है।",
+   "visual": {
+    "type": "headline",
+    "text": "बिना पत्थर की पटरी"
+   }
+  },
+  {
+   "id": "slab-3d",
+   "say": "यहाँ पत्थर खिसकते नहीं, टैम्पिंग की ज़रूरत नहीं, और इसकी उम्र सौ साल तक बताई जाती है।",
+   "visual": {
+    "type": "3d",
+    "place": "city",
+    "time": "day",
+    "headline": "बिना पत्थर",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       16,
+       0.5,
+       3
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#d5d2c9",
+      "label": "कंक्रीट"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.4,
+       0.12,
+       0.4
+      ],
+      "count": 20,
+      "layout": "row",
+      "gap": 2,
+      "at": [
+       0,
+       0.5,
+       0.75
+      ],
+      "color": "#3a3d46"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.4,
+       0.12,
+       0.4
+      ],
+      "count": 20,
+      "layout": "row",
+      "gap": 2,
+      "at": [
+       0,
+       0.5,
+       -0.75
+      ],
+      "color": "#3a3d46"
+     },
+     {
+      "kind": "box",
+      "size": [
+       16,
+       0.15,
+       0.1
+      ],
+      "at": [
+       0,
+       0.62,
+       0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "box",
+      "size": [
+       16,
+       0.15,
+       0.1
+      ],
+      "at": [
+       0,
+       0.62,
+       -0.75
+      ],
+      "color": "#6b707a"
+     },
+     {
+      "kind": "coach",
+      "at": [
+       -10,
+       0.77,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        10,
+        0.77,
+        0
+       ],
+       "linear": true
+      }
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 35,
+     "pitch": 18,
+     "zoom": 1.2
+    }
+   }
+  },
+  {
+   "id": "flying",
+   "say": "तेज़ रफ़्तार पर एक और फ़ायदा है। पत्थर उछलकर ट्रेन या ढाँचे को चोट पहुँचा सकते हैं। पत्थर ही नहीं, तो वह नुक़सान भी नहीं।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "sunset",
+    "headline": "उड़ते पत्थर",
+    "things": [
+     {
+      "kind": "coach",
+      "at": [
+       -8,
+       1.1,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        1,
+        1.1,
+        0
+       ],
+       "linear": true
+      }
+     },
+     {
+      "kind": "rock",
+      "count": 200,
+      "layout": "grid",
+      "cols": 40,
+      "gap": 0.6,
+      "s": 0.18,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#8a8378"
+     },
+     {
+      "kind": "rock",
+      "s": 0.3,
+      "at": [
+       -1,
+       0.2,
+       1.4
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "to": [
+        3,
+        0.4,
+        3
+       ],
+       "arc": 2.5,
+       "cue": "उछलकर"
+      }
+     },
+     {
+      "kind": "rock",
+      "s": 0.25,
+      "seed": 5,
+      "at": [
+       1,
+       0.2,
+       1.3
+      ],
+      "color": "#ffc93c",
+      "move": {
+       "to": [
+        5,
+        0.3,
+        2.5
+       ],
+       "arc": 1.8,
+       "cue": "उछलकर"
+      }
+     }
+    ],
+    "camera": {
+     "move": "static",
+     "yaw": 15,
+     "pitch": 12,
+     "zoom": 1.2
+    }
+   }
+  },
+  {
+   "id": "rrts",
+   "say": "भारत में भी दिल्ली-मेरठ की तेज़ क्षेत्रीय रेल में बिना पत्थर वाली पटरी का एक सिस्टम इस्तेमाल हुआ है।",
+   "visual": {
+    "type": "headline",
+    "text": "दिल्ली–मेरठ RRTS"
+   }
+  },
+  {
+   "id": "cost-q",
+   "say": "तो हर जगह यही क्यों नहीं? अंदाज़ा लगाइए, सबसे बड़ी रुकावट क्या होगी?",
+   "pause": 0.8,
+   "visual": {
+    "type": "question",
+    "text": "हर जगह कंक्रीट क्यों नहीं?",
+    "options": [
+     "शुरुआती ख़र्च",
+     "कंक्रीट कमज़ोर है",
+     "ट्रेन फिसलती है"
+    ],
+    "answer": 0,
+    "cue": "सबसे बड़ी रुकावट"
+   }
+  },
+  {
+   "id": "cost-de",
+   "say": "बनाने का ख़र्च। जर्मनी की रेलवे के एक अनुमान में कई मामलों में अट्ठाईस प्रतिशत ज़्यादा।",
+   "visual": {
+    "type": "number",
+    "value": 28,
+    "prefix": "+",
+    "suffix": "%",
+    "label": "महँगा (जर्मन अनुमान)"
+   }
+  },
+  {
+   "id": "cost-uk",
+   "say": "ब्रिटेन की नेटवर्क रेल तो इसे लगभग चार गुना महँगा बताती है। यानी फ़र्क़ जगह और काम के हिसाब से बहुत बदलता है।",
+   "visual": {
+    "type": "bars",
+    "title": "लगाने का ख़र्च (UK)",
+    "unit": "गुना",
+    "items": [
+     {
+      "label": "पत्थर वाली",
+      "value": 1
+     },
+     {
+      "label": "कंक्रीट वाली",
+      "value": 4,
+      "hi": true,
+      "cue": "चार गुना"
+     }
+    ]
+   }
+  },
+  {
+   "id": "repair",
+   "say": "ऊपर से शोर आम तौर पर ज़्यादा। और अगर कंक्रीट की सिल्ली टूट जाए, तो मरम्मत लंबी और महँगी।",
+   "visual": {
+    "type": "3d",
+    "place": "city",
+    "time": "night",
+    "things": [
+     {
+      "kind": "box",
+      "size": [
+       3.8,
+       0.5,
+       3
+      ],
+      "at": [
+       -4,
+       0,
+       0
+      ],
+      "color": "#d5d2c9"
+     },
+     {
+      "kind": "box",
+      "size": [
+       3.8,
+       0.5,
+       3
+      ],
+      "at": [
+       0,
+       0,
+       0
+      ],
+      "color": "#d5d2c9",
+      "move": {
+       "to": [
+        0,
+        -0.3,
+        0
+       ],
+       "cue": "टूट"
+      }
+     },
+     {
+      "kind": "box",
+      "size": [
+       3.8,
+       0.5,
+       3
+      ],
+      "at": [
+       4,
+       0,
+       0
+      ],
+      "color": "#d5d2c9"
+     },
+     {
+      "kind": "beam",
+      "from": [
+       -1,
+       0.55,
+       1.5
+      ],
+      "to": [
+       0.6,
+       0.55,
+       -1.5
+      ],
+      "width": 0.08,
+      "color": "#d3222e",
+      "cue": "टूट"
+     },
+     {
+      "kind": "worker",
+      "at": [
+       1,
+       0.5,
+       2.4
+      ],
+      "cue": "मरम्मत"
+     }
+    ],
+    "camera": {
+     "move": "push",
+     "yaw": 25,
+     "pitch": 30
+    }
+   }
+  },
+  {
+   "id": "verdict",
+   "say": "इसलिए तेज़ और भारी लाइनों पर कंक्रीट को मानक माना जाने लगा है, पर दुनिया की ढेरों पटरियाँ अब भी पत्थरों पर भरोसा करती हैं।",
+   "visual": {
+    "type": "compare",
+    "title": "कौन कहाँ बेहतर?",
+    "left": {
+     "title": "पत्थर",
+     "points": [
+      "बनाने में सस्ता",
+      "आसानी से ठीक",
+      "बार-बार देखभाल"
+     ]
+    },
+    "right": {
+     "title": "कंक्रीट",
+     "points": [
+      "कम देखभाल",
+      "लंबी उम्र",
+      "शुरू में महँगा"
+     ]
+    },
+    "verdict": "काम के हिसाब से चुनाव",
+    "cue": "भरोसा"
+   }
+  },
+  {
+   "id": "answer",
+   "chapter": "असली जवाब",
+   "say": "तो पटरी पर पत्थर क्यों? क्योंकि एक सस्ता, ढीला ढेर एक साथ वज़न, पकड़, गर्मी, पानी और घास संभाल लेता है।",
+   "visual": {
+    "type": "icons",
+    "title": "इसलिए पत्थर",
+    "items": [
+     {
+      "icon": "⚖️",
+      "text": "वज़न",
+      "cue": "वज़न"
+     },
+     {
+      "icon": "🔒",
+      "text": "पकड़",
+      "cue": "पकड़"
+     },
+     {
+      "icon": "🌡️",
+      "text": "गर्मी",
+      "cue": "गर्मी"
+     },
+     {
+      "icon": "💧",
+      "text": "पानी",
+      "cue": "पानी"
+     },
+     {
+      "icon": "🌿",
+      "text": "घास",
+      "cue": "घास"
+     }
+    ]
+   }
+  },
+  {
+   "id": "loose",
+   "say": "और याद है वह बात? ढीला होना उसकी कमज़ोरी नहीं, खूबी है। जब चाहो हिलाओ, ठूँसो, छानो, फिर से बिछाओ।",
+   "visual": {
+    "type": "3d",
+    "place": "field",
+    "time": "sunset",
+    "headline": "ढीला ही मज़बूत",
+    "things": [
+     {
+      "kind": "rock",
+      "count": 600,
+      "layout": "grid",
+      "cols": 56,
+      "gap": 0.6,
+      "s": 0.18,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#a89f91"
+     },
+     {
+      "kind": "box",
+      "size": [
+       0.28,
+       0.16,
+       2.4
+      ],
+      "count": 21,
+      "layout": "row",
+      "gap": 2.3,
+      "at": [
+       0,
+       0.14,
+       0
+      ],
+      "color": "#9d9a93"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       0.75
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "box",
+      "size": [
+       14,
+       0.14,
+       0.1
+      ],
+      "at": [
+       0,
+       0.3,
+       -0.75
+      ],
+      "color": "#c9ccd2"
+     },
+     {
+      "kind": "engine",
+      "at": [
+       -8,
+       0.44,
+       0
+      ],
+      "ry": 90,
+      "move": {
+       "to": [
+        1,
+        0.44,
+        0
+       ],
+       "linear": true
+      }
+     }
+    ],
+    "camera": {
+     "move": "crane",
+     "yaw": 40,
+     "pitch": 14,
+     "zoom": 1.2
+    }
+   }
+  },
+  {
+   "id": "safety",
+   "say": "अगली बार खिड़की से देखिए तो याद रखिए, वह रोड़ों का ढेर पटरी की नींव है। उसे छेड़ना या पटरी पर रखना बेहद ख़तरनाक है।",
+   "visual": {
+    "type": "3d",
+    "place": "village",
+    "time": "morning",
+    "things": [
+     {
+      "kind": "rock",
+      "s": 1,
+      "at": [
+       0,
+       0.7,
+       0
+      ],
+      "color": "#b3a794",
+      "label": "नींव"
+     },
+     {
+      "kind": "rock",
+      "count": 300,
+      "layout": "scatter",
+      "spread": 14,
+      "s": 0.2,
+      "at": [
+       0,
+       0.08,
+       0
+      ],
+      "color": "#8a8378"
+     },
+     {
+      "kind": "person",
+      "at": [
+       -3,
+       0,
+       1
+      ],
+      "ry": 60
+     }
+    ],
+    "camera": {
+     "move": "pull",
+     "yaw": 20,
+     "pitch": 18
+    }
+   }
+  },
+  {
+   "id": "end",
+   "say": "अब अगला सवाल सोचिए। ट्रेन में कोई स्टीयरिंग नहीं होता, फिर पहिये मोड़ पर अपने आप कैसे मुड़ जाते हैं?",
+   "visual": {
+    "type": "end",
+    "text": "बिना स्टीयरिंग ट्रेन कैसे मुड़ती है?",
+    "next": "अगला सवाल"
+   }
+  }
+ ],
+ "credits": [
+  {
+   "scene": "crushed",
+   "title": "Ballast left from the dismantled harbour rail tracks in Eira, Helsinki, Finland, 2009.jpg",
+   "author": "Vestman",
+   "licence": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ballast_left_from_the_dismantled_harbour_rail_tracks_in_Eira,_Helsinki,_Finland,_2009.jpg"
+  }
+ ]
 }

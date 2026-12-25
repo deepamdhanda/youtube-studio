@@ -282,6 +282,37 @@
        "others": {}
       }
      }
+    },
+    {
+     "at": "2026-12-25T16:01:36.717Z",
+     "minutes": 1.7,
+     "turns": 36,
+     "tokens": 1025690,
+     "outputTokens": 18033,
+     "costUsd": 0.7334049000000001,
+     "rateLimit": {
+      "status": "allowed",
+      "resetsAt": 1798223400,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+       "five_hour": {
+        "utilization": 0.62,
+        "resetsAt": 1798223400,
+        "status": "allowed"
+       },
+       "seven_day": {
+        "utilization": 0.11,
+        "resetsAt": 1798722000,
+        "status": "allowed"
+       }
+      },
+      "usageScopes": {
+       "others": {}
+      }
+     }
     }
    ],
    "title": "रेल की पटरी पर पत्थर क्यों? वजह सिर्फ़ एक नहीं",
@@ -294,7 +325,21 @@
     "chapters": 8,
     "sources": 10,
     "claims": 42
-   }
+   },
+   "voice": {
+    "provider": "elevenlabs",
+    "voice": "tA6LGZpsqStKtSaGiXND",
+    "characters": 6801,
+    "paidCharacters": 6801,
+    "seconds": 482.9
+   },
+   "music": {
+    "mood": "curious",
+    "bpm": 98,
+    "seed": 2990663745,
+    "effects": 75
+   },
+   "seconds": 529
   }
  ]
 }
