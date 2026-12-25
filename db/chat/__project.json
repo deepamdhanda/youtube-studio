@@ -1,0 +1,53 @@
+{
+ "turns": [
+  {
+   "id": "tmy35wewefcba",
+   "user": "why these videos are animated lioke this https://youtube.com/shorts/9hqRy9OcVAE",
+   "at": 1798213534640,
+   "text": "Aapke link wale video ka title aur channel check kiya. Ab seedha jawab de raha hoon.\n\nYeh video **VasudeKiGita** channel ka hai (Ghatotkach quiz Short). Mujhe is project ke channels aur data mein yeh nahi mila, to yeh yahan se bana hua nahi lagta. Main video dekh nahi sakta, sirf title padh paaya, isliye uski animation kis tarah ki hai ya kaise bani, yeh pakka nahi bata sakta.\n\n**Hamare videos** code se bante hain: simple 3D shapes (log, pul, gaadi), text, chart aur free photos. Isliye unka look AI cartoon ya film jaisa nahi, blocky/graphic sa hota hai.\n\nAap kya chahte ho?\n1. **Aisa hi style apne videos mein:** us video ka screenshot bhejo, ya 2 line mein batao kaisa dikhta hai. Phir bataunga hamare engine se kitna ban sakta hai.\n2. **Apne videos ki animation pasand nahi:** batao kya ajeeb lagta hai, main theek karunga.",
+   "steps": [
+    "Grep",
+    "Ran ls channels channels/* db; git log --oneline | head; curl -s \"https://www.youtube.com/oembed?url=https://w",
+    "Glob",
+    "ToolSearch",
+    "Opened https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=9hqRy9OcVAE&format=json",
+    "Read posts.json",
+    "Read CLAUDE.md",
+    "Read VIDEO.md",
+    "Grep"
+   ],
+   "error": null,
+   "claude": {
+    "at": "2026-12-25T15:45:48.154Z",
+    "minutes": 0.2,
+    "turns": 10,
+    "tokens": 172699,
+    "outputTokens": 1541,
+    "costUsd": 0.14585889999999999,
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1798223400,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.47,
+       "resetsAt": 1798223400,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.1,
+       "resetsAt": 1798722000,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   }
+  }
+ ]
+}
