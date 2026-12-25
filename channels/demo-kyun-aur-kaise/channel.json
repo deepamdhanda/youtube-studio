@@ -42,8 +42,8 @@
   ],
   "mode": "test",
   "samples": 2,
-  "auto": true,
-  "keepReady": 3
+  "auto": false,
+  "keepReady": 2
  },
  "postsTo": [
   "youtube:UC5MD0et_MoI7BlqKVcg11kg"
