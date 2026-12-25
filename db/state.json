@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T14:46:13.142Z",
+ "at": "2026-12-25T15:01:01.596Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -433,8 +433,8 @@
    },
    "voice": {
     "provider": "auto",
-    "id": "",
-    "free": "hm_omega",
+    "id": "tA6LGZpsqStKtSaGiXND",
+    "free": "hf_alpha",
     "fallback": true,
     "speed": 1
    },
@@ -464,7 +464,7 @@
     "mode": "test",
     "samples": 2,
     "auto": false,
-    "keepReady": 3
+    "keepReady": 2
    },
    "plan": {
     "2026-12-25": [],
