@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:44:30.708Z",
+ "at": "2026-12-25T13:45:11.804Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -413,7 +413,7 @@
  "channels": [
   {
    "id": "demo-kyun-aur-kaise",
-   "status": "paused",
+   "status": "active",
    "postsTo": [
     "youtube:UC5MD0et_MoI7BlqKVcg11kg"
    ],
