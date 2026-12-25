@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:37:59.785Z",
+ "at": "2026-12-25T13:40:54.099Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -24,7 +24,19 @@
    "keepReady": 1
   }
  },
- "accounts": [],
+ "accounts": [
+  {
+   "key": "youtube:UC5MD0et_MoI7BlqKVcg11kg",
+   "platform": "youtube",
+   "handle": "kyunaurkaiseai",
+   "name": "Kyun Aur Kaise",
+   "missing": [],
+   "longUploads": "eligible",
+   "at": "2026-12-25T13:40:38.314Z",
+   "expired": false,
+   "error": null
+  }
+ ],
  "limits": {
   "at": "2026-12-25T13:37:39.551Z",
   "elevenlabs": {
