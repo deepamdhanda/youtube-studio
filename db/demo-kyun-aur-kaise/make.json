@@ -149,7 +149,51 @@
    "topic": "Lift ki rassi toot jaye to kya hoga?",
    "attempt": 1,
    "state": "running",
-   "why": "by hand"
+   "why": "by hand",
+   "claude": [
+    {
+     "at": "2026-12-25T15:11:55.828Z",
+     "minutes": 6.8,
+     "turns": 89,
+     "tokens": 1918535,
+     "outputTokens": 61217,
+     "costUsd": 1.5723927,
+     "rateLimit": {
+      "status": "allowed",
+      "resetsAt": 1798223400,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+       "five_hour": {
+        "utilization": 0.44,
+        "resetsAt": 1798223400,
+        "status": "allowed"
+       },
+       "seven_day": {
+        "utilization": 0.09,
+        "resetsAt": 1798722000,
+        "status": "allowed"
+       }
+      },
+      "usageScopes": {
+       "others": {}
+      }
+     }
+    }
+   ],
+   "title": "लिफ्ट की रस्सी टूट जाए तो क्या होगा?",
+   "script": {
+    "minutes": 8.9,
+    "scenes": 80,
+    "types": 16,
+    "share3d": 36,
+    "characters": 6900,
+    "chapters": 8,
+    "sources": 14,
+    "claims": 41
+   }
   }
  ]
 }

@@ -1,0 +1,255 @@
+{
+ "at": "2026-12-25T15:11:56.313Z",
+ "found": 41,
+ "unchecked": 0,
+ "wrong": 0,
+ "claims": [
+  {
+   "text": "Betty Lou Oliver plunged 75 storeys, about 300 m",
+   "source": "gwr",
+   "find": "plunged 75 storeys",
+   "state": "found"
+  },
+  {
+   "text": "The date was 28 July 1945",
+   "source": "gwr",
+   "find": "28 July 1945",
+   "state": "found"
+  },
+  {
+   "text": "The city had thick fog",
+   "source": "gwr",
+   "find": "thick fog",
+   "state": "found"
+  },
+  {
+   "text": "A B-25 bomber crashed and 14 people were killed",
+   "source": "b25",
+   "find": "Fourteen people were killed",
+   "state": "found"
+  },
+  {
+   "text": "The falling engine and landing gear went down a shaft, severing cables",
+   "source": "b25",
+   "find": "severing its cables",
+   "state": "found"
+  },
+  {
+   "text": "The impact threw Oliver out of the stationary cab on the 80th floor",
+   "source": "gwr",
+   "find": "stationary elevator cab",
+   "state": "found"
+  },
+  {
+   "text": "The automatic braking cable was also destroyed",
+   "source": "gwr",
+   "find": "automatic braking cable was also destroyed",
+   "state": "found"
+  },
+  {
+   "text": "Air pressure in the shaft slowed the fall",
+   "source": "gwr",
+   "find": "air pressure within the relatively airtight shaft",
+   "state": "found"
+  },
+  {
+   "text": "Severed cables piled up in a spring-like spiral",
+   "source": "gwr",
+   "find": "spring-like spiral",
+   "state": "found"
+  },
+  {
+   "text": "She survived with a broken neck, back and pelvis",
+   "source": "gwr",
+   "find": "broken neck, back, and pelvis",
+   "state": "found"
+  },
+  {
+   "text": "It is still the longest fall survived in an elevator",
+   "source": "gwr",
+   "find": "longest fall survived in an elevator",
+   "state": "found"
+  },
+  {
+   "text": "A cab is held by 2 to 6 ropes or belts, up to 12 or more in tall buildings",
+   "source": "elev",
+   "find": "2 to 6 (up to 12 or more in high rise installations) redundant hoist cables or belts",
+   "state": "found"
+  },
+  {
+   "text": "Each rope can carry rated load plus 25 percent",
+   "source": "elev",
+   "find": "capable on its own of supporting the rated load of the elevator plus twenty-five percent more weight",
+   "state": "found"
+  },
+  {
+   "text": "Counterweight equals cab weight plus 40 to 50 percent of rated load",
+   "source": "tkc",
+   "find": "40 to 50% of its rated load",
+   "state": "found"
+  },
+  {
+   "text": "Otis invented the safety device in 1853",
+   "source": "otis",
+   "find": "In 1853, he invented a safety device that prevents elevators from falling if the hoisting cable fails",
+   "state": "found"
+  },
+  {
+   "text": "He demonstrated it at the New York Crystal Palace in 1854",
+   "source": "otis",
+   "find": "demonstration of his new invention at the New York Crystal Palace in 1854",
+   "state": "found"
+  },
+  {
+   "text": "The rope was cut with an axe",
+   "source": "asme",
+   "find": "cut with an axe",
+   "state": "found"
+  },
+  {
+   "text": "The platform fell only a few inches",
+   "source": "asme",
+   "find": "fell only a few inches",
+   "state": "found"
+  },
+  {
+   "text": "A used wagon spring was attached to the hoist platform and cable",
+   "source": "asme",
+   "find": "used wagon spring",
+   "state": "found"
+  },
+  {
+   "text": "The spring engaged saw-toothed ratchet bars",
+   "source": "asme",
+   "find": "saw-toothed ratchet-bar",
+   "state": "found"
+  },
+  {
+   "text": "The governor is a speed monitoring device that triggers a safety on the car",
+   "source": "tkg",
+   "find": "speed monitoring device",
+   "state": "found"
+  },
+  {
+   "text": "A jaw seizes the governor rope",
+   "source": "tkg",
+   "find": "seize the governor rope",
+   "state": "found"
+  },
+  {
+   "text": "The safety jaws grip the two main guide rails",
+   "source": "tkg",
+   "find": "grip the two main guide rails",
+   "state": "found"
+  },
+  {
+   "text": "The cab halts in about 6.5 inches",
+   "source": "tkg",
+   "find": "halt in about 6.5 inches",
+   "state": "found"
+  },
+  {
+   "text": "In 2007 a Seattle hospital elevator had cable failure and free fell until the governor engaged",
+   "source": "elev",
+   "find": "causing it to free-fall until its governor engaged",
+   "state": "found"
+  },
+  {
+   "text": "A snapped elevator cable is extraordinarily unlikely",
+   "source": "elev",
+   "find": "extraordinarily unlikely",
+   "state": "found"
+  },
+  {
+   "text": "A buffer somewhat cushions an impact",
+   "source": "elev",
+   "find": "to somewhat cushion any impact",
+   "state": "found"
+  },
+  {
+   "text": "You are also falling with the elevator",
+   "source": "conv",
+   "find": "you are also falling",
+   "state": "found"
+  },
+  {
+   "text": "Jumping too early you might hit your head on the ceiling",
+   "source": "conv",
+   "find": "hit your head on the ceiling",
+   "state": "found"
+  },
+  {
+   "text": "One physicist calls lying down a terrible idea",
+   "source": "conv",
+   "find": "This is a terrible idea",
+   "state": "found"
+  },
+  {
+   "text": "Others say lying flat spreads the force",
+   "source": "uiuc",
+   "find": "force is spread across a wider area",
+   "state": "found"
+  },
+  {
+   "text": "A strong jump is about 7 mph",
+   "source": "baird",
+   "find": "7 mph",
+   "state": "found"
+  },
+  {
+   "text": "Car safeties do not protect in the upward direction",
+   "source": "msha",
+   "find": "do not provide protection in the upward direction",
+   "state": "found"
+  },
+  {
+   "text": "90 percent of trips are partially loaded",
+   "source": "msha",
+   "find": "for 90% of the elevator trips, the elevator is partially loaded",
+   "state": "found"
+  },
+  {
+   "text": "If the brake fails the elevator will overspeed and crash upward",
+   "source": "msha",
+   "find": "the elevator will overspeed and crash in the up direction",
+   "state": "found"
+  },
+  {
+   "text": "Traction elevators must have means to stop an ascending car striking the overhead",
+   "source": "msha",
+   "find": "prevent an ascending car from striking the overhead structure",
+   "state": "found"
+  },
+  {
+   "text": "People step through doors into empty shafts",
+   "source": "elev",
+   "find": "stepping blindly through doors that open into empty shafts",
+   "state": "found"
+  },
+  {
+   "text": "In June 2026 a woman in Hyderabad fell when the door reportedly opened before the cabin arrived",
+   "source": "tt",
+   "find": "lift door reportedly opened before the cabin arrived",
+   "state": "found"
+  },
+  {
+   "text": "Codes require that doors cannot be opened more than four inches away from a floor",
+   "source": "pat",
+   "find": "cannot be opened more than four inches",
+   "state": "found"
+  },
+  {
+   "text": "Never climb out of a stalled lift",
+   "source": "sch",
+   "find": "Never climb out of a stalled lift",
+   "state": "found"
+  },
+  {
+   "text": "Use the alarm, telephone or intercom",
+   "source": "sch",
+   "find": "Use the ALARM or HELP button",
+   "state": "found"
+  }
+ ],
+ "bad": []
+}

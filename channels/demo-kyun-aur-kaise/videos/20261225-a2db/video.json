@@ -1,0 +1,366 @@
+{
+ "lang": "hi",
+ "minutes": 9,
+ "mood": "tense",
+ "topic": "Lift ki rassi toot jaye to kya hoga",
+ "idea": "Lift ki rassi toot jaye to kya hoga?",
+ "titles": [
+  "लिफ्ट की रस्सी टूट जाए तो क्या होगा?",
+  "पचहत्तर मंज़िल गिरी लिफ्ट, फिर भी वह बच गई",
+  "लिफ्ट नीचे ही नहीं, ऊपर भी गिर सकती है"
+ ],
+ "bestTitle": 0,
+ "titleWhy": "It is the exact fear people type and think of inside a lift; the thumbnail adds the other half, that the ropes are cut and the car still stops.",
+ "description": "लिफ्ट की रस्सी टूट जाए तो क्या होगा? क्या आप सीधे नीचे गिरेंगे, या कुछ और होता है?\n\nइस वीडियो में हम एक एक करके लिफ्ट के सहारे काटते हैं और देखते हैं कि क्या बचाता है: कई रस्सियाँ, कुल्हाड़ी वाला मशहूर प्रदर्शन, गवर्नर और सेफ़्टी ब्रेक, वह दिन जब एक लिफ्ट सच में पचहत्तर मंज़िल गिरी, आख़िरी पल में कूदने का गणित, और वह हालत जिसमें लिफ्ट ऊपर की तरफ़ भाग सकती है।\n\nआख़िर में: लिफ्ट में फँसें तो क्या करें, और दरवाज़ा खुलते ही क्या देखें।",
+ "tags": ["lift ki rassi toot jaye to", "lift kaise kaam karti hai", "elevator safety hindi", "lift accident", "safety brake lift", "overspeed governor", "counterweight lift", "elisha otis", "betty lou oliver", "falling elevator jump", "lift me phas jaye to", "how elevators work hindi", "science in hindi", "engineering hindi"],
+ "thumbs": [
+  {
+   "text": "रस्सी *कटी*!", "tag": "लिफ्ट", "layout": "left", "color": "#ffc93c",
+   "scene": { "place": "studio", "time": "day", "things": [
+    { "kind": "box", "size": [3.4, 3.4, 2], "at": [0, 0, 0], "color": "#ffc93c" },
+    { "kind": "box", "size": [1.3, 2.6, 0.15], "at": [-0.7, 0.2, 1.05], "color": "#3a4156" },
+    { "kind": "box", "size": [1.3, 2.6, 0.15], "at": [0.7, 0.2, 1.05], "color": "#3a4156" },
+    { "kind": "beam", "from": [0, 3.4, 0], "to": [0.3, 4.8, 0], "width": 0.12, "color": "#e9ecef" },
+    { "kind": "beam", "from": [-0.2, 5.8, 0], "to": [0, 7.4, 0], "width": 0.12, "color": "#e9ecef" }
+   ], "camera": { "yaw": 18, "pitch": 8, "zoom": 1.1 } }
+  },
+  {
+   "text": "*75* मंज़िल!", "layout": "right", "color": "#ff6b5e",
+   "scene": { "place": "city", "time": "storm", "things": [
+    { "kind": "box", "size": [3, 3, 2], "at": [0, 1.5, 0], "color": "#c9ccd2", "rot": [0, 0, 14] },
+    { "kind": "arrow", "at": [3, 4.5, 0], "dir": "down", "s": 1.5, "color": "#ff3b30" },
+    { "kind": "smoke", "at": [0, 0, 0], "s": 0.8 }
+   ], "camera": { "yaw": 15, "pitch": 8, "zoom": 1.1 } }
+  },
+  {
+   "text": "*ऊपर* गिरी?", "layout": "top", "color": "#4cc9f0",
+   "scene": { "place": "studio", "time": "day", "things": [
+    { "kind": "box", "size": [3, 3, 2], "at": [-2.4, 2.8, 0], "color": "#ffc93c" },
+    { "kind": "box", "size": [1.4, 3, 1], "at": [2.4, 0, 0], "color": "#5a5d66" },
+    { "kind": "wheel", "at": [0, 7.2, 0], "s": 1.4 },
+    { "kind": "beam", "from": [-2.4, 5.8, 0], "to": [-1.4, 7.4, 0], "width": 0.1 },
+    { "kind": "beam", "from": [2.4, 3, 0], "to": [1.4, 7.4, 0], "width": 0.1 },
+    { "kind": "arrow", "at": [-4.9, 2.8, 0], "dir": "up", "s": 1.6, "color": "#ff3b30" }
+   ], "camera": { "yaw": 8, "pitch": 6, "zoom": 1.1 } }
+  }
+ ],
+ "bestThumb": 0,
+ "sources": [
+  { "id": "gwr", "title": "How an elevator attendant survived a 1,000 ft fall (Guinness World Records)", "url": "https://www.guinnessworldrecords.com/news/2023/10/how-an-elevator-attendant-survived-a-1-000-ft-fall-down-the-empire-state-building-759670" },
+
+  { "id": "b25", "title": "1945 Empire State Building B-25 crash (Wikipedia)", "url": "https://en.wikipedia.org/wiki/1945_Empire_State_Building_B-25_crash" },
+  { "id": "elev", "title": "Elevator (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Elevator" },
+  { "id": "otis", "title": "Elisha Otis (Wikipedia)", "url": "https://en.wikipedia.org/wiki/Elisha_Otis" },
+  { "id": "asme", "title": "Elisha Graves Otis (ASME)", "url": "https://www.asme.org/topics-resources/content/elisha-graves-otis" },
+  { "id": "tkg", "title": "Governor module (TK Elevator)", "url": "https://www.tkelevator.com/us-en/tools/classroom-on-demand/governor-module.html" },
+  { "id": "tkc", "title": "Counterweights (TK Elevator)", "url": "https://www.tkelevator.com/us-en/tools/classroom-on-demand/counterweights.html" },
+  { "id": "msha", "title": "Elevator safety paper (US Mine Safety and Health Administration)", "url": "https://arlweb.msha.gov/s&hinfo/paper4.htm" },
+  { "id": "conv", "title": "Can you save yourself by jumping in a falling elevator? (The Conversation)", "url": "https://theconversation.com/ive-always-wondered-if-youre-in-a-falling-elevator-can-you-really-save-yourself-by-jumping-99597" },
+  { "id": "baird", "title": "Jumping in a falling elevator (West Texas A&M, Dr. Christopher Baird)", "url": "https://wtamu.edu/~cbaird/sq/2012/12/05/if-im-on-an-elevator-that-breaks-loose-and-plummets-down-the-shaft-can-i-avoid-harm-by-jumping-at-the-last-second/" },
+  { "id": "uiuc", "title": "Physics Q&A: falling elevator (University of Illinois)", "url": "https://van.physics.illinois.edu/ask/listing/139" },
+  { "id": "sch", "title": "Safety tips for riders (Schindler)", "url": "https://www.schindler.ie/ie/internet/en/about-schindler-ireland/safety/tips-for-riders.html" },
+  { "id": "tt", "title": "Woman dies after falling into lift shaft, Khairatabad (Telangana Today)", "url": "https://telanganatoday.com/woman-dies-after-falling-into-lift-shaft-in-khairatabad-apartment" },
+  { "id": "pat", "title": "Elevator door restraint patent US5899302 (Google Patents)", "url": "https://patents.google.com/patent/US5899302" }
+ ],
+ "claims": [
+  { "text": "Betty Lou Oliver plunged 75 storeys, about 300 m", "source": "gwr", "find": "plunged 75 storeys" },
+  { "text": "The date was 28 July 1945", "source": "gwr", "find": "28 July 1945" },
+  { "text": "The city had thick fog", "source": "gwr", "find": "thick fog" },
+  { "text": "A B-25 bomber crashed and 14 people were killed", "source": "b25", "find": "Fourteen people were killed" },
+  { "text": "The falling engine and landing gear went down a shaft, severing cables", "source": "b25", "find": "severing its cables" },
+  { "text": "The impact threw Oliver out of the stationary cab on the 80th floor", "source": "gwr", "find": "stationary elevator cab" },
+  { "text": "The automatic braking cable was also destroyed", "source": "gwr", "find": "automatic braking cable was also destroyed" },
+  { "text": "Air pressure in the shaft slowed the fall", "source": "gwr", "find": "air pressure within the relatively airtight shaft" },
+  { "text": "Severed cables piled up in a spring-like spiral", "source": "gwr", "find": "spring-like spiral" },
+  { "text": "She survived with a broken neck, back and pelvis", "source": "gwr", "find": "broken neck, back, and pelvis" },
+  { "text": "It is still the longest fall survived in an elevator", "source": "gwr", "find": "longest fall survived in an elevator" },
+  { "text": "A cab is held by 2 to 6 ropes or belts, up to 12 or more in tall buildings", "source": "elev", "find": "2 to 6 (up to 12 or more in high rise installations) redundant hoist cables or belts" },
+  { "text": "Each rope can carry rated load plus 25 percent", "source": "elev", "find": "capable on its own of supporting the rated load of the elevator plus twenty-five percent more weight" },
+  { "text": "Counterweight equals cab weight plus 40 to 50 percent of rated load", "source": "tkc", "find": "40 to 50% of its rated load" },
+  { "text": "Otis invented the safety device in 1853", "source": "otis", "find": "In 1853, he invented a safety device that prevents elevators from falling if the hoisting cable fails" },
+  { "text": "He demonstrated it at the New York Crystal Palace in 1854", "source": "otis", "find": "demonstration of his new invention at the New York Crystal Palace in 1854" },
+  { "text": "The rope was cut with an axe", "source": "asme", "find": "cut with an axe" },
+  { "text": "The platform fell only a few inches", "source": "asme", "find": "fell only a few inches" },
+  { "text": "A used wagon spring was attached to the hoist platform and cable", "source": "asme", "find": "used wagon spring" },
+  { "text": "The spring engaged saw-toothed ratchet bars", "source": "asme", "find": "saw-toothed ratchet-bar" },
+  { "text": "The governor is a speed monitoring device that triggers a safety on the car", "source": "tkg", "find": "speed monitoring device" },
+  { "text": "A jaw seizes the governor rope", "source": "tkg", "find": "seize the governor rope" },
+  { "text": "The safety jaws grip the two main guide rails", "source": "tkg", "find": "grip the two main guide rails" },
+  { "text": "The cab halts in about 6.5 inches", "source": "tkg", "find": "halt in about 6.5 inches" },
+  { "text": "In 2007 a Seattle hospital elevator had cable failure and free fell until the governor engaged", "source": "elev", "find": "causing it to free-fall until its governor engaged" },
+  { "text": "A snapped elevator cable is extraordinarily unlikely", "source": "elev", "find": "extraordinarily unlikely" },
+  { "text": "A buffer somewhat cushions an impact", "source": "elev", "find": "to somewhat cushion any impact" },
+  { "text": "You are also falling with the elevator", "source": "conv", "find": "you are also falling" },
+  { "text": "Jumping too early you might hit your head on the ceiling", "source": "conv", "find": "hit your head on the ceiling" },
+  { "text": "One physicist calls lying down a terrible idea", "source": "conv", "find": "This is a terrible idea" },
+  { "text": "Others say lying flat spreads the force", "source": "uiuc", "find": "force is spread across a wider area" },
+  { "text": "A strong jump is about 7 mph", "source": "baird", "find": "7 mph" },
+  { "text": "Car safeties do not protect in the upward direction", "source": "msha", "find": "do not provide protection in the upward direction" },
+  { "text": "90 percent of trips are partially loaded", "source": "msha", "find": "for 90% of the elevator trips, the elevator is partially loaded" },
+  { "text": "If the brake fails the elevator will overspeed and crash upward", "source": "msha", "find": "the elevator will overspeed and crash in the up direction" },
+  { "text": "Traction elevators must have means to stop an ascending car striking the overhead", "source": "msha", "find": "prevent an ascending car from striking the overhead structure" },
+  { "text": "People step through doors into empty shafts", "source": "elev", "find": "stepping blindly through doors that open into empty shafts" },
+  { "text": "In June 2026 a woman in Hyderabad fell when the door reportedly opened before the cabin arrived", "source": "tt", "find": "lift door reportedly opened before the cabin arrived" },
+  { "text": "Codes require that doors cannot be opened more than four inches away from a floor", "source": "pat", "find": "cannot be opened more than four inches" },
+  { "text": "Never climb out of a stalled lift", "source": "sch", "find": "Never climb out of a stalled lift" },
+  { "text": "Use the alarm, telephone or intercom", "source": "sch", "find": "Use the ALARM or HELP button" }
+ ],
+ "clips": [
+  { "from": "otis-2", "to": "otis-7", "title": "रस्सी कुल्हाड़ी से काट दी", "caption": "लिफ्ट पर भरोसा एक शो से शुरू हुआ।" },
+  { "from": "up-1", "to": "up-5", "title": "लिफ्ट ऊपर कैसे गिरती है?", "caption": "खाली लिफ्ट और भारी वज़न का खेल।" },
+  { "from": "door-1", "to": "door-5", "title": "लिफ्ट का असली ख़तरा", "caption": "दरवाज़ा खुले तो पहले नीचे देखिए।" }
+ ],
+ "scenes": [
+  { "id": "open", "chapter": "रस्सी कट गई", "say": "एक औरत लिफ्ट के डिब्बे में पचहत्तर मंज़िल नीचे गिरी। और ज़िंदा बच गई।", "visual": { "type": "3d", "place": "city", "time": "storm", "things": [
+    { "kind": "building", "at": [-5, 0, -3], "size": [5, 18, 4] },
+    { "id": "car", "kind": "group", "at": [0, 11, 0], "parts": [ { "kind": "box", "size": [3, 3, 2], "color": "#ffc93c" }, { "kind": "box", "size": [1.2, 2.3, 0.1], "at": [-0.65, 0.2, 1.05], "color": "#3a4156" }, { "kind": "box", "size": [1.2, 2.3, 0.1], "at": [0.65, 0.2, 1.05], "color": "#3a4156" } ], "move": { "to": [0, 0.5, 0], "cue": "पचहत्तर", "cue2": "गिरी" } },
+    { "kind": "smoke", "at": [0, 0, 0], "cue": "गिरी" }
+   ], "camera": { "move": "push", "yaw": 24, "pitch": 6 } } },
+  { "id": "open-num", "say": "करीब तीन सौ मीटर। यानी तीन फ़ुटबॉल मैदान एक के ऊपर एक खड़े कर दीजिए।", "visual": { "type": "number", "value": 300, "suffix": " मीटर", "label": "करीब 75 मंज़िल", "worked": true, "cue": "तीन सौ" } },
+  { "id": "open-you", "say": "और आप शायद रोज़ ऐसे ही एक डिब्बे में खड़े होते हैं, जो कुछ रस्सियों से लटका है।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [3.2, 0.2, 2], "at": [0, 1, 0], "color": "#9aa3b2" },
+    { "kind": "box", "size": [3.2, 3, 0.1], "at": [0, 1.2, -0.95], "color": "#ffc93c" },
+    { "kind": "box", "size": [3.2, 0.2, 2], "at": [0, 4.2, 0], "color": "#9aa3b2" },
+    { "kind": "person", "at": [-0.6, 1.2, 0] },
+    { "kind": "person", "at": [0.7, 1.2, 0.2], "woman": true, "color": "#c2383a" },
+    { "kind": "beam", "from": [-0.4, 4.4, 0], "to": [-0.4, 9, 0], "cue": "रस्सियों" },
+    { "kind": "beam", "from": [0.4, 4.4, 0], "to": [0.4, 9, 0], "cue": "रस्सियों" }
+   ], "camera": { "move": "pull", "yaw": 12, "pitch": 8, "zoom": 1.1 } } },
+  { "id": "open-cut", "say": "तो अगर अभी, इसी वक़्त, वो रस्सी कट जाए, तो क्या होगा?", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [3.2, 3.2, 2], "at": [0, 2, 0], "color": "#ffc93c" },
+    { "kind": "beam", "from": [0, 5.2, 0], "to": [0, 9, 0], "width": 0.12, "until": 2, "untilCue": "कट" },
+    { "kind": "beam", "from": [0, 5.2, 0], "to": [0.7, 6.3, 0], "width": 0.12, "cue": "कट" },
+    { "kind": "beam", "from": [-0.5, 7.4, 0], "to": [0, 9, 0], "width": 0.12, "cue": "कट" },
+    { "kind": "arrow", "at": [2.8, 2.5, 0], "dir": "down", "color": "#ff3b30", "cue": "क्या होगा" }
+   ], "camera": { "move": "push", "yaw": 0, "pitch": 4, "zoom": 1.2 } } },
+  { "id": "open-film", "say": "फ़िल्मों का जवाब सीधा है। डिब्बा गिरता है, सब चीखते हैं, और धड़ाम।", "visual": { "type": "myth", "mythLabel": "फ़िल्म", "factLabel": "असल", "myth": "रस्सी टूटी = *धड़ाम*", "fact": "कहानी अलग है", "cue": "धड़ाम" } },
+  { "id": "open-real", "say": "असल जवाब है, आम तौर पर डिब्बा ज़रा सा खिसकता है और रुक जाता है। लेकिन क्यों?", "visual": { "type": "headline", "text": "गिरती नहीं, *रुकती* है", "sub": "क्यों?" } },
+  { "id": "open-plan", "say": "आज हम एक एक करके लिफ्ट के सहारे काटेंगे। और आख़िर में पता चलेगा कि वो ऊपर की तरफ़ भी भाग सकती है।", "visual": { "type": "steps", "title": "एक एक करके काटो", "items": [ { "icon": "🪢", "text": "एक रस्सी" }, { "icon": "✂️", "text": "सारी रस्सियाँ" }, { "icon": "🛑", "text": "ब्रेक भी" }, { "icon": "⬆️", "text": "ऊपर गिरना?", "cue": "ऊपर" } ] } },
+
+  { "id": "rope-1", "chapter": "रस्सी एक नहीं होती", "say": "पहली काट। एक रस्सी काट दी। अंदाज़ा लगाइए, आपको कितना झटका लगेगा?", "visual": { "type": "3d", "place": "factory", "things": [
+    { "kind": "box", "size": [3, 2.6, 2], "at": [0, 0.6, 0], "color": "#ffc93c" },
+    { "kind": "beam", "from": [-0.9, 3.2, 0], "to": [-0.9, 7, 0] },
+    { "kind": "beam", "from": [-0.3, 3.2, 0], "to": [-0.3, 7, 0] },
+    { "kind": "beam", "from": [0.3, 3.2, 0], "to": [0.3, 7, 0] },
+    { "kind": "beam", "from": [0.9, 3.2, 0], "to": [0.9, 7, 0], "color": "#ff3b30", "until": 2, "untilCue": "काट दी" },
+    { "kind": "wheel", "at": [0, 7, 0], "s": 1.2 }
+   ], "camera": { "move": "push", "yaw": 16, "pitch": 6 } } },
+  { "id": "rope-q", "say": "आम लिफ्ट में डिब्बा कितनी रस्सियों या बेल्ट पर टिका होता है? सोचकर बताइए।", "pause": 1.2, "visual": { "type": "question", "text": "आम लिफ्ट में कितनी रस्सियाँ?", "options": ["सिर्फ़ 1", "2 से 6", "करीब 100"], "answer": 1, "cue": "बताइए" } },
+  { "id": "rope-2", "say": "जवाब, आम तौर पर दो से छह। ऊँची इमारतों में बारह या उससे भी ज़्यादा।", "visual": { "type": "photo", "search": ["elevator traction machine ropes sheave", "elevator wire ropes"], "caption": "एक डिब्बा, कई रस्सियाँ" } },
+  { "id": "rope-3", "say": "और कमाल ये है कि इनमें से हर एक, अकेले, भरी हुई लिफ्ट उठा सकती है। ऊपर से पच्चीस प्रतिशत फ़ालतू वज़न भी।", "visual": { "type": "equation", "title": "एक अकेली रस्सी की ताक़त", "parts": [ { "value": "भरी लिफ्ट", "label": "पूरी क्षमता" }, { "value": "25%", "label": "और ज़्यादा", "op": "+", "cue": "पच्चीस" } ], "result": "1 रस्सी काफ़ी", "cue": "पच्चीस" } },
+  { "id": "rope-3b", "say": "यानी चार रस्सियों वाली लिफ्ट में, काग़ज़ पर, तीन कट जाएँ तो भी चौथी आपको थाम सकती है।", "visual": { "type": "icons", "title": "4 में से 3 कटीं", "items": [ { "icon": "✂️", "text": "कटी" }, { "icon": "✂️", "text": "कटी" }, { "icon": "✂️", "text": "कटी" }, { "icon": "💪", "text": "काफ़ी है", "cue": "चौथी" } ] } },
+  { "id": "rope-4","say": "जैसे चारपाई के कई बान। एक टूट जाए, तो आप ज़मीन पर नहीं पहुँचते।", "visual": { "type": "3d", "place": "village", "time": "sunset", "things": [
+    { "kind": "box", "size": [4, 0.12, 0.2], "at": [0, 1, -1], "color": "#8a5a3c" },
+    { "kind": "box", "size": [4, 0.12, 0.2], "at": [0, 1, 1], "color": "#8a5a3c" },
+    { "kind": "box", "size": [0.2, 1, 0.2], "at": [-2, 0, -1], "color": "#8a5a3c" },
+    { "kind": "box", "size": [0.2, 1, 0.2], "at": [2, 0, -1], "color": "#8a5a3c" },
+    { "kind": "box", "size": [0.2, 1, 0.2], "at": [-2, 0, 1], "color": "#8a5a3c" },
+    { "kind": "box", "size": [0.2, 1, 0.2], "at": [2, 0, 1], "color": "#8a5a3c" },
+    { "kind": "beam", "from": [-1.2, 1.1, -1], "to": [-1.2, 1.1, 1], "width": 0.09, "color": "#e8d8a8" },
+    { "kind": "beam", "from": [-0.4, 1.1, -1], "to": [-0.4, 1.1, 1], "width": 0.09, "color": "#e8d8a8" },
+    { "kind": "beam", "from": [0.4, 1.1, -1], "to": [0.4, 1.1, 1], "width": 0.09, "color": "#ff3b30", "until": 2, "untilCue": "टूट" },
+    { "kind": "beam", "from": [1.2, 1.1, -1], "to": [1.2, 1.1, 1], "width": 0.09, "color": "#e8d8a8" },
+    { "kind": "person", "at": [0, 1.1, 0], "turban": true }
+   ], "camera": { "move": "orbit", "yaw": 28, "pitch": 24, "zoom": 1.1 } } },
+  { "id": "rope-5", "say": "एक रस्सी कटने का नतीजा? बाक़ी रस्सियाँ बोझ बाँट लेती हैं और लिफ्ट टंगी रहती है।", "visual": { "type": "compare", "title": "एक रस्सी कटी", "left": { "title": "बाक़ी रस्सियाँ", "points": ["बोझ सँभालती हैं"], "cue": "बाँट" }, "right": { "title": "डिब्बा", "points": ["टंगा रहता है"], "cue": "टंगी" }, "verdict": "गिरावट नहीं", "cue": "टंगी" } },
+  { "id": "rope-6", "say": "ऊपर से लिफ्ट अकेली भी नहीं लटकती। रस्सी के दूसरे सिरे पर एक भारी वज़न होता है, काउंटरवेट।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "wheel", "at": [0, 8, 0], "s": 1.3, "move": { "spin": 0.3, "axis": "z" } },
+    { "id": "c", "kind": "box", "size": [2.4, 2.4, 1.6], "at": [-2.2, 1, 0], "color": "#ffc93c", "label": "डिब्बा", "move": { "to": [-2.2, 3.4, 0] } },
+    { "kind": "box", "size": [1.2, 2.6, 1], "at": [2.2, 4.4, 0], "color": "#5a5d66", "label": "काउंटरवेट", "cue": "वज़न", "move": { "to": [2.2, 1.6, 0] } },
+    { "kind": "beam", "from": [-1.2, 8, 0], "to": [-2.2, 5.5, 0] },
+    { "kind": "beam", "from": [1.2, 8, 0], "to": [2.2, 6.5, 0] }
+   ], "camera": { "move": "static", "yaw": 4, "pitch": 4, "zoom": 1.05 } } },
+  { "id": "rope-7", "say": "इससे मोटर को पूरा डिब्बा नहीं खींचना पड़ता, जैसे सी सॉ पर दोनों तरफ़ बच्चे बैठे हों।", "visual": { "type": "3d", "place": "field", "time": "day", "things": [
+    { "kind": "cone", "size": [0.8, 1.2], "at": [0, 0, 0], "color": "#c2383a" },
+    { "kind": "group", "at": [0, 1.2, 0], "parts": [ { "kind": "box", "size": [8, 0.2, 0.8], "color": "#e8a25c" }, { "kind": "person", "at": [-3.3, 0.2, 0] }, { "kind": "person", "at": [3.3, 0.2, 0], "color": "#c2383a" } ], "move": { "rock": 10, "axis": "z", "speed": 2 } }
+   ], "camera": { "move": "push", "yaw": 6, "pitch": 8 } } },
+  { "id": "rope-8", "say": "ये वज़न याद रखिए। आगे यही दोस्त, सबसे अजीब मुसीबत खड़ी करेगा।", "visual": { "type": "headline", "text": "*काउंटरवेट* याद रखो", "sub": "आगे काम आएगा", "bg": "rays" } },
+
+  { "id": "otis-1", "chapter": "कुल्हाड़ी वाला शो", "say": "पर पुराने ज़माने में सहारा एक रस्सी का होता था। वो टूटी, तो सब ख़त्म।", "visual": { "type": "3d", "place": "factory", "time": "morning", "things": [
+    { "kind": "box", "size": [3, 0.25, 2], "at": [0, 4, 0], "color": "#a9774f", "move": { "to": [0, 0, 0], "cue": "टूटी", "cue2": "ख़त्म" } },
+    { "kind": "crate", "at": [-0.5, 4.25, 0], "s": 1.2, "move": { "to": [-0.5, 0.25, 0], "cue": "टूटी", "cue2": "ख़त्म" } },
+    { "kind": "barrel", "at": [0.9, 4.25, 0], "move": { "to": [1.3, 0.25, 0], "cue": "टूटी", "cue2": "ख़त्म" } },
+    { "kind": "beam", "from": [0, 5.8, 0], "to": [0, 8, 0], "width": 0.1, "color": "#c9a873" },
+    { "kind": "beam", "from": [0, 4.3, 0], "to": [0, 5.8, 0], "width": 0.1, "color": "#c9a873", "until": 2, "untilCue": "टूटी" }
+   ], "camera": { "move": "push", "yaw": 22, "pitch": 8 } } },
+  { "id": "otis-2", "say": "अठारह सौ तिरेपन में अमेरिका के एलिशा ओटिस ने एक ऐसा इंतज़ाम बनाया, जो रस्सी टूटने पर गिरने से रोके।", "visual": { "type": "photo", "search": ["Elisha Otis portrait", "Elisha Graves Otis"], "caption": "एलिशा ओटिस", "fit": "contain" } },
+  { "id": "otis-3", "say": "तरकीब देसी जुगाड़ जैसी थी। एक गाड़ी की पुरानी कमानी, और दोनों तरफ़ आरी जैसे दाँतों वाली पटरियाँ।", "visual": { "type": "flow", "title": "जुगाड़ के हिस्से", "nodes": [ { "icon": "🌀", "text": "पुरानी कमानी", "cue": "कमानी" }, { "icon": "🪚", "text": "दाँतेदार पटरी", "cue": "पटरियाँ" } ] } },
+  { "id": "otis-4", "say": "रस्सी तनी रहे, तो कमानी खिंचकर मुड़ी रहती है। रस्सी ढीली पड़ी, तो कमानी खुलकर दाँतों में फँस जाती है।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [0.3, 8, 0.4], "at": [-2.4, 0, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [0.3, 8, 0.4], "at": [2.4, 0, 0], "color": "#8a8f98" },
+    { "kind": "cone", "count": 7, "layout": "stack", "cols": 1, "size": [0.25, 0.7], "at": [-2.0, 1, 0], "color": "#8a8f98" },
+    { "kind": "cone", "count": 7, "layout": "stack", "cols": 1, "size": [0.25, 0.7], "at": [2.0, 1, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [3, 0.3, 1.4], "at": [0, 2.5, 0], "color": "#a9774f" },
+    { "kind": "beam", "from": [-1.2, 3.4, 0], "to": [1.2, 3.4, 0], "width": 0.14, "color": "#ffc93c", "until": 3, "untilCue": "ढीली", "label": "कमानी" },
+    { "kind": "beam", "from": [-2.0, 3, 0], "to": [2.0, 3, 0], "width": 0.14, "color": "#ff3b30", "cue": "खुलकर" },
+    { "kind": "beam", "from": [0, 3.5, 0], "to": [0, 8, 0], "width": 0.08, "until": 3, "untilCue": "ढीली" }
+   ], "camera": { "move": "push", "yaw": 6, "pitch": 6, "zoom": 1.15 } } },
+  { "id": "otis-5", "say": "पर लोग मानते कैसे? तो अठारह सौ चौवन में न्यूयॉर्क की एक बड़ी प्रदर्शनी में ओटिस खुद ऊँचे प्लेटफ़ॉर्म पर चढ़ गए।", "visual": { "type": "photo", "search": ["Elisha Otis safety elevator demonstration Crystal Palace 1854", "New York Crystal Palace 1854"], "caption": "क्रिस्टल पैलेस, 1854", "fit": "contain" } },
+  { "id": "otis-6", "say": "और हुक्म दिया, रस्सी काटो। कुल्हाड़ी चली, और पूरी भीड़ की साँस रुक गई।", "visual": { "type": "3d", "place": "room", "things": [
+    { "kind": "box", "size": [3, 0.3, 2], "at": [0, 4, 0], "color": "#a9774f", "move": { "to": [0, 3.6, 0], "cue": "चली", "cue2": "भीड़" } },
+    { "kind": "person", "at": [0, 4.3, 0], "color": "#1b2340", "top": "#1b2340", "move": { "to": [0, 3.9, 0], "cue": "चली", "cue2": "भीड़" } },
+    { "kind": "beam", "from": [0, 7, 0], "to": [0, 9, 0], "width": 0.08 },
+    { "kind": "beam", "from": [0, 6.2, 0], "to": [0, 7, 0], "width": 0.08, "until": 2, "untilCue": "कुल्हाड़ी" },
+    { "kind": "person", "count": 14, "layout": "row", "at": [0, 0, 3], "color": "#2f5fae" }
+   ], "camera": { "move": "push", "yaw": 18, "pitch": 10 } } },
+  { "id": "otis-7", "say": "प्लेटफ़ॉर्म बस कुछ इंच गिरा, और अटक गया। लिफ्ट पर भरोसा यहीं से बढ़ना शुरू हुआ।", "visual": { "type": "headline", "text": "बस *कुछ इंच*", "sub": "और अटक गया", "bg": "glow" } },
+  { "id": "otis-8", "say": "मगर आज की तेज़ लिफ्ट में पुरानी कमानी काफ़ी नहीं। अगर सारी रस्सियाँ एक साथ कट जाएँ तो?", "visual": { "type": "3d", "place": "city", "time": "night", "things": [
+    { "kind": "building", "at": [-4.5, 0, -2], "size": [5, 16, 4] },
+    { "kind": "box", "size": [2.4, 2.6, 1.6], "at": [1, 8, 0], "color": "#ffc93c" },
+    { "kind": "beam", "from": [0.6, 10.6, 0], "to": [0.6, 15, 0], "until": 2, "untilCue": "कट" },
+    { "kind": "beam", "from": [1.4, 10.6, 0], "to": [1.4, 15, 0], "until": 2, "untilCue": "कट" }
+   ], "camera": { "move": "crane", "yaw": 20, "pitch": 10 } } },
+
+  { "id": "gov-1", "chapter": "सारी रस्सियाँ काट दो", "say": "दूसरी काट। सारी रस्सियाँ गईं। अब एक अलग पहरेदार जागता है, गवर्नर।", "visual": { "type": "headline", "text": "पहरेदार: *गवर्नर*", "sub": "रफ़्तार पर नज़र", "bg": "grid" } },
+  { "id": "gov-2", "say": "ये ऊपर लगा एक पहिया है, जिस पर अपनी अलग पतली रस्सी घूमती है। उसका दूसरा सिरा डिब्बे से जुड़ा है।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "id": "w", "kind": "wheel", "at": [2.2, 8, 0], "s": 1.2, "label": "गवर्नर", "move": { "spin": 0.5, "axis": "z" } },
+    { "kind": "beam", "from": [1.1, 8, 0], "to": [1.1, 1, 0], "width": 0.06, "color": "#4cc9f0", "cue": "पतली" },
+    { "kind": "beam", "from": [3.3, 8, 0], "to": [3.3, 1, 0], "width": 0.06, "color": "#4cc9f0", "cue": "पतली" },
+    { "kind": "box", "size": [2.4, 2.4, 1.6], "at": [-1, 2.5, 0], "color": "#ffc93c", "label": "डिब्बा" },
+    { "kind": "beam", "from": [0.2, 3.6, 0], "to": [1.1, 3.6, 0], "width": 0.12, "color": "#ff3b30", "cue": "जुड़ा" }
+   ], "camera": { "move": "push", "yaw": 8, "pitch": 6, "zoom": 1.1 } } },
+  { "id": "gov-3", "say": "डिब्बा चलता है, तो पहिया घूमता है। डिब्बा जितना तेज़, पहिया उतना तेज़। यानी ये एक स्पीडोमीटर है।", "visual": { "type": "flow", "title": "मशीन वाला स्पीडोमीटर", "nodes": [ { "icon": "🛗", "text": "डिब्बा चला", "cue": "डिब्बा" }, { "icon": "🧵", "text": "पतली रस्सी" }, { "icon": "⚙️", "text": "पहिया घूमा", "cue": "पहिया" } ] } },
+  { "id": "gov-4", "say": "रफ़्तार हद से बढ़ी, तो एक जबड़ा उस पतली रस्सी को कसकर पकड़ लेता है।", "visual": { "type": "3d", "place": "factory", "things": [
+    { "kind": "wheel", "at": [0, 4, 0], "s": 2, "move": { "spin": 1.2, "axis": "z", "cue2": "जबड़ा" } },
+    { "kind": "beam", "from": [2, 4, 0], "to": [2, 0, 0], "width": 0.12, "color": "#4cc9f0" },
+    { "kind": "box", "size": [0.8, 0.8, 0.8], "at": [3.8, 1.6, 0], "color": "#ff3b30", "move": { "to": [2.45, 1.6, 0], "cue": "जबड़ा", "cue2": "पकड़" } },
+    { "kind": "box", "size": [0.8, 0.8, 0.8], "at": [0.2, 1.6, 0], "color": "#ff3b30", "move": { "to": [1.55, 1.6, 0], "cue": "जबड़ा", "cue2": "पकड़" } }
+   ], "camera": { "move": "push", "yaw": 0, "pitch": 4, "zoom": 1.15 } } },
+  { "id": "gov-5", "say": "रस्सी रुकी, पर डिब्बा गिर रहा है। इस खिंचाव से डिब्बे के नीचे लगे जबड़े दोनों पटरियों को दबोच लेते हैं।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [0.3, 10, 0.5], "at": [-2, 0, 0], "color": "#8a8f98", "label": "पटरी" },
+    { "kind": "box", "size": [0.3, 10, 0.5], "at": [2, 0, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [3, 2.6, 1.6], "at": [0, 5, 0], "color": "#ffc93c", "move": { "to": [0, 3, 0], "cue2": "दबोच" } },
+    { "kind": "box", "size": [0.5, 0.8, 0.9], "at": [-1.3, 4.2, 0], "color": "#ff3b30", "move": { "to": [-1.75, 2.2, 0], "cue2": "दबोच" } },
+    { "kind": "box", "size": [0.5, 0.8, 0.9], "at": [1.3, 4.2, 0], "color": "#ff3b30", "label": "ब्रेक", "cue": "जबड़े", "move": { "to": [1.75, 2.2, 0], "cue2": "दबोच" } }
+   ], "camera": { "move": "push", "yaw": 12, "pitch": 6, "zoom": 1.15 } } },
+  { "id": "gov-6", "say": "एक लिफ्ट कंपनी के मुताबिक़, जबड़े लगने के बाद डिब्बा करीब साढ़े छह इंच में थम जाता है।", "visual": { "type": "number", "value": 6.5, "suffix": " इंच", "label": "में डिब्बा रुक जाता है", "from": "TK Elevator", "cue": "साढ़े" } },
+  { "id": "gov-6b", "say": "सोचिए, करीब एक बित्ते से भी कम। इतनी सी दूरी में गिरावट की कहानी ख़त्म।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [0.3, 3, 0.3], "at": [-1, 0, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [1.6, 1.6, 1], "at": [0.3, 1.6, 0], "color": "#ffc93c", "move": { "to": [0.3, 1, 0], "cue": "दूरी" } },
+    { "kind": "person", "at": [2.6, 0, 0.5] },
+    { "kind": "beam", "from": [-0.7, 1, 0.6], "to": [-0.7, 1.6, 0.6], "width": 0.12, "color": "#ff3b30", "label": "करीब 16 cm", "cue": "बित्ते" }
+   ], "camera": { "move": "push", "yaw": 10, "pitch": 6, "zoom": 1.15 } } },
+  { "id": "gov-7","say": "ध्यान दीजिए, गवर्नर को फ़र्क़ नहीं पड़ता कि रस्सी क्यों टूटी। उसे सिर्फ़ रफ़्तार दिखती है।", "visual": { "type": "icons", "title": "वजह कुछ भी हो", "items": [ { "icon": "✂️", "text": "रस्सी कटी" }, { "icon": "⚙️", "text": "मोटर बिगड़ी" }, { "icon": "⏱️", "text": "रफ़्तार देखो", "cue": "रफ़्तार" } ] } },
+  { "id": "gov-8", "say": "ये सिर्फ़ किताबी बात नहीं। दो हज़ार सात में सिएटल के एक बच्चों के अस्पताल में लिफ्ट की केबल जवाब दे गई।", "visual": { "type": "timeline", "title": "असली घटना", "items": [ { "when": "2007", "text": "सिएटल, अस्पताल", "cue": "सिएटल" }, { "when": "फिर", "text": "केबल फ़ेल", "cue": "केबल" } ] } },
+  { "id": "gov-9", "say": "डिब्बा गिरने लगा, और तब तक गिरा जब तक गवर्नर ने उसे पकड़ नहीं लिया। पहरेदार ने अपना काम किया।", "visual": { "type": "3d", "place": "city", "time": "morning", "things": [
+    { "kind": "building", "at": [-4.5, 0, -2], "size": [5, 14, 4], "color": "#dfe5ea" },
+    { "kind": "box", "size": [2.4, 2.6, 1.6], "at": [1, 9, 0], "color": "#ffc93c", "move": { "to": [1, 4, 0], "cue": "गिरने", "cue2": "पकड़" } },
+    { "kind": "box", "size": [0.2, 13, 0.2], "at": [2.6, 0, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [0.7, 0.5, 0.7], "at": [2.5, 4.4, 0], "color": "#ff3b30", "cue": "पकड़" }
+   ], "camera": { "move": "static", "yaw": 16, "pitch": 8 } } },
+  { "id": "gov-10", "say": "और गड्ढे की तली में एक बफ़र भी होता है, स्प्रिंग या तेल वाला गद्दा, जो टक्कर को कुछ हद तक नरम करता है।", "visual": { "type": "photo", "search": ["elevator buffer pit shaft", "lift shaft pit buffer spring"], "caption": "लिफ्ट के नीचे बफ़र" } },
+  { "id": "gov-11", "say": "तो रस्सी, पहरेदार, ब्रेक और गद्दा। फिर वो औरत पचहत्तर मंज़िल कैसे गिरी?", "visual": { "type": "steps", "title": "चार सुरक्षा", "check": true, "items": [ { "icon": "🪢", "text": "कई रस्सियाँ", "cue": "रस्सी" }, { "icon": "👮", "text": "गवर्नर", "cue": "पहरेदार" }, { "icon": "🛑", "text": "पटरी ब्रेक", "cue": "ब्रेक" }, { "icon": "🛏️", "text": "बफ़र", "cue": "गद्दा" } ] } },
+
+  { "id": "betty-1", "chapter": "पचहत्तर मंज़िल की गिरावट", "say": "अट्ठाईस जुलाई, उन्नीस सौ पैंतालीस। न्यूयॉर्क पर घना कोहरा था।", "visual": { "type": "photo", "search": ["Empire State Building 1945", "Empire State Building fog"], "caption": "एम्पायर स्टेट बिल्डिंग" } },
+  { "id": "betty-2", "say": "अमेरिकी फ़ौज का एक बी पच्चीस बमवर्षक रास्ता भटका, और एम्पायर स्टेट बिल्डिंग से जा टकराया।", "visual": { "type": "3d", "place": "city", "time": "storm", "things": [
+    { "kind": "building", "at": [2, 0, 0], "size": [5, 22, 5] },
+    { "kind": "plane", "at": [-18, 15, 1], "ry": 90, "move": { "to": [-1.5, 15, 1], "cue": "भटका", "cue2": "टकराया" } },
+    { "kind": "fire", "at": [-0.6, 14.5, 2.8], "s": 1.6, "cue": "टकराया" },
+    { "kind": "smoke", "at": [-0.6, 15.5, 2.8], "s": 1.5, "cue": "टकराया" }
+   ], "camera": { "move": "push", "yaw": 12, "pitch": 4 } } },
+  { "id": "betty-3", "say": "इमारत के अंदर और विमान में मिलाकर चौदह लोग मारे गए।", "visual": { "type": "number", "value": 14, "label": "लोग इस हादसे में मारे गए", "from": "28 जुलाई 1945", "cue": "चौदह" } },
+  { "id": "betty-4", "say": "अस्सीवीं मंज़िल पर बीस साल की लिफ्ट ऑपरेटर, बेटी लू ओलिवर, टक्कर से अपने डिब्बे से बाहर जा गिरीं और घायल हो गईं।", "visual": { "type": "headline", "text": "बेटी लू *ओलिवर*", "sub": "20 साल, लिफ्ट ऑपरेटर, 80वीं मंज़िल", "bg": "dots" } },
+  { "id": "betty-5", "say": "उन्हें नीचे ले जाने के लिए दूसरी लिफ्ट में रखा गया। पर उसकी केबलें हादसे में कमज़ोर हो चुकी थीं। वो टूट गईं।", "visual": { "type": "3d", "place": "underground", "things": [
+    { "kind": "box", "size": [3, 2.8, 2], "at": [0, 7, 0], "color": "#c9ccd2", "move": { "to": [0, 1, 0], "cue": "टूट", "cue2": "गईं" } },
+    { "kind": "person", "at": [0, 7.2, 1.1], "woman": true, "color": "#c2383a", "move": { "to": [0, 1.2, 1.1], "cue": "टूट", "cue2": "गईं" } },
+    { "kind": "beam", "from": [0, 9.8, 0], "to": [0, 14, 0], "width": 0.1, "until": 4, "untilCue": "टूट" }
+   ], "camera": { "move": "static", "yaw": 14, "pitch": 4 } } },
+  { "id": "betty-6", "say": "और ब्रेक लगाने वाली केबल भी नष्ट हो चुकी थी। यानी पहरेदार भी ज़ख़्मी। डिब्बा बिना किसी ब्रेक के गिरा।", "visual": { "type": "compare", "title": "उस दिन सब टूटा", "left": { "title": "मुख्य केबल", "points": ["टूट गई"], "cue": "नष्ट" }, "right": { "title": "ब्रेक की केबल", "points": ["नष्ट"], "cue": "पहरेदार" }, "verdict": "कोई ब्रेक नहीं", "cue": "बिना" } },
+  { "id": "betty-7", "say": "पर वो मरी नहीं। जाँच करने वालों का मानना था कि दो चीज़ों ने बचाया।", "visual": { "type": "headline", "text": "फिर भी *ज़िंदा*", "sub": "दो वजहें", "bg": "glow" } },
+  { "id": "betty-8", "say": "पहली, तंग शाफ़्ट में नीचे की हवा दब गई और गिरावट धीमी हुई, जैसे साइकिल के पंप में हवा पिस्टन को रोकती है।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [0.2, 9, 2], "at": [-1.9, 0, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [0.2, 9, 2], "at": [1.9, 0, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [3.4, 2.4, 1.8], "at": [0, 6, 0], "color": "#ffc93c", "move": { "to": [0, 2.6, 0], "cue2": "धीमी" } },
+    { "kind": "sphere", "size": [0.28], "count": 40, "layout": "grid", "cols": 8, "at": [0, 0.3, 0], "color": "#4cc9f0", "label": "हवा", "cue": "हवा" },
+    { "kind": "arrow", "at": [-2.8, 0, 0], "s": 1, "color": "#4cc9f0", "cue": "धीमी" },
+    { "kind": "arrow", "at": [2.8, 0, 0], "s": 1, "color": "#4cc9f0", "cue": "धीमी" }
+   ], "camera": { "move": "push", "yaw": 8, "pitch": 8, "zoom": 1.1 } } },
+  { "id": "betty-9", "say": "दूसरी, टूटी हुई केबलें नीचे कुंडली बनकर जमा हो गई थीं, लगभग स्प्रिंग की तरह।", "visual": { "type": "3d", "place": "underground", "things": [
+    { "kind": "ring", "size": [1.5, 0.14], "at": [0, 0.3, 0], "rot": [90, 0, 0], "color": "#c9ccd2" },
+    { "kind": "ring", "size": [1.5, 0.14], "at": [0.15, 0.8, 0], "rot": [86, 0, 0], "color": "#c9ccd2" },
+    { "kind": "ring", "size": [1.5, 0.14], "at": [-0.1, 1.3, 0], "rot": [94, 0, 0], "color": "#c9ccd2" },
+    { "kind": "ring", "size": [1.5, 0.14], "at": [0.1, 1.8, 0], "rot": [88, 0, 0], "color": "#c9ccd2" },
+    { "kind": "box", "size": [3, 2.6, 2], "at": [0, 6, 0], "color": "#ffc93c", "move": { "to": [0, 2, 0], "cue": "कुंडली", "cue2": "स्प्रिंग" } }
+   ], "camera": { "move": "orbit", "yaw": 25, "pitch": 14, "zoom": 1.1 } } },
+  { "id": "betty-9b", "say": "सोचिए कैसा संयोग। जिस हादसे ने केबलें तोड़ीं, उन्हीं टूटी केबलों ने नीचे गद्दे का काम किया।", "visual": { "type": "headline", "text": "तोड़ा भी, *बचाया* भी", "sub": "वही केबलें", "bg": "grid" } },
+  { "id": "betty-10","say": "गर्दन, पीठ और कूल्हे की हड्डी टूटी, लेकिन वो ज़िंदा रहीं। लिफ्ट में इतना लंबा गिरकर बचने का ये आज भी रिकॉर्ड है।", "visual": { "type": "number", "value": 75, "suffix": " मंज़िल", "label": "गिरकर बचने का रिकॉर्ड", "from": "Guinness World Records", "cue": "रिकॉर्ड" } },
+
+  { "id": "betty-11", "say": "पर एक सवाल बाक़ी है। अगर आप उस डिब्बे में होते, तो क्या अपनी तरफ़ से कुछ कर पाते?", "visual": { "type": "headline", "text": "आप *क्या करते?*", "bg": "glow" } },
+
+  { "id": "jump-1","chapter": "आख़िरी पल में कूदें?", "say": "अब वो सवाल, जो हर बच्चा पूछता है। ज़मीन आने से ठीक पहले कूद जाएँ तो?", "visual": { "type": "3d", "place": "room", "things": [
+    { "kind": "box", "size": [3.4, 0.25, 2.2], "at": [0, 0.5, 0], "color": "#9aa3b2" },
+    { "kind": "box", "size": [3.4, 3.4, 0.1], "at": [0, 0.75, -1.05], "color": "#ffc93c" },
+    { "kind": "person", "at": [0, 0.75, 0], "s": 1.2, "move": { "to": [0, 2.1, 0], "cue": "कूद", "cue2": "तो" } }
+   ], "camera": { "move": "push", "yaw": 14, "pitch": 8, "zoom": 1.1 } } },
+  { "id": "jump-q", "say": "दसवीं मंज़िल से बेलगाम गिरती लिफ्ट में, आख़िरी पल की कूद आपको कितना बचाएगी?", "pause": 1.2, "visual": { "type": "question", "text": "10वीं मंज़िल से आख़िरी पल की कूद?", "options": ["पूरी तरह बचा लेगी", "बस थोड़ा सा", "कुछ नहीं"], "answer": 1, "cue": "बचाएगी" } },
+  { "id": "jump-2", "say": "हिसाब लगाते हैं। करीब तीस मीटर से गिरकर रफ़्तार होगी लगभग सत्तासी किलोमीटर प्रति घंटा।", "visual": { "type": "number", "value": 87, "suffix": " km/h", "label": "करीब 30 m से गिरने पर", "worked": true, "cue": "सत्तासी" } },
+  { "id": "jump-3", "say": "एक ज़ोरदार कूद आपको ऊपर की तरफ़ बस ग्यारह के आसपास की रफ़्तार देती है। यानी टक्कर छिहत्तर पर होगी।", "visual": { "type": "bars", "title": "टक्कर की रफ़्तार", "unit": "km/h", "items": [ { "label": "बिना कूदे", "value": 87 }, { "label": "कूदकर", "value": 76, "hi": true, "cue": "छिहत्तर" } ] } },
+  { "id": "jump-3b", "say": "तीसरी मंज़िल से हिसाब देखिए। अड़तालीस की जगह करीब सैंतीस। फ़र्क़ है, पर चोट फिर भी लग सकती है।", "visual": { "type": "bars", "title": "तीसरी मंज़िल, करीब 9 m", "unit": "km/h", "items": [ { "label": "बिना कूदे", "value": 48, "cue": "अड़तालीस" }, { "label": "कूदकर", "value": 37, "hi": true, "cue": "सैंतीस" } ] } },
+  { "id": "jump-4","say": "वजह आसान है। आप लिफ्ट में खड़े नहीं हैं, आप भी उसके साथ गिर रहे हैं। आपकी रफ़्तार भी वही है।", "visual": { "type": "3d", "place": "space", "things": [
+    { "kind": "box", "size": [3, 3, 1.5], "at": [0, 4, -0.8], "color": "#ffc93c", "move": { "to": [0, 0, -0.8], "cue": "गिर" } },
+    { "kind": "person", "at": [0, 4.6, 0.6], "move": { "to": [0, 0.6, 0.6], "cue": "गिर" } },
+    { "kind": "arrow", "at": [2.6, 4, 0], "dir": "down", "color": "#ff3b30", "cue": "रफ़्तार", "move": { "to": [2.6, 1, 0], "cue": "रफ़्तार" } }
+   ], "camera": { "move": "static", "yaw": 16, "pitch": 6 } } },
+  { "id": "jump-5", "say": "और टाइमिंग? पहले कूदे तो सिर छत से टकरा सकता है। देर से कूदे तो ज़मीन आ चुकी होगी। दिखाई कुछ देता नहीं।", "visual": { "type": "compare", "title": "कब कूदें?", "left": { "title": "जल्दी", "points": ["सिर छत से"], "cue": "पहले" }, "right": { "title": "देर से", "points": ["ज़मीन आ गई"], "cue": "देर" }, "verdict": "सही पल पता नहीं", "cue": "दिखाई" } },
+  { "id": "jump-6", "say": "तो क्या लेट जाएँ? यहाँ वैज्ञानिक खुद झगड़ते हैं।", "visual": { "type": "chat", "title": "दो राय", "messages": [ { "from": "me", "text": "लेटो, ज़ोर पूरे शरीर पर बँटेगा", "cue": "लेट" }, { "from": "you", "text": "नहीं! सिर बचाओ, टाँगों से झेलो", "cue": "झगड़ते" } ] } },
+  { "id": "jump-7", "say": "इसलिए इसे पक्की सलाह मत मानिए। असली बचाव तो वो ब्रेक हैं, जो आपको गिरने ही नहीं देते।", "visual": { "type": "headline", "text": "असली बचाव: *ब्रेक*", "sub": "कूद नहीं", "bg": "waves" } },
+
+  { "id": "jump-8", "say": "लेकिन रुकिए। क्या वो ब्रेक हर गड़बड़ी पकड़ लेते हैं? एक दिशा ऐसी है, जिसके बारे में कोई सोचता ही नहीं।", "visual": { "type": "3d", "place": "city", "time": "sunset", "things": [
+    { "kind": "building", "at": [0, 0, -1], "size": [5, 14, 3] },
+    { "kind": "box", "size": [1.6, 2, 1], "at": [0, 4, 1.2], "color": "#ffc93c" },
+    { "kind": "arrow", "at": [2.2, 4, 1.2], "s": 1.6, "color": "#ff3b30", "cue": "दिशा" }
+   ], "camera": { "move": "rise", "yaw": 18, "pitch": 6 } } },
+
+  { "id": "up-1", "chapter": "ऊपर की तरफ़ गिरना", "say": "पर अब सबसे उलटी बात। मान लो रस्सियाँ सलामत हैं, और मोटर का ब्रेक फ़ेल हो जाए।", "visual": { "type": "3d", "place": "factory", "time": "night", "things": [
+    { "kind": "wheel", "at": [0, 7, 0], "s": 2, "move": { "spin": 0.9, "axis": "z", "cue": "फ़ेल" } },
+    { "kind": "box", "size": [1.2, 0.8, 0.8], "at": [2.3, 6.6, 0.6], "color": "#ff3b30", "label": "ब्रेक", "cue": "ब्रेक", "move": { "to": [4, 6.6, 0.6], "cue": "फ़ेल" } },
+    { "kind": "beam", "from": [-2, 7, 0], "to": [-2.4, 4.4, 0] },
+    { "kind": "beam", "from": [2, 7, 0], "to": [2.4, 4.4, 0] },
+    { "kind": "box", "size": [2.2, 2.4, 1.4], "at": [-2.4, 2, 0], "color": "#ffc93c" },
+    { "kind": "box", "size": [1.2, 2.4, 1], "at": [2.4, 2, 0], "color": "#5a5d66" }
+   ], "camera": { "move": "push", "yaw": 6, "pitch": 4 } } },
+  { "id": "up-1b", "say": "याद है वो सी सॉ? ब्रेक छूटा, तो जो तरफ़ भारी है वो नीचे जाएगी, और हल्की तरफ़ ऊपर।", "visual": { "type": "3d", "place": "field", "time": "sunset", "things": [
+    { "kind": "cone", "size": [0.8, 1.2], "at": [0, 0, 0], "color": "#c2383a" },
+    { "kind": "group", "at": [0, 1.2, 0], "parts": [ { "kind": "box", "size": [8, 0.2, 0.8], "color": "#e8a25c" }, { "kind": "box", "size": [1, 1, 0.8], "at": [-3.3, 0.2, 0], "color": "#ffc93c" }, { "kind": "box", "size": [1.4, 1.8, 0.8], "at": [3.3, 0.2, 0], "color": "#5a5d66" } ], "move": { "turn": -15, "axis": "z", "cue": "नीचे", "cue2": "ऊपर" } }
+   ], "camera": { "move": "static", "yaw": 4, "pitch": 8 } } },
+  { "id": "up-q","say": "डिब्बे में सिर्फ़ आप अकेले हैं। अब लिफ्ट किधर भागेगी?", "pause": 1.2, "visual": { "type": "question", "text": "ब्रेक फ़ेल, लिफ्ट लगभग खाली: किधर?", "options": ["नीचे", "ऊपर", "हिलेगी ही नहीं"], "answer": 1, "cue": "भागेगी" } },
+  { "id": "up-2", "say": "हिसाब देखिए। काउंटरवेट का वज़न रखा जाता है खाली डिब्बे के बराबर, और ऊपर से क्षमता का चालीस से पचास प्रतिशत।", "visual": { "type": "equation", "title": "काउंटरवेट का वज़न", "parts": [ { "value": "खाली डिब्बा", "label": "पूरा वज़न" }, { "value": "40-50%", "label": "क्षमता का", "op": "+", "cue": "चालीस" } ], "result": "काउंटरवेट", "cue": "प्रतिशत" } },
+  { "id": "up-3", "say": "मिसाल के लिए, डिब्बा एक हज़ार किलो और क्षमता आठ सौ किलो। तो काउंटरवेट करीब चौदह सौ किलो।", "visual": { "type": "table", "title": "मिसाल (किलो)", "columns": ["चीज़", "वज़न"], "rows": [ ["खाली डिब्बा", "1000"], ["क्षमता", "800"], ["काउंटरवेट", "1400"] ] } },
+  { "id": "up-4", "say": "आप सत्तर किलो के। तो डिब्बा हुआ एक हज़ार सत्तर, और सामने चौदह सौ। भारी तरफ़ नीचे जाएगी।", "visual": { "type": "bars", "title": "कौन भारी?", "unit": "kg", "items": [ { "label": "डिब्बा + आप", "value": 1070, "cue": "सत्तर" }, { "label": "काउंटरवेट", "value": 1400, "hi": true, "cue": "चौदह" } ] } },
+  { "id": "up-5", "say": "और आपका डिब्बा ऊपर की तरफ़ भागेगा। तेज़, और तेज़, सीधा छत की ओर।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [6, 0.6, 2], "at": [-2, 10, 0], "color": "#8a8f98", "label": "छत" },
+    { "kind": "box", "size": [2.4, 2.6, 1.6], "at": [-2.4, 2, 0], "color": "#ffc93c", "move": { "to": [-2.4, 7.2, 0], "cue": "भागेगा" } },
+    { "kind": "box", "size": [1.2, 2.8, 1], "at": [2.4, 6.5, 0], "color": "#5a5d66", "move": { "to": [2.4, 0.5, 0], "cue": "भागेगा" } },
+    { "kind": "arrow", "at": [-4.6, 3, 0], "s": 1.4, "color": "#ff3b30", "cue": "भागेगा", "move": { "to": [-4.6, 6, 0], "cue": "भागेगा" } }
+   ], "camera": { "move": "push", "yaw": 6, "pitch": 4 } } },
+  { "id": "up-5b", "say": "और लिफ्ट ठसाठस भरी हो? डिब्बा अठारह सौ, वज़न चौदह सौ। तब वो नीचे भागेगी, जहाँ गवर्नर इंतज़ार कर रहा है।", "visual": { "type": "bars", "title": "भरी लिफ्ट", "unit": "kg", "items": [ { "label": "भरा डिब्बा", "value": 1800, "hi": true, "cue": "अठारह" }, { "label": "काउंटरवेट", "value": 1400, "cue": "चौदह" } ] } },
+  { "id": "up-6","say": "अमेरिका की खदान सुरक्षा संस्था के एक पेपर ने साफ़ लिखा था, पुराने जबड़े सिर्फ़ नीचे गिरते डिब्बे को पकड़ते हैं, ऊपर भागते को नहीं।", "visual": { "type": "myth", "mythLabel": "लगता है", "factLabel": "सच", "myth": "ब्रेक हर दिशा में", "fact": "पुराने ब्रेक *सिर्फ़ नीचे*", "cue": "ऊपर भागते" } },
+  { "id": "up-7", "say": "उसी पेपर के मुताबिक़ नब्बे प्रतिशत सफ़र में डिब्बा पूरा भरा ही नहीं होता। इसलिए नए नियमों में ऊपर की तरफ़ के लिए भी अलग रोक ज़रूरी है।", "visual": { "type": "number", "value": 90, "suffix": "%", "label": "सफ़र में डिब्बा पूरा भरा नहीं", "from": "MSHA पेपर", "cue": "नब्बे" } },
+
+  { "id": "door-1", "chapter": "असली ख़तरा", "say": "तो केबल टूटकर गिरना बेहद दुर्लभ है। पर एक और ख़तरा है, जो हर मंज़िल पर आपके सामने खड़ा होता है।", "visual": { "type": "headline", "text": "असली ख़तरा: *दरवाज़ा*", "sub": "रस्सी नहीं", "bg": "rays" } },
+  { "id": "door-2", "say": "दरवाज़ा खुल जाए, पर डिब्बा वहाँ हो ही नहीं, और कोई बिना देखे कदम रख दे।", "visual": { "type": "3d", "place": "room", "things": [
+    { "kind": "box", "size": [6, 0.3, 4], "at": [-3.6, 4, 0], "color": "#b9835a" },
+    { "kind": "box", "size": [0.3, 4, 4], "at": [3, 4, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [3.4, 4, 0.2], "at": [1.3, 4, -2], "color": "#1b2340", "label": "खाली शाफ़्ट" },
+    { "kind": "person", "at": [-3, 4.3, 0], "move": { "to": [-0.9, 4.3, 0], "cue": "कदम" } }
+   ], "camera": { "move": "push", "yaw": 6, "pitch": 10 } } },
+  { "id": "door-3", "say": "इसी साल जून में हैदराबाद में, पुलिस के मुताबिक़, लिफ्ट आने से पहले दरवाज़ा खुला और एक महिला की गिरकर मौत हो गई।", "visual": { "type": "timeline", "title": "हाल की घटना", "items": [ { "when": "जून 2026", "text": "हैदराबाद", "cue": "हैदराबाद" }, { "when": "रिपोर्ट", "text": "पहले दरवाज़ा खुला", "cue": "दरवाज़ा" } ] } },
+  { "id": "door-3b", "say": "और हम सब यही करते हैं। बटन दबाया, आवाज़ आई, दरवाज़ा खुला, और मान लिया कि डिब्बा आ गया।", "visual": { "type": "chat", "title": "दिमाग़ की आदत", "messages": [ { "from": "me", "text": "बटन दबाया", "cue": "बटन" }, { "from": "you", "text": "दरवाज़ा खुला", "cue": "खुला" }, { "from": "me", "text": "आ गई होगी!", "cue": "मान लिया" } ] } },
+  { "id": "door-4","say": "नियम कहते हैं कि डिब्बा सामने न हो, तो दरवाज़ा पूरा खुलना ही नहीं चाहिए। पर ताला ख़राब हो तो नियम काग़ज़ पर रह जाता है।", "visual": { "type": "compare", "title": "बाहर का दरवाज़ा", "left": { "title": "ठीक ताला", "points": ["डिब्बा हो तभी खुले"], "cue": "नियम" }, "right": { "title": "ख़राब ताला", "points": ["खाली शाफ़्ट"], "cue": "ख़राब" }, "verdict": "रखरखाव ज़रूरी", "cue": "काग़ज़" } },
+  { "id": "door-5", "say": "इसलिए एक आदत बना लीजिए। दरवाज़ा खुले तो फ़ोन से नज़र हटाइए, पहले देखिए कि फ़र्श है, फिर कदम।", "visual": { "type": "steps", "title": "हर बार", "check": true, "items": [ { "icon": "📵", "text": "फ़ोन हटाओ", "cue": "फ़ोन" }, { "icon": "👀", "text": "फ़र्श देखो", "cue": "फ़र्श" }, { "icon": "👣", "text": "फिर कदम", "cue": "कदम" } ] } },
+  { "id": "stuck-1", "say": "और अगर लिफ्ट बीच में अटक जाए? बाहर चढ़कर निकलने की कोशिश कभी मत कीजिए।", "visual": { "type": "3d", "place": "studio", "things": [
+    { "kind": "box", "size": [5, 0.3, 2], "at": [-3.8, 4, 0], "color": "#8a8f98" },
+    { "kind": "box", "size": [3, 0.2, 2], "at": [0.4, 2.6, 0], "color": "#9aa3b2" },
+    { "kind": "box", "size": [3, 3.4, 0.1], "at": [0.4, 2.8, -1], "color": "#ffc93c" },
+    { "kind": "person", "at": [0.4, 2.8, 0] },
+    { "kind": "sphere", "size": [0.45], "at": [-1.2, 5.6, 0], "color": "#ff3b30", "cue": "कभी मत", "label": "नहीं!" }
+   ], "camera": { "move": "push", "yaw": 8, "pitch": 6, "zoom": 1.1 } } },
+  { "id": "stuck-2", "say": "अलार्म या इंटरकॉम दबाइए, किसी को बुलाइए, और जानकार मदद का इंतज़ार कीजिए। डिब्बा अक्सर सबसे सुरक्षित जगह है।", "visual": { "type": "icons", "title": "फँस गए तो", "items": [ { "icon": "🔔", "text": "अलार्म", "cue": "अलार्म" }, { "icon": "📞", "text": "बुलाओ", "cue": "बुलाइए" }, { "icon": "⏳", "text": "इंतज़ार", "cue": "इंतज़ार" } ] } },
+  { "id": "sum-1", "say": "तो जवाब ये रहा। रस्सी टूटे, तो बाक़ी रस्सियाँ हैं। सब टूटें, तो गवर्नर और जबड़े हैं। और आख़िर में बफ़र।", "visual": { "type": "flow", "title": "रस्सी टूटी तो", "nodes": [ { "icon": "🪢", "text": "बाक़ी रस्सियाँ", "cue": "बाक़ी" }, { "icon": "🛑", "text": "गवर्नर ब्रेक", "cue": "गवर्नर" }, { "icon": "🛏️", "text": "बफ़र", "cue": "बफ़र" } ] } },
+  { "id": "sum-2", "say": "और वो औरत इसलिए गिरी, क्योंकि पूरा विमान इमारत में घुसा था। आम दिन में ये सारे सहारे एक साथ नहीं टूटते।", "visual": { "type": "3d", "place": "city", "time": "sunset", "things": [
+    { "kind": "building", "at": [0, 0, 0], "size": [6, 20, 5] },
+    { "kind": "person", "at": [5, 0, 3], "woman": true, "color": "#c2383a", "s": 1.6 }
+   ], "camera": { "move": "rise", "yaw": 22, "pitch": 6 } } },
+  { "id": "end", "say": "अगली बार रेल की पटरी देखें, तो पूछिए, उसके नीचे इतने सारे पत्थर क्यों बिछे होते हैं?", "visual": { "type": "end", "text": "पटरी पर *पत्थर* क्यों?", "next": "अगला सवाल: रेलवे ट्रैक पर पत्थर क्यों होते हैं?" } }
+ ]
+}
