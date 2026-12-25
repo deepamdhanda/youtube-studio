@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:42:09.134Z",
+ "at": "2026-12-25T13:44:30.708Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -414,7 +414,9 @@
   {
    "id": "demo-kyun-aur-kaise",
    "status": "paused",
-   "postsTo": [],
+   "postsTo": [
+    "youtube:UC5MD0et_MoI7BlqKVcg11kg"
+   ],
    "approve": false,
    "clips": true,
    "madeForKids": false,
@@ -454,7 +456,10 @@
      "sun"
     ],
     "times": [
-     "19:00"
+     "09:00",
+     "13:00",
+     "19:00",
+     "21:00"
     ],
     "mode": "test",
     "samples": 2,
@@ -465,7 +470,7 @@
     "2026-12-25": [],
     "2026-12-26": [],
     "2026-12-27": [
-     "19:00"
+     "09:00"
     ],
     "2026-12-28": [],
     "2026-12-29": [],
@@ -475,7 +480,19 @@
    },
    "timing": {
     "summary": {
+     "09:00": {
+      "n": 0,
+      "median": null
+     },
+     "13:00": {
+      "n": 0,
+      "median": null
+     },
      "19:00": {
+      "n": 0,
+      "median": null
+     },
+     "21:00": {
       "n": 0,
       "median": null
      }
