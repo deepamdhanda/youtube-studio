@@ -81,6 +81,56 @@
      }
     }
    }
+  },
+  {
+   "id": "tmy33sv7o3440",
+   "user": "why videos not made",
+   "at": 1798210008791,
+   "text": "**Videos were made**, but no new ones will be made automatically now because **Auto is off** (`auto: false` in `channel.json`).\n\n- **Posted:** the \"why bridges shake\" video (25 Dec), [watch it](https://www.youtube.com/watch?v=0snOIRG1gQM).\n- **Ready, not posted:** \"पुल के खंभे पानी के अंदर कैसे बनते हैं?\" (made 25 Dec, about 8 pm).\n- **Next idea:** \"Lift ki rassi toot jaye to kya hoga?\"\n\n**To make one now:** press **Make next**.\n\n**For automatic videos:** turn Auto on, or ask me to. It will also post them by itself, without asking you first. It aims to keep 3 videos ready, and posting days are Sunday only.",
+   "steps": [
+    "Ran cat channel.json IDEAS.md DIARY.md; ls . videos; git log --oneline | head; ls ../../db ../../hub ../../.gi",
+    "Read channel.json",
+    "Read IDEAS.md",
+    "Glob",
+    "Read make.json",
+    "Read 20261225-1ab2.json",
+    "Read posts.json",
+    "Read clock.mjs",
+    "Read state.json",
+    "Read limits.json"
+   ],
+   "error": null,
+   "claude": {
+    "at": "2026-12-25T14:47:03.310Z",
+    "minutes": 0.2,
+    "turns": 12,
+    "tokens": 177692,
+    "outputTokens": 1815,
+    "costUsd": 0.3956976,
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1798223400,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.29,
+       "resetsAt": 1798223400,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.09,
+       "resetsAt": 1798722000,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   }
   }
  ]
 }

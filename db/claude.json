@@ -133,6 +133,39 @@
     }
    },
    "error": null
+  },
+  {
+   "kind": "chat",
+   "at": "2026-12-25T14:47:03.310Z",
+   "minutes": 0.2,
+   "turns": 12,
+   "tokens": 177692,
+   "outputTokens": 1815,
+   "costUsd": 0.3956976,
+   "rateLimit": {
+    "status": "allowed",
+    "resetsAt": 1798223400,
+    "rateLimitType": "five_hour",
+    "overageStatus": "rejected",
+    "overageDisabledReason": "org_level_disabled",
+    "isUsingOverage": false,
+    "unifiedWindows": {
+     "five_hour": {
+      "utilization": 0.29,
+      "resetsAt": 1798223400,
+      "status": "allowed"
+     },
+     "seven_day": {
+      "utilization": 0.09,
+      "resetsAt": 1798722000,
+      "status": "allowed"
+     }
+    },
+    "usageScopes": {
+     "others": {}
+    }
+   },
+   "error": null
   }
  ]
 }
