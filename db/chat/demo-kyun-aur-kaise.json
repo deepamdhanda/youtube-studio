@@ -1,0 +1,43 @@
+{
+ "turns": [
+  {
+   "id": "setuptest1",
+   "user": "Setup test: reply with one short sentence saying what this folder is about. Do not change any file.",
+   "at": 1798206113349,
+   "text": "Yeh folder **Demo Kyun Aur Kaise** YouTube channel ka hai (Hindi, India ke liye), jiske videos yahan likhi files se apne-aap bante aur post hote hain.",
+   "steps": [],
+   "error": null,
+   "claude": {
+    "at": "2026-12-25T13:41:54.993Z",
+    "minutes": 0,
+    "turns": 1,
+    "tokens": 21976,
+    "outputTokens": 74,
+    "costUsd": 0.0355887,
+    "rateLimit": {
+     "status": "allowed",
+     "resetsAt": 1798223400,
+     "rateLimitType": "five_hour",
+     "overageStatus": "rejected",
+     "overageDisabledReason": "org_level_disabled",
+     "isUsingOverage": false,
+     "unifiedWindows": {
+      "five_hour": {
+       "utilization": 0.01,
+       "resetsAt": 1798223400,
+       "status": "allowed"
+      },
+      "seven_day": {
+       "utilization": 0.07,
+       "resetsAt": 1798722000,
+       "status": "allowed"
+      }
+     },
+     "usageScopes": {
+      "others": {}
+     }
+    }
+   }
+  }
+ ]
+}
