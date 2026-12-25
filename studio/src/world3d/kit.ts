@@ -22,13 +22,15 @@ export const mix3 = (a: V3, b: V3, p: number): V3 => [lerp(a[0], b[0], p), lerp(
 const MAT = new THREE.MeshLambertMaterial({ vertexColors: true, flatShading: true });
 const MAT2 = new THREE.MeshLambertMaterial({ vertexColors: true, flatShading: true, side: THREE.DoubleSide });
 export const vmat = (double = false) => (double ? MAT2 : MAT);
+/** Smooth, slightly glossy: people look rounded like animation-film characters, the world stays faceted. */
+const SOFT = new THREE.MeshPhongMaterial({ vertexColors: true, shininess: 18, specular: "#2a2420" });
 export const mat = (color: string, o: Partial<THREE.MeshLambertMaterialParameters> = {}) => new THREE.MeshLambertMaterial({ color, flatShading: true, ...o });
 export const glow = (color: string, opacity = 1) => new THREE.MeshBasicMaterial({ color, transparent: opacity < 1, opacity, depthWrite: opacity >= 1 });
 
 /** One coloured piece, ready to merge. */
 export const P = (geo: THREE.BufferGeometry, color: string, pos: V3 = [0, 0, 0], rot: V3 = [0, 0, 0], scale: V3 | number = 1) => {
   const g = geo.index ? geo.toNonIndexed() : geo.clone();
-  for (const k of Object.keys(g.attributes)) if (k !== "position") g.deleteAttribute(k);
+  for (const k of Object.keys(g.attributes)) if (k !== "position" && k !== "normal") g.deleteAttribute(k);
   const s: V3 = typeof scale === "number" ? [scale, scale, scale] : scale;
   g.applyMatrix4(new THREE.Matrix4().compose(new THREE.Vector3(...pos), new THREE.Quaternion().setFromEuler(new THREE.Euler(...rot)), new THREE.Vector3(...s)));
   const c = new THREE.Color(color);
@@ -42,7 +44,7 @@ export const box = (w: number, h: number, d: number) => new THREE.BoxGeometry(w,
 export const cyl = (rt: number, rb: number, h: number, n = 8) => new THREE.CylinderGeometry(rt, rb, h, n);
 export const ball = (r: number, d = 1) => new THREE.IcosahedronGeometry(r, d);
 export const torus = (r: number, t: number, n = 20, m = 6) => new THREE.TorusGeometry(r, t, m, n);
-export const join = (parts: THREE.BufferGeometry[]) => { const g = mergeGeometries(parts, false)!; g.computeVertexNormals(); return g; };
+export const join = (parts: THREE.BufferGeometry[]) => mergeGeometries(parts, false)!;
 export const mesh = (g: THREE.BufferGeometry | THREE.BufferGeometry[], o: { shadow?: boolean; double?: boolean; material?: THREE.Material } = {}) => {
   const m = new THREE.Mesh(Array.isArray(g) ? join(g) : g, o.material ?? vmat(o.double));
   m.castShadow = m.receiveShadow = o.shadow !== false;
@@ -74,18 +76,21 @@ const head = (l: Look) => {
   const s = l.skin ?? SK, out = [
     P(cyl(0.065, 0.075, 0.12, 6), s, [0, 1.42, 0]),
     P(ball(0.165, 2), s, [0, 1.58, 0], [0, 0, 0], [0.92, 1.08, 0.95]),
-    P(ball(0.022, 0), "#1d120c", [-0.06, 1.6, 0.15]), P(ball(0.022, 0), "#1d120c", [0.06, 1.6, 0.15]),
-    P(box(0.065, 0.014, 0.02), l.hair ?? "#1d120c", [-0.06, 1.645, 0.15], [0, 0, 0.12]), P(box(0.065, 0.014, 0.02), l.hair ?? "#1d120c", [0.06, 1.645, 0.15], [0, 0, -0.12]),
+    // Big cartoon eyes (white, pupil, a spot of light) and a smile.
+    ...[-0.062, 0.062].flatMap((x) => [P(ball(0.042, 2), "#ffffff", [x, 1.6, 0.135]), P(ball(0.024, 1), "#1d120c", [x, 1.598, 0.168]), P(ball(0.007, 0), "#ffffff", [x + 0.009, 1.609, 0.192])]),
+    P(new THREE.TorusGeometry(0.036, 0.007, 5, 10, Math.PI), "#6e2a24", [0, 1.525, 0.153], [0, 0, Math.PI]),
+    P(box(0.065, 0.014, 0.02), l.hair ?? "#1d120c", [-0.062, 1.66, 0.142], [0, 0, 0.12]), P(box(0.065, 0.014, 0.02), l.hair ?? "#1d120c", [0.062, 1.66, 0.142], [0, 0, -0.12]),
     P(new THREE.ConeGeometry(0.028, 0.06, 4), s, [0, 1.565, 0.165]),
     P(ball(0.17, 1), l.hair ?? "#1d120c", [0, 1.62, -0.035], [0, 0, 0], [1, 1, 0.95]),
   ];
   if (l.beard) out.push(P(ball(0.12, 1), l.beard, [0, 1.47, 0.085], [0, 0, 0], [0.95, 1.05, 0.6]));
-  else if (!l.woman) out.push(P(box(0.1, 0.02, 0.03), l.hair ?? "#1d120c", [0, 1.53, 0.152]));
+  else if (!l.woman) out.push(P(box(0.1, 0.02, 0.03), l.hair ?? "#1d120c", [0, 1.543, 0.152]));
   if (l.turban) out.push(P(torus(0.14, 0.06, 12, 6), l.turban, [0, 1.7, -0.01], [Math.PI / 2 - 0.12, 0, 0]), P(ball(0.13, 1), l.turban, [0, 1.73, -0.02], [0, 0, 0], [1, 0.75, 1]), P(ball(0.03, 0), l.trim ?? "#d9a02b", [0, 1.71, 0.18]));
   if (l.helmet) out.push(P(new THREE.SphereGeometry(0.195, 10, 5, 0, Math.PI * 2, 0, Math.PI / 2), l.helmet, [0, 1.64, -0.01]), P(cyl(0.23, 0.23, 0.025, 12), l.helmet, [0, 1.645, 0.03]));
   if (l.crown) { out.push(P(cyl(0.165, 0.15, 0.1, 10), "#f2b632", [0, 1.72, 0])); for (let i = 0; i < 7; i++) { const a = (i / 7) * Math.PI * 2; out.push(P(new THREE.ConeGeometry(0.035, 0.12, 4), "#ffd35c", [Math.sin(a) * 0.14, 1.82, Math.cos(a) * 0.14])); } out.push(P(new THREE.ConeGeometry(0.06, 0.24, 6), "#ffd35c", [0, 1.86, 0]), P(ball(0.03, 0), "#d2263b", [0, 1.73, 0.165])); }
   if (l.woman) out.push(P(new THREE.ConeGeometry(0.25, 0.62, 9, 1, true), l.cloth ?? "#a33b4e", [0, 1.5, -0.07], [0.12, 0, 0]), P(ball(0.012, 0), "#c21f2b", [0, 1.665, 0.158]));
-  return out;
+  // A bigger head than in life, grown from the neck: faces read better on a phone.
+  return out.map((g) => g.translate(0, -1.42, 0).scale(1.25, 1.25, 1.25).translate(0, 1.42, 0));
 };
 const armG = (l: Look) => [P(cyl(0.055, 0.05, 0.28, 6), l.armour ? l.armour : l.top ?? l.skin ?? SK, [0, -0.13, 0]), P(cyl(0.048, 0.038, 0.26, 6), l.skin ?? SK, [0, -0.38, 0.03], [-0.2, 0, 0]), P(ball(0.05, 0), l.skin ?? SK, [0, -0.52, 0.06]), P(cyl(0.056, 0.052, 0.05, 6), l.trim ?? "#d9a02b", [0, -0.42, 0.035], [-0.2, 0, 0])];
 const legG = (l: Look) => [P(cyl(0.1, 0.095, 0.42, 6), l.cloth ?? "#efe3c6", [0, -0.2, 0]), P(cyl(0.055, 0.045, 0.42, 6), l.skin ?? SK, [0, -0.6, 0]), P(box(0.09, 0.06, 0.2), "#5a3420", [0, -0.82, 0.045])];
@@ -94,8 +99,8 @@ const spearG = [P(cyl(0.017, 0.017, 2.3, 5), "#6b4423", [0, 0.2, 0]), P(new THRE
 /** A person you can pose: legs and arms swing from hip and shoulder. Faces +z. */
 export const person = (l: Look = {}) => {
   const g = new THREE.Group();
-  const body = mesh([...torso(l), ...head(l), ...(l.woman ? [P(cyl(0.17, 0.33, 0.88, 9), l.cloth ?? "#a33b4e", [0, 0.44, 0])] : [])]);
-  const limb = (parts: THREE.BufferGeometry[], x: number, y: number) => { const p = new THREE.Group(); p.position.set(x, y, 0); p.add(mesh(parts)); g.add(p); return p; };
+  const body = mesh([...torso(l), ...head(l), ...(l.woman ? [P(cyl(0.17, 0.33, 0.88, 9), l.cloth ?? "#a33b4e", [0, 0.44, 0])] : [])], { material: SOFT });
+  const limb = (parts: THREE.BufferGeometry[], x: number, y: number) => { const p = new THREE.Group(); p.position.set(x, y, 0); p.add(mesh(parts, { material: SOFT })); g.add(p); return p; };
   const legL = limb(l.woman ? [P(box(0.08, 0.05, 0.16), "#5a3420", [0, -0.82, 0.05])] : legG(l), -0.1, 0.86), legR = limb(l.woman ? [P(box(0.08, 0.05, 0.16), "#5a3420", [0, -0.82, 0.05])] : legG(l), 0.1, 0.86);
   const armL = limb(armG(l), -0.27, 1.32), armR = limb(armG(l), 0.27, 1.32);
   g.add(body);
@@ -245,7 +250,10 @@ export const stage = (o: StageOpts) => {
   const sun = new THREE.DirectionalLight(o.sunColor ?? "#fff0cf", o.sunPower ?? 2.4), s = o.shadow ?? 20;
   sun.position.set(...(o.sun ?? [12, 22, 14])); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.04;
   Object.assign(sun.shadow.camera, { left: -s, right: s, top: s, bottom: -s, near: 0.5, far: 160 });
-  scene.add(hemi, sun, sun.target);
+  // A cool light from behind draws a bright edge around things, as in animation films.
+  const rim = new THREE.DirectionalLight("#bcd4ff", 0.7);
+  rim.position.set(-10, 9, -14);
+  scene.add(hemi, sun, sun.target, rim);
   const camera = new THREE.PerspectiveCamera(o.fov ?? 42, 16 / 9, 0.05, 900);
   const look = (from: V3, to: V3, roll = 0, fov?: number) => { camera.position.set(...from); camera.up.set(0, 1, 0); camera.lookAt(...to); if (roll) camera.rotateZ(roll); if (fov && fov !== camera.fov) { camera.fov = fov; } camera.updateProjectionMatrix(); };
   const orbit = (to: V3, dist: number, yaw: number, pitch: number, fov?: number) => look([to[0] + Math.sin(yaw) * Math.cos(pitch) * dist, to[1] + Math.sin(pitch) * dist, to[2] + Math.cos(yaw) * Math.cos(pitch) * dist], to, 0, fov);
