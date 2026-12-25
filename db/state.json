@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:45:35.386Z",
+ "at": "2026-12-25T13:45:52.148Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -463,8 +463,8 @@
     ],
     "mode": "test",
     "samples": 2,
-    "auto": false,
-    "keepReady": 1
+    "auto": true,
+    "keepReady": 3
    },
    "plan": {
     "2026-12-25": [],
