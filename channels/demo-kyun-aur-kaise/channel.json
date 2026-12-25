@@ -42,7 +42,7 @@
   ],
   "mode": "test",
   "samples": 2,
-  "auto": true,
+  "auto": false,
   "keepReady": 3
  },
  "postsTo": [
