@@ -1,8 +1,8 @@
 {
- "at": "2026-12-25T15:45:27.932Z",
+ "at": "2026-12-25T18:45:27.576Z",
  "elevenlabs": {
   "plan": "starter",
-  "used": 18136,
+  "used": 19496,
   "limit": 47685,
   "resetsAt": "2027-01-10T07:53:26.000Z"
  },
@@ -26,7 +26,7 @@
   {
    "id": "FGY2WhTYpPnrIDTdsKH5",
    "name": "Laura - Enthusiast, Quirky Attitude",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "female",
    "use": "social_media"
@@ -34,7 +34,7 @@
   {
    "id": "IKne3meq5aSn9XLyUdCD",
    "name": "Charlie - Deep, Confident, Energetic",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "conversational"
@@ -42,7 +42,7 @@
   {
    "id": "JBFqnCBsd6RMkjVDRZzb",
    "name": "George - Warm, Captivating Storyteller",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "narrative_story"
@@ -138,7 +138,7 @@
   {
    "id": "nPczCjzI2devNBz1zQrb",
    "name": "Brian - Deep, Resonant and Comforting",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "social_media"
@@ -146,7 +146,7 @@
   {
    "id": "onwK4e9ZLuTAKqWW03F9",
    "name": "Daniel - Steady Broadcaster",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "informative_educational"
@@ -178,10 +178,34 @@
   {
    "id": "Sm1seazb4gs7RSlUVw7c",
    "name": "Anika - Animated and Friendly",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
    "language": "hi",
    "gender": "female",
    "use": "characters_animation"
+  },
+  {
+   "id": "Rg5w9usCZCJdEdW501zk",
+   "name": "Vidya – Warm & Motherly Story Voice",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/Rg5w9usCZCJdEdW501zk/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaWxRRkdFT2dzN3h0am9WYlh1SnIubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
+   "language": "hi",
+   "gender": "female",
+   "use": "characters_animation"
+  },
+  {
+   "id": "uuyFQegRan8rpIQCGu9K",
+   "name": "Viraj - Calm Devotional Narrator",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/uuyFQegRan8rpIQCGu9K/crIGdkhkxDGJz3sw6JB4.mp3",
+   "language": "hi",
+   "gender": "male",
+   "use": "narrative_story"
+  },
+  {
+   "id": "oHxj8sUpVpscBK7Mmroq",
+   "name": "Raunak M - Viral & Relatable Reel Voice",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/oHxj8sUpVpscBK7Mmroq/XlZdQ1oksQEuP2i9a3AI.mp3",
+   "language": "hi",
+   "gender": "male",
+   "use": "social_media"
   },
   {
    "id": "FZkK3TvQ0pjyDmT8fzIW",
@@ -190,14 +214,6 @@
    "language": "hi",
    "gender": "male",
    "use": "social_media"
-  },
-  {
-   "id": "Zp1aWhL05Pi5BkhizFC3",
-   "name": "Neel - Expressive Narrator",
-   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/Zp1aWhL05Pi5BkhizFC3/WXNoKt3pt9RRHgYht3FN.mp3",
-   "language": "hi",
-   "gender": "male",
-   "use": "narrative_story"
   },
   {
    "id": "4BoDaQ6aygOP6fpsUmJe",
@@ -216,49 +232,17 @@
    "use": "conversational"
   },
   {
+   "id": "Zp1aWhL05Pi5BkhizFC3",
+   "name": "Neel - Expressive Narrator",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/Zp1aWhL05Pi5BkhizFC3/WXNoKt3pt9RRHgYht3FN.mp3",
+   "language": "hi",
+   "gender": "male",
+   "use": "narrative_story"
+  },
+  {
    "id": "ZuwDzHyjerDGOsNEDssb",
    "name": "Shyam – Strong Hindi Voice for Podcasts & YouTube Content",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
-   "language": "hi",
-   "gender": "male",
-   "use": "social_media"
-  },
-  {
-   "id": "Rg5w9usCZCJdEdW501zk",
-   "name": "Vidya – Warm & Motherly Story Voice",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/Rg5w9usCZCJdEdW501zk/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaWxRRkdFT2dzN3h0am9WYlh1SnIubXAzIiwidGltZXN0YW1wIjoxNzk4MjEwODAwMDAwMDAwfQ%3D%3D",
-   "language": "hi",
-   "gender": "female",
-   "use": "characters_animation"
-  },
-  {
-   "id": "tA6LGZpsqStKtSaGiXND",
-   "name": "Tara – Hindi Reels Explainer Style",
-   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/tA6LGZpsqStKtSaGiXND/CLD6uCBXSvkGKXYHEiSm.mp3",
-   "language": "hi",
-   "gender": "female",
-   "use": "social_media"
-  },
-  {
-   "id": "uuyFQegRan8rpIQCGu9K",
-   "name": "Viraj - Calm Devotional Narrator",
-   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/uuyFQegRan8rpIQCGu9K/crIGdkhkxDGJz3sw6JB4.mp3",
-   "language": "hi",
-   "gender": "male",
-   "use": "narrative_story"
-  },
-  {
-   "id": "FmBhnvP58BK0vz65OOj7",
-   "name": "Viraj - Energetic & Clear Hindi Narrator",
-   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/FmBhnvP58BK0vz65OOj7/w5DIsCcczKNy3L1C6hp0.mp3",
-   "language": "hi",
-   "gender": "male",
-   "use": "narrative_story"
-  },
-  {
-   "id": "oHxj8sUpVpscBK7Mmroq",
-   "name": "Raunak M - Viral & Relatable Reel Voice",
-   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/oHxj8sUpVpscBK7Mmroq/XlZdQ1oksQEuP2i9a3AI.mp3",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4MjIxNjAwMDAwMDAwfQ%3D%3D",
    "language": "hi",
    "gender": "male",
    "use": "social_media"
@@ -270,17 +254,33 @@
    "language": "hi",
    "gender": "male",
    "use": "narrative_story"
+  },
+  {
+   "id": "tA6LGZpsqStKtSaGiXND",
+   "name": "Tara – Hindi Reels Explainer Style",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/ed9b05e6324c457685490352e9a1ec90/voices/tA6LGZpsqStKtSaGiXND/CLD6uCBXSvkGKXYHEiSm.mp3",
+   "language": "hi",
+   "gender": "female",
+   "use": "social_media"
+  },
+  {
+   "id": "FmBhnvP58BK0vz65OOj7",
+   "name": "Viraj - Energetic & Clear Hindi Narrator",
+   "preview": "https://storage.googleapis.com/eleven-public-prod/database/workspace/514d94e9241c48e8b7905375729c436f/voices/FmBhnvP58BK0vz65OOj7/w5DIsCcczKNy3L1C6hp0.mp3",
+   "language": "hi",
+   "gender": "male",
+   "use": "narrative_story"
   }
  ],
  "voiceUse": [
   {
    "id": "demo-kyun-aur-kaise",
    "status": "active",
-   "perVideo": 6887,
+   "perVideo": 6865,
    "videosPerMonth": 13,
-   "perMonth": 89458,
-   "credits": 44729,
-   "usedThisMonth": 6900
+   "perMonth": 89180,
+   "credits": 44590,
+   "usedThisMonth": 13701
   }
  ],
  "voiceBudget": {
@@ -288,23 +288,23 @@
   "known": true,
   "reelsUse": 60000,
   "creditsPerCharacter": 0.5,
-  "planned": 44729,
-  "usedHere": 3450
+  "planned": 44590,
+  "usedHere": 6851
  },
  "claude": {
   "week": {
-   "runs": 11,
-   "tokens": 7908727,
-   "minutes": 26
+   "runs": 16,
+   "tokens": 11594777,
+   "minutes": 36
   },
   "last": {
    "kind": "make",
-   "at": "2026-12-25T15:14:41.825Z",
-   "minutes": 1.1,
-   "turns": 31,
-   "tokens": 755072,
-   "outputTokens": 11294,
-   "costUsd": 0.5559489,
+   "at": "2026-12-25T16:01:36.717Z",
+   "minutes": 1.7,
+   "turns": 36,
+   "tokens": 1025690,
+   "outputTokens": 18033,
+   "costUsd": 0.7334049000000001,
    "rateLimit": {
     "status": "allowed",
     "resetsAt": 1798223400,
@@ -314,12 +314,12 @@
     "isUsingOverage": false,
     "unifiedWindows": {
      "five_hour": {
-      "utilization": 0.47,
+      "utilization": 0.62,
       "resetsAt": 1798223400,
       "status": "allowed"
      },
      "seven_day": {
-      "utilization": 0.1,
+      "utilization": 0.11,
       "resetsAt": 1798722000,
       "status": "allowed"
      }
@@ -338,12 +338,12 @@
    "isUsingOverage": false,
    "unifiedWindows": {
     "five_hour": {
-     "utilization": 0.47,
+     "utilization": 0.62,
      "resetsAt": 1798223400,
      "status": "allowed"
     },
     "seven_day": {
-     "utilization": 0.1,
+     "utilization": 0.11,
      "resetsAt": 1798722000,
      "status": "allowed"
     }
@@ -360,12 +360,12 @@
  },
  "github": {
   "videos": {
-   "files": 24,
-   "bytes": 352891028
+   "files": 32,
+   "bytes": 459175540
   },
   "work": {
-   "files": 3,
-   "bytes": 159139840
+   "files": 4,
+   "bytes": 205783040
   },
   "jobs": 20,
   "note": "Free for public repos: 20 jobs at a time (shared with the Reels Hub), 6 hours a job, 2 GB a file."
