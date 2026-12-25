@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T13:45:52.148Z",
+ "at": "2026-12-25T13:46:22.706Z",
  "config": {
   "timezone": "Asia/Kolkata",
   "voice": {
@@ -421,7 +421,7 @@
    "clips": true,
    "madeForKids": false,
    "aiLabel": false,
-   "name": "Demo: Kyun Aur Kaise",
+   "name": "Kyun Aur Kaise",
    "handle": "",
    "lang": "hi",
    "country": "IN",
