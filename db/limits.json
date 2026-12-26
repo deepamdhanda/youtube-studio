@@ -1,5 +1,5 @@
 {
- "at": "2026-12-26T00:45:20.509Z",
+ "at": "2026-12-26T03:45:32.744Z",
  "elevenlabs": {
   "plan": "starter",
   "used": 20813,
@@ -26,7 +26,7 @@
   {
    "id": "FGY2WhTYpPnrIDTdsKH5",
    "name": "Laura - Enthusiast, Quirky Attitude",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/FGY2WhTYpPnrIDTdsKH5/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI2NzM0MTc1OS1hZDA4LTQxYTUtYmU2ZS1kZTEyZmU0NDg2MTgubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "female",
    "use": "social_media"
@@ -34,7 +34,7 @@
   {
    "id": "IKne3meq5aSn9XLyUdCD",
    "name": "Charlie - Deep, Confident, Energetic",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/IKne3meq5aSn9XLyUdCD/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIxMDJkZTZmMi0yMmVkLTQzZTAtYTFmMS0xMTFmYTc1YzU0ODEubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "conversational"
@@ -42,7 +42,7 @@
   {
    "id": "JBFqnCBsd6RMkjVDRZzb",
    "name": "George - Warm, Captivating Storyteller",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/JBFqnCBsd6RMkjVDRZzb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiJlNjIwNmQxYS0wNzIxLTQ3ODctYWFmYi0wNmE2ZTcwNWNhYzUubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "narrative_story"
@@ -138,7 +138,7 @@
   {
    "id": "nPczCjzI2devNBz1zQrb",
    "name": "Brian - Deep, Resonant and Comforting",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/nPczCjzI2devNBz1zQrb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiIyZGQzZTcyYy00ZmQzLTQyZjEtOTNlYS1hYmM1ZDRlNWFhMWQubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "social_media"
@@ -146,7 +146,7 @@
   {
    "id": "onwK4e9ZLuTAKqWW03F9",
    "name": "Daniel - Steady Broadcaster",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/onwK4e9ZLuTAKqWW03F9/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJwcmVtYWRlIiwiZmlsZW5hbWUiOiI3ZWVlMDIzNi0xYTcyLTRiODYtYjMwMy01ZGNhZGMwMDdiYTkubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "en",
    "gender": "male",
    "use": "informative_educational"
@@ -178,7 +178,7 @@
   {
    "id": "Sm1seazb4gs7RSlUVw7c",
    "name": "Anika - Animated and Friendly",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/Sm1seazb4gs7RSlUVw7c/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiI1MTRkOTRlOTI0MWM0OGU4Yjc5MDUzNzU3MjljNDM2ZiIsImZpbGVuYW1lIjoibVE3OWdMQ0x6dUZJTUxodDFoWVgubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "hi",
    "gender": "female",
    "use": "characters_animation"
@@ -186,7 +186,7 @@
   {
    "id": "Rg5w9usCZCJdEdW501zk",
    "name": "Vidya – Warm & Motherly Story Voice",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/Rg5w9usCZCJdEdW501zk/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaWxRRkdFT2dzN3h0am9WYlh1SnIubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/Rg5w9usCZCJdEdW501zk/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoiaWxRRkdFT2dzN3h0am9WYlh1SnIubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "hi",
    "gender": "female",
    "use": "characters_animation"
@@ -242,7 +242,7 @@
   {
    "id": "ZuwDzHyjerDGOsNEDssb",
    "name": "Shyam – Strong Hindi Voice for Podcasts & YouTube Content",
-   "preview": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4MjQzMjAwMDAwMDAwfQ%3D%3D",
+   "preview": "https://api.us.elevenlabs.io/v1/voices/ZuwDzHyjerDGOsNEDssb/previews/audio?payload=eyJ2b2ljZV9zb3VyY2UiOiJjdXN0b20iLCJ3b3Jrc3BhY2VfaWQiOiJlZDliMDVlNjMyNGM0NTc2ODU0OTAzNTJlOWExZWM5MCIsImZpbGVuYW1lIjoid3VJT2pXaVBZQkZWT3JlbXJSaVYubXAzIiwidGltZXN0YW1wIjoxNzk4MjU0MDAwMDAwMDAwfQ%3D%3D",
    "language": "hi",
    "gender": "male",
    "use": "social_media"
