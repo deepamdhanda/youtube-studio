@@ -7,7 +7,7 @@
   "missing": [],
   "longUploads": "eligible",
   "at": "2026-12-25T13:40:38.314Z",
-  "expired": false,
-  "error": null
+  "expired": true,
+  "error": "The YouTube login has expired. Press Reconnect in More → Accounts."
  }
 ]
